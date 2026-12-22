@@ -55,7 +55,7 @@
 2 Kenny Sebastian, Abhishek Upmanyu, Kanan Gill, Biswa Kalyan Rath, Rahul Subramanian, Kunal Kamra, Anubhav Singh Bassi, Harsh Gujral, Samay Raina, Aakash Gupta
 3 Aditi Mittal, Mallika Dua, Sumukhi Suresh, Nidhi Bisht, Sapan Verma, Varun Grover, Abish Mathew, Nishant Suri, Rahul Dua, Gaurav Kapoor, Vipul Goyal, Karunesh Talwar, Anirban Dasgupta
 4 Sorabh Pant, Neville Shah, Atul Khatri, Cyrus Broacha, Raju Srivastava, Sunil Pal, Ahsaan Qureshi, Sugandha Mishra, Bharti Singh, Krushna Abhishek, Sudesh Lehri
-5 Papa CJ, Nitin Gupta, Daniel Fernandes, Utsav Chakraborty, Varun Thakur, Kunal Rao, Kaneez Surka, Naveen Richard, Kumar Varun, Gaurav Gupta, Amit Tandon
+5 Papa CJ, Nitin Gupta, Daniel Fernandes, Utsav Chakraborty, Varun Thakur, Kunal Rao, Kaneez Surka, Naveen Richard, Kumar Varun, Gaurav Gupta, Amit Tandon, Nishant Tanwar, Neeti Palta, Urooj Ashfaq, Aishwarya Mohanraj, Ravi Gupta, Sumit Anand, Prashasti Singh, Supriya Joshi, Kiku Sharda, Ali Asgar, Upasana Singh, Chandan Prabhakar
 ? chess | Name an Indian chess player | भारत का कोई शतरंज खिलाड़ी बताओ | p
 1 Viswanathan Anand=Anand, D Gukesh=Gukesh, R Praggnanandhaa=Praggnanandhaa, Koneru Humpy=Humpy
 2 Rameshbabu Vaishali=Vaishali, Nihal Sarin=Nihal, Arjun Erigaisi=Arjun, Vidit Gujrathi=Vidit, Pentala Harikrishna=Harikrishna, Surya Shekhar Ganguly
@@ -79,5 +79,5 @@
 2 Dhruv Rathee, Sandeep Maheshwari, Technical Guruji, Triggered Insaan, Harsh Beniwal, MostlySane=Prajakta Koli, Tanmay Bhat
 3 Round2Hell, Flying Beast, Mumbiker Nikhil, Saiman Says, Slayy Point, Elvish Yadav, Angry Prash, Himeesh Madaan, BeerBiceps=Ranveer Allahbadia
 4 Think School, Warikoo, Labour Law Advisor, Study IQ, Khan Sir, Physics Wallah, Gareeb Scientist, Varun Mayya, Ishan Sharma
-5 Abhishek Malhan, Komal Pandey, Sejal Kumar, Scherezade Shroff, Shruti Arjun Anand
+5 Abhishek Malhan, Komal Pandey, Sejal Kumar, Scherezade Shroff, Shruti Arjun Anand, Abhi and Niyu, Nisha Madhulika, Kabita's Kitchen, Mortal, Scout, Dynamo Gaming, Techno Gamerz, Total Gaming, BeastBoyShub, GamerFleet, Fukra Insaan, Awez Darbar, Riyaz Aly, Jannat Zubair, Avneet Kaur, Nagma Mirajkar, Deepak Kalal
 `);
