@@ -92,7 +92,7 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Sakshi Malik=Sakshi, Ravi Dahiya, Deepak Punia, Narsingh Yadav, Geeta Phogat=Geeta
 3 Babita Phogat=Babita, Pooja Dhanda, Divya Kakran, Sarita Mor, Anshu Malik, Sonam Malik, Antim Panghal
 4 Reetika Hooda, Sunil Kumar, Sajan Bhanwal, Naveen Malik, Aman Sehrawat, Anuj Kumar, Ravinder Khatri, Hardeep Singh
-5 Kartar Singh, Satpal Singh, Rajinder Singh, Dara Singh, Great Khali, Sangram Singh, Rajeev Tomar, Mausam Khatri, Sumit Malik, Pawan Kumar, Praveen Rana, Vinod Kumar, Sachin Rathi, Sandeep Tomar, Amit Dahiya
+5 Kartar Singh, Satpal Singh, Rajinder Singh, Dara Singh, Great Khali, Sangram Singh, Rajeev Tomar, Mausam Khatri, Sumit Malik, Pawan Kumar, Praveen Rana, Vinod Kumar, Sachin Rathi, Sandeep Tomar, Amit Dahiya, Satyawart Kadian, Amit Kumar Dhankar, Ritu Malik, Pooja Sihag, Nisha Dahiya, Sombir
 ? boxer | Name an Indian boxer | भारत का कोई मुक्केबाज़ बताओ | p
 1 Mary Kom=MC Mary Kom, Vijender Singh=Vijender, Amit Panghal=Panghal, Lovlina Borgohain=Lovlina
 2 Vikas Krishan, Manoj Kumar, Akhil Kumar, Shiva Thapa, Nikhat Zareen=Nikhat
