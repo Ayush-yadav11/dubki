@@ -56,19 +56,19 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Nitish Kumar, Lalu Prasad Yadav=Lalu Prasad=Lalu, Mayawati, Akhilesh Yadav, Sonia Gandhi
 3 Jayalalithaa, Karunanidhi, Bal Thackeray, Uddhav Thackeray, Raj Thackeray, Devendra Fadnavis, Yogi Adityanath, Bhagwant Mann
 4 Pinarayi Vijayan, Siddaramaiah, Naveen Patnaik, K Chandrashekar Rao=KCR, Jagan Mohan Reddy, Chandrababu Naidu, MK Stalin=Stalin, Sharad Pawar
-5 Priyanka Gandhi, Jyotiraditya Scindia, Smriti Irani, Sushma Swaraj, Arun Jaitley, P Chidambaram, Shashi Tharoor, Omar Abdullah, Mehbooba Mufti, Farooq Abdullah, Sitaram Yechury, Asaduddin Owaisi, Tejashwi Yadav, Chirag Paswan, Ram Vilas Paswan, HD Deve Gowda, HD Kumaraswamy, BS Yediyurappa, Vasundhara Raje, Shivraj Singh Chouhan, Raman Singh, Manohar Lal Khattar, Hemant Soren, Eknath Shinde, Ajit Pawar, Rajnath Singh, Nirmala Sitharaman, S Jaishankar, Sachin Pilot, Ashok Gehlot, Digvijaya Singh, Kamal Nath, Bhupesh Baghel, Mallikarjun Kharge, DK Shivakumar, Revanth Reddy
+5 Priyanka Gandhi, Jyotiraditya Scindia, Smriti Irani, Sushma Swaraj, Arun Jaitley, P Chidambaram, Shashi Tharoor, Omar Abdullah, Mehbooba Mufti, Farooq Abdullah, Sitaram Yechury, Asaduddin Owaisi, Tejashwi Yadav, Chirag Paswan, Ram Vilas Paswan, HD Deve Gowda, HD Kumaraswamy, BS Yediyurappa, Vasundhara Raje, Shivraj Singh Chouhan, Raman Singh, Manohar Lal Khattar, Hemant Soren, Eknath Shinde, Ajit Pawar, Rajnath Singh, Nirmala Sitharaman, S Jaishankar, Sachin Pilot, Ashok Gehlot, Digvijaya Singh, Kamal Nath, Bhupesh Baghel, Mallikarjun Kharge, DK Shivakumar, Revanth Reddy, Ghulam Nabi Azad, Jairam Ramesh, Anand Sharma, Salman Khurshid, Manish Tewari, Randeep Surjewala, KC Venugopal, Derek O'Brien, Mahua Moitra, Nusrat Jahan, Mimi Chakraborty, Shatrughan Sinha, Ravi Kishan, Manoj Tiwari, Giriraj Singh, Sanjay Raut, Aaditya Thackeray
 ? badminton | Name an Indian badminton player | भारत का कोई बैडमिंटन खिलाड़ी बताओ | p
 1 Saina Nehwal=Saina, PV Sindhu=Sindhu, Kidambi Srikanth=Srikanth, Lakshya Sen
 2 HS Prannoy=Prannoy, Sai Praneeth, Sameer Verma, Parupalli Kashyap=Kashyap
 3 Ashwini Ponnappa, Jwala Gutta, Chirag Shetty, Satwiksairaj Rankireddy=Satwik, Treesa Jolly, Gayatri Gopichand
 4 Prakash Padukone=Padukone, Pullela Gopichand=Gopichand, Syed Modi, Aparna Popat, Madhumita Bisht, N Sikki Reddy, Malvika Bansod, Tanisha Crasto
-5 Sourabh Verma, Anupama Upadhyaya, Aakarshi Kashyap, Dhruv Kapila, MR Arjun, Ashwini Bhat, Dipankar Bhattacharjee, PVV Lakshmi, Sumeeth Reddy, Pranav Jerry Chopra, Arun Vishnu, Tarun Kona, Akshay Dewalkar, Pranaav Chopra, Ruthvika Shivani, Reshma Karthik, Shruti Kurien, V Diju, Sanave Thomas, Rupesh Kumar, Jaseel Ismail, Nikhil Kanetkar, Abhinn Shyam Gupta, Chetan Anand, Anup Sridhar
+5 Sourabh Verma, Anupama Upadhyaya, Aakarshi Kashyap, Dhruv Kapila, MR Arjun, Ashwini Bhat, Dipankar Bhattacharjee, PVV Lakshmi, Sumeeth Reddy, Pranav Jerry Chopra, Arun Vishnu, Tarun Kona, Akshay Dewalkar, Pranaav Chopra, Ruthvika Shivani, Reshma Karthik, Shruti Kurien, V Diju, Sanave Thomas, Rupesh Kumar, Jaseel Ismail, Nikhil Kanetkar, Abhinn Shyam Gupta, Chetan Anand, Anup Sridhar, Kiran George, Priyanshu Rajawat, Unnati Hooda, Ashmita Chaliha, Tasnim Mir, Sathish Kumar Karunakaran
 ? hockeyplayer | Name an Indian hockey player | भारत का कोई हॉकी खिलाड़ी बताओ | p
 1 Dhyan Chand, Balbir Singh Sr, Dhanraj Pillay=Pillay, PR Sreejesh=Sreejesh
 2 Sardara Singh, Sandeep Singh, Dilip Tirkey, Manpreet Singh, Harmanpreet Singh
 3 Mohammed Shahid, Zafar Iqbal, Ajit Pal Singh, Udham Singh, Leslie Claudius, Viren Rasquinha, Adrian D'Souza, Rupinder Pal Singh
 4 Rani Rampal, Savita Punia, Vandana Katariya, Lalremsiami, Amit Rohidas, Hardik Singh, Mandeep Singh, Akashdeep Singh, SV Sunil, Gurjant Singh, Vivek Sagar Prasad
-5 Baljit Singh Dhillon, Deepak Thakur, Prabhjot Singh, Arjun Halappa, Ignace Tirkey, William Xalxo, Vikram Pillay, Bharat Chetri, Kothajit Singh, Birendra Lakra, Danish Mujtaba, Yuvraj Walmiki, Nikkin Thimmaiah, Ramandeep Singh, Sumit, Varun Kumar, Surender Kumar, Nilakanta Sharma, Shamsher Singh, Sukhjeet Singh, Raj Kumar Pal, Jarmanpreet Singh, Sanjay, Abhishek, Deepika, Neha Goyal, Monika, Navneet Kaur, Sharmila Devi, Sushila Chanu, Poonam Rani, Ritu Rani, Jaspreet Kaur, Deep Grace Ekka, Nikki Pradhan, Udita, Salima Tete, Sangita Kumari, Beauty Dungdung
+5 Baljit Singh Dhillon, Deepak Thakur, Prabhjot Singh, Arjun Halappa, Ignace Tirkey, William Xalxo, Vikram Pillay, Bharat Chetri, Kothajit Singh, Birendra Lakra, Danish Mujtaba, Yuvraj Walmiki, Nikkin Thimmaiah, Ramandeep Singh, Sumit, Varun Kumar, Surender Kumar, Nilakanta Sharma, Shamsher Singh, Sukhjeet Singh, Raj Kumar Pal, Jarmanpreet Singh, Sanjay, Abhishek, Deepika, Neha Goyal, Monika, Navneet Kaur, Sharmila Devi, Sushila Chanu, Poonam Rani, Ritu Rani, Jaspreet Kaur, Deep Grace Ekka, Nikki Pradhan, Udita, Salima Tete, Sangita Kumari, Beauty Dungdung, Nisha Warsi, Rajwinder Kaur, Sonika, Vaishnavi Phalke
 ? footballer | Name an Indian footballer | भारत का कोई फ़ुटबॉलर बताओ | p
 1 Sunil Chhetri=Chhetri, Bhaichung Bhutia=Bhutia, IM Vijayan=Vijayan, Gurpreet Singh Sandhu=Gurpreet
 2 Subrata Pal, Sandesh Jhingan=Jhingan, Anirudh Thapa, Sahal Abdul Samad, Manvir Singh, Jeje Lalpekhlua=Jeje
@@ -80,13 +80,13 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Somdev Devvarman=Somdev, Yuki Bhambri, Ramkumar Ramanathan, Prajnesh Gunneswaran, Sumit Nagal
 3 Ankita Raina, Karman Kaur Thandi, Rutuja Bhosale, Prarthana Thombare, Saketh Myneni, Divij Sharan
 4 Vijay Amritraj, Anand Amritraj, Ramesh Krishnan, Ramanathan Krishnan, Zeeshan Ali, Jeevan Nedunchezhiyan, Purav Raja, N Sriram Balaji
-5 Jaideep Mukerjea, Nirupama Vaidyanathan, Shikha Uberoi, Neha Uberoi, Sunitha Rao, Isha Lakhani, Rushmi Chakravarthi, Ankita Bhambri, Sanaa Bhambri, Prerna Bhambri, Zeel Desai, Vaidehi Chaudhari, Sahaja Yamalapalli, Sai Jayalakshmy
+5 Jaideep Mukerjea, Nirupama Vaidyanathan, Shikha Uberoi, Neha Uberoi, Sunitha Rao, Isha Lakhani, Rushmi Chakravarthi, Ankita Bhambri, Sanaa Bhambri, Prerna Bhambri, Zeel Desai, Vaidehi Chaudhari, Sahaja Yamalapalli, Sai Jayalakshmy, Vishnu Vardhan, Sanam Singh, Arjun Kadhe, Niki Poonacha, Mukund Sasikumar, Mustafa Ghouse, Sharmada Balu, Rishika Sunkara, Nidhi Chilumula, Snehadevi Reddy, Shrivalli Bhamidipaty, Sowjanya Bavisetti
 ? shooter | Name an Indian shooter | भारत का कोई निशानेबाज़ बताओ | p
 1 Abhinav Bindra=Bindra, Rajyavardhan Singh Rathore=Rathore, Gagan Narang, Manu Bhaker
 2 Vijay Kumar, Jitu Rai, Heena Sidhu, Saurabh Chaudhary, Divyansh Singh Panwar
 3 Elavenil Valarivan, Anjum Moudgil, Apurvi Chandela, Rahi Sarnobat, Tejaswini Sawant, Ronjan Sodhi
 4 Manavjit Singh Sandhu, Mairaj Ahmad Khan, Aishwary Pratap Singh Tomar, Swapnil Kusale, Sarabjot Singh, Arjun Babuta, Esha Singh, Vijayveer Sidhu
-5 Shagun Chowdhary, Annu Raj Singh, Ravi Kumar, Rhythm Sangwan, Anish Bhanwala, Gurpreet Singh, Om Prakash Mitharval, Deepak Kumar, Sanjeev Rajput, Chain Singh, Akhil Sheoran, Sift Kaur Samra, Prithviraj Tondaiman, Kynan Chenai, Zoravar Sandhu, Vivaan Kapoor
+5 Shagun Chowdhary, Annu Raj Singh, Ravi Kumar, Rhythm Sangwan, Anish Bhanwala, Gurpreet Singh, Om Prakash Mitharval, Deepak Kumar, Sanjeev Rajput, Chain Singh, Akhil Sheoran, Sift Kaur Samra, Prithviraj Tondaiman, Kynan Chenai, Zoravar Sandhu, Vivaan Kapoor, Anjali Bhagwat, Shweta Chaudhary, Anisa Sayyed, Omkar Singh, Harveen Srao, Elizabeth Susan Koshy, Deepali Deshpande
 ? wrestler | Name an Indian wrestler | भारत का कोई पहलवान बताओ | p
 1 Sushil Kumar=Sushil, Yogeshwar Dutt=Yogeshwar, Bajrang Punia=Bajrang, Vinesh Phogat=Vinesh
 2 Sakshi Malik=Sakshi, Ravi Dahiya, Deepak Punia, Narsingh Yadav, Geeta Phogat=Geeta
@@ -104,7 +104,7 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Dutee Chand, Anju Bobby George=Anju, Shiny Wilson, KM Beenamol, Tintu Luka
 3 Lalita Babar, Sudha Singh, OP Jaisha, Kavita Raut, Seema Punia, Krishna Poonia, Annu Rani, Kamalpreet Kaur
 4 Tajinderpal Singh Toor=Toor, Tejaswin Shankar, Avinash Sable, Murali Sreeshankar, Jeswin Aldrin, Praveen Chithravel, Eldhose Paul, Kishore Jena
-5 Saraswati Saha, Jyotirmoyee Sikdar, MR Poovamma, Nirmala Sheoran, DP Manu, Rohit Yadav, Sarvesh Kushare, Arokia Rajiv, Muhammed Anas, Noah Nirmal Tom, Amoj Jacob, Naganathan Pandi, Rajesh Ramesh, Muhammed Ajmal, Santhosh Kumar, Jabir MP, Amlan Borgohain, Srabani Nanda, Dhanalakshmi Sekar, Arpinder Singh, Renjith Maheshwary, Vikas Shive Gowda, Om Prakash Karhana, Navjeet Kaur Dhillon
+5 Saraswati Saha, Jyotirmoyee Sikdar, MR Poovamma, Nirmala Sheoran, DP Manu, Rohit Yadav, Sarvesh Kushare, Arokia Rajiv, Muhammed Anas, Noah Nirmal Tom, Amoj Jacob, Naganathan Pandi, Rajesh Ramesh, Muhammed Ajmal, Santhosh Kumar, Jabir MP, Amlan Borgohain, Srabani Nanda, Dhanalakshmi Sekar, Arpinder Singh, Renjith Maheshwary, Vikas Shive Gowda, Om Prakash Karhana, Navjeet Kaur Dhillon, Jinson Johnson, Mohammed Afsal, Jyothi Yarraji, Shaili Singh, K T Irfan, Sandeep Kumar
 ? chef | Name a famous Indian chef | भारत का कोई मशहूर शेफ़ बताओ | p
 1 Sanjeev Kapoor=Kapoor, Vikas Khanna, Kunal Kapur, Ranveer Brar
 2 Garima Arora, Atul Kochhar, Vineet Bhatia, Anjum Anand, Madhur Jaffrey
@@ -122,7 +122,7 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Dia Mirza, Yukta Mookhey, Celina Jaitly, Neha Dhupia, Gul Panag, Tanushree Dutta
 3 Harnaaz Sandhu, Manasa Varanasi, Suman Rao, Sini Shetty, Nandini Gupta, Rhea Singha, Vanya Mishra, Navneet Kaur Dhillon
 4 Aditi Arya, Priyadarshini Chatterjee, Sayali Bhagat, Amrita Thapar, Manasvi Mamgai, Milind Soman, Arjun Rampal, John Abraham
-5 Rahul Dev, Ujjwala Raut, Lakshmi Menon, Diana Penty, Evelyn Sharma, Bruna Abdullah, Nargis Fakhri, Lisa Haydon, Esha Gupta, Shazahn Padamsee, Pia Trivedi, Deepti Gujral, Aanchal Kumar, Candice Pinto, Indrani Dasgupta
+5 Rahul Dev, Ujjwala Raut, Lakshmi Menon, Diana Penty, Evelyn Sharma, Bruna Abdullah, Nargis Fakhri, Lisa Haydon, Esha Gupta, Shazahn Padamsee, Pia Trivedi, Deepti Gujral, Aanchal Kumar, Candice Pinto, Indrani Dasgupta, Pooja Chopra, Parvathy Omanakuttan, Kanishtha Dhankar, Anukriti Gusain, Noyonita Lodh, Srinidhi Shetty
 ? classicalmusician | Name an Indian classical musician | भारत का कोई शास्त्रीय संगीतकार बताओ | p
 1 MS Subbulakshmi=Subbulakshmi, Bismillah Khan, Ravi Shankar, Bhimsen Joshi
 2 Hariprasad Chaurasia, Shivkumar Sharma, Zakir Hussain, Alla Rakha, Amjad Ali Khan
@@ -134,7 +134,7 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Kelucharan Mohapatra, Padma Subrahmanyam, Mallika Sarabhai, Mrinalini Sarabhai, Rukmini Devi Arundale, Balasaraswati
 3 Shambhu Maharaj, Lachhu Maharaj, Sitara Devi, Gopi Krishna, Kumudini Lakhia, Saroja Vaidyanathan
 4 Raja Reddy, Radha Reddy, Vempati Chinna Satyam, Kalamandalam Krishnan Nair, Kalamandalam Gopi, Guru Gopinath, Uday Shankar
-5 Daksha Sheth, Aditi Mangaldas, Shovana Narayan, Bharati Shivaji, Sunayana Hazarilal, Saswati Sen, Uma Sharma, Protima Bedi, Chandralekha, Anita Ratnam, Leela Samson, Rama Vaidyanathan, A Lakshmanaswamy, Narendra Sharma
+5 Daksha Sheth, Aditi Mangaldas, Shovana Narayan, Bharati Shivaji, Sunayana Hazarilal, Saswati Sen, Uma Sharma, Protima Bedi, Chandralekha, Anita Ratnam, Leela Samson, Rama Vaidyanathan, A Lakshmanaswamy, Narendra Sharma, Swapna Sundari, Vyjayanthimala, Hema Malini, Shobana, Chitra Visweswaran, Vani Ganapathy, Geeta Chandran, Malavika Sarukkai, Sharmila Biswas, Madhavi Mudgal
 ? painter | Name a famous Indian painter or artist | भारत का कोई मशहूर चित्रकार बताओ | p
 1 MF Husain=Husain, Raja Ravi Varma=Ravi Varma, Amrita Sher-Gil=Amrita Shergil, Nandalal Bose
 2 Jamini Roy, Abanindranath Tagore, Rabindranath Tagore, Tyeb Mehta, FN Souza=Souza, SH Raza=Raza
