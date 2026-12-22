@@ -67,19 +67,19 @@
 2 Madhuri Dixit, Kajol, Rani Mukerji, Priyanka Chopra, Kareena Kapoor, Sridevi, Vidya Balan
 3 Juhi Chawla, Karisma Kapoor, Tabu, Preity Zinta, Anushka Sharma, Kriti Sanon, Shraddha Kapoor, Kangana Ranaut, Sonam Kapoor, Jacqueline Fernandez
 4 Rekha, Hema Malini, Jaya Bachchan, Sharmila Tagore, Waheeda Rehman, Nutan, Meena Kumari, Sadhana, Zeenat Aman, Parveen Babi, Dimple Kapadia, Amrita Singh, Raveena Tandon, Urmila Matondkar, Manisha Koirala, Ameesha Patel, Bipasha Basu, Lara Dutta, Sara Ali Khan, Janhvi Kapoor, Ananya Panday, Kiara Advani, Disha Patani, Taapsee Pannu, Bhumi Pednekar, Richa Chadha, Sanya Malhotra
-5 Mala Sinha, Vyjayanthimala, Nargis, Suraiya, Madhubala, Geeta Bali, Nimmi, Bina Rai, Shabana Azmi, Smita Patil, Deepti Naval, Tanuja, Pooja Bhatt, Farah Naaz, Saira Banu, Mumtaz, Aruna Irani, Asha Parekh, Nanda, Kalpana Mohan
+5 Mala Sinha, Vyjayanthimala, Nargis, Suraiya, Madhubala, Geeta Bali, Nimmi, Bina Rai, Shabana Azmi, Smita Patil, Deepti Naval, Tanuja, Pooja Bhatt, Farah Naaz, Saira Banu, Mumtaz, Aruna Irani, Asha Parekh, Nanda, Kalpana Mohan, Radhika Apte, Konkona Sen Sharma, Nandita Das, Neetu Singh, Tina Ambani, Padmini Kolhapure, Meenakshi Seshadri, Bhagyashree, Twinkle Khanna, Sushmita Sen, Dia Mirza, Sonakshi Sinha, Parineeti Chopra, Rashmika Mandanna, Nushrratt Bharuccha
 ? director | Name a Hindi film director | हिंदी फ़िल्मों का कोई निर्देशक बताओ | p
 1 Rajkumar Hirani=Hirani, Sanjay Leela Bhansali=Bhansali, Karan Johar, Rohit Shetty
 2 Yash Chopra, Manmohan Desai, Ramesh Sippy, Vidhu Vinod Chopra, Anurag Kashyap, Zoya Akhtar, Farhan Akhtar, Imtiaz Ali, Kabir Khan, Ayan Mukerji, Siddharth Anand, Aditya Chopra
 3 Prakash Jha, Ram Gopal Varma, Mahesh Bhatt, Subhash Ghai, David Dhawan, Indra Kumar, Sooraj Barjatya, Ashutosh Gowariker, Anubhav Sinha, Sriram Raghavan, Vishal Bhardwaj, Dibakar Banerjee, Shoojit Sircar, Anurag Basu, Meghna Gulzar, Gauri Shinde, Nitesh Tiwari, Sujoy Ghosh, Abbas-Mustan, Rajkumar Santoshi
 4 Bimal Roy, Mehboob Khan, Guru Dutt, Raj Kapoor, Vijay Anand, BR Chopra, Shakti Samanta, Manoj Kumar, Hrishikesh Mukherjee, Basu Chatterjee, Sai Paranjpye, Govind Nihalani, Shyam Benegal, Sudhir Mishra, Ketan Mehta, Kundan Shah, Aziz Mirza, Vikramaditya Motwane, Neeraj Ghaywan, Abhishek Chaubey
-5 Chetan Anand, K Asif, Sohrab Modi, V Shantaram, Ardeshir Irani, Himanshu Rai, Kidar Sharma, Lekh Tandon, Satyen Bose, Dulal Guha, Asit Sen, Phani Majumdar, Mohan Segal, Tarun Majumdar
+5 Chetan Anand, K Asif, Sohrab Modi, V Shantaram, Ardeshir Irani, Himanshu Rai, Kidar Sharma, Lekh Tandon, Satyen Bose, Dulal Guha, Asit Sen, Phani Majumdar, Mohan Segal, Tarun Majumdar, Prakash Mehra, Anees Bazmee, Priyadarshan, Amit Sharma, Ali Abbas Zafar, Rakeysh Omprakash Mehra, Pooja Bhatt, Hansal Mehta
 ? comic | Name a Hindi film comedian or comic actor | हिंदी फ़िल्मों का कोई कॉमेडियन बताओ | p
 1 Johnny Lever, Govinda, Paresh Rawal, Kader Khan
 2 Asrani, Shakti Kapoor, Rajpal Yadav, Sanjay Mishra, Boman Irani, Arshad Warsi
 3 Mehmood, Jagdeep, Deven Verma, Paintal, Tinnu Anand, Satish Kaushik, Anupam Kher, Chunky Pandey, Riteish Deshmukh, Tusshar Kapoor, Aparshakti Khurana, Varun Sharma, Vijay Raaz
 4 Mukri, Keshto Mukherjee, Agha, Johnny Walker, Om Prakash, Rajendra Nath, Birbal, Viju Khote, Yunus Parvez, Mushtaq Khan, Harish Patel, Razak Khan, Rakesh Bedi, Shekhar Suman
-5 Polson, Tun Tun, Leela Mishra, Lalita Pawar, Guddi Maruti, Ravi Baswani, Jankidas, Dhumal, Sudhir, Manorama
+5 Polson, Tun Tun, Leela Mishra, Lalita Pawar, Guddi Maruti, Ravi Baswani, Jankidas, Dhumal, Sudhir, Manorama, Utpal Dutt, Rajesh Sharma, Manoj Pahwa, Deepak Dobriyal, Kumud Mishra, Saurabh Shukla, Tiku Talsania, Dinesh Hingoo
 ? webseries | Name an Indian web series | भारत की कोई वेब सीरीज़ बताओ
 1 Mirzapur, Sacred Games, Panchayat, Scam 1992
 2 The Family Man, Kota Factory, Gullak, Paatal Lok, Asur, Delhi Crime, Made in Heaven, Permanent Roommates
