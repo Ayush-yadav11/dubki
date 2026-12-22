@@ -85,117 +85,117 @@
 2 Tulsi, Ashoka, Gulmohar, Amaltas, Sal, Teak=Sagwan
 3 Deodar, Pine, Eucalyptus, Rubber, Coconut, Palm, Sandalwood=Chandan
 4 Babool, Ber, Jamun, Arjun, Shisham, Khair, Bamboo=Bans, Kadam, Semal, Mahua
-5 Chir pine, Blue pine, Fir, Spruce, Juniper, Rhododendron=Burans, Silver oak, Jacaranda, Rain tree, Copper pod, Coral tree, Palash, Kusum, Harad, Baheda, Amla, Karanj, Pilkhan, Siris, Imli=Tamarind
+5 Chir pine, Blue pine, Fir, Spruce, Juniper, Rhododendron=Burans, Silver oak, Jacaranda, Rain tree, Copper pod, Coral tree, Palash, Kusum, Harad, Baheda, Amla, Karanj, Pilkhan, Siris, Imli=Tamarind, Khejri, Kachnar, Rohida, Bel, Gular, Raktachandan, Kadamb
 
 ? flower | Name a flower grown in India | भारत में उगाया जाने वाला कोई फूल बताओ
 1 Rose=Gulab, Lotus=Kamal, Marigold=Genda, Jasmine=Chameli
 2 Sunflower=Surajmukhi, Hibiscus=Gudhal, Lily, Orchid, Dahlia, Chrysanthemum=Guldaudi
 3 Bougainvillea, Ixora, Oleander=Kaner, Periwinkle=Sadabahar, Poppy, Petunia, Gerbera, Tuberose=Rajnigandha
 4 Crossandra, Balsam, Cosmos, Zinnia, Aster, Carnation, Pansy, Daffodil, Tulip, Gladiolus, Larkspur
-5 Kadamba, Palash, Parijat, Champak, Bakul, Bluebell, Morning glory, Rangoon creeper
+5 Kadamba, Palash, Parijat, Champak, Bakul, Bluebell, Morning glory, Rangoon creeper, Canna, Dianthus, Sweet pea, Snapdragon, Hollyhock, Calendula, Alyssum, Portulaca, Celosia, Amaranthus, Salvia, Begonia, Anthurium, Heliconia
 
 ? script | Name a script used in India | भारत में इस्तेमाल होने वाली कोई लिपि बताओ
 1 Devanagari, Tamil, Bengali, Gurmukhi
 2 Gujarati, Odia=Oriya, Telugu, Kannada, Malayalam, Urdu
 3 Assamese, Meitei Mayek=Manipuri, Ol Chiki, Brahmi, Kharosthi, Grantha
 4 Sharada, Modi, Kaithi, Takri, Ranjana, Lepcha, Limbu, Newari, Ahom, Chakma
-5 Sora Sompeng, Warang Citi, Tulu-Tigalari, Masaram Gondi, Dogra, Siddham, Vatteluttu, Kolezhuthu, Mahajani, Multani, Bhattiprolu
+5 Sora Sompeng, Warang Citi, Tulu-Tigalari, Masaram Gondi, Dogra, Siddham, Vatteluttu, Kolezhuthu, Mahajani, Multani, Bhattiprolu, Saurashtra, Khojki, Landa, Tibetan, Tulu Script, Kodava Script
 
 ? gharana | Name a Hindustani music gharana | हिंदुस्तानी संगीत का कोई घराना बताओ
 1 Gwalior, Kirana, Agra, Jaipur-Atrauli
 2 Rampur-Sahaswan, Benaras, Mewati, Patiala
 3 Bhendi Bazaar, Indore, Senia, Dagar, Maihar
 4 Shahjahanpur, Bishnupur, Delhi, Qawwal Bacchon, Kasur, Sham Chaurasi, Talwandi
-5 Lucknow, Hapur, Sikar, Jodhpur, Atrauli, Rampur
+5 Lucknow, Hapur, Sikar, Jodhpur, Atrauli, Rampur, Sahaswan, Kolhapur, Mysore, Travancore
 
 ? exam | Name an entrance exam taken in India | भारत में दिया जाने वाला कोई प्रवेश परीक्षा बताओ
 1 JEE, NEET, UPSC, CAT
 2 GATE, CLAT, NDA, CUET, BITSAT
 3 VITEEE, SRMJEEE, NIFT, NID, CEED, UCEED, AIIMS, JIPMER, ICAR
 4 CA Foundation, MAT, XAT, SNAP, NMAT, IIFT, CMAT, ATMA, IPMAT, NPAT, SET, AILET
-5 NCHM JEE, NATA, NEET PG, INI CET, LSAT India, GMAT, GRE, TOEFL, IELTS, SAT, KVPY, NTSE, JEE Advanced
+5 NCHM JEE, NATA, NEET PG, INI CET, LSAT India, GMAT, GRE, TOEFL, IELTS, SAT, KVPY, NTSE, JEE Advanced, CDS, AFCAT, CAPF, SSC CGL, SSC CHSL, IBPS PO, SBI PO, RBI Grade B, LIC AAO, RRB NTPC, CTET, UGC NET, CSIR NET, COMEDK, WBJEE, MHT CET, KCET, AP EAMCET, TS EAMCET, KEAM, KIITEE
 
 ? trophy | Name a domestic sports trophy in India | भारत की कोई घरेलू खेल ट्रॉफ़ी बताओ
 1 Ranji Trophy, Duleep Trophy, Irani Cup, Vijay Hazare Trophy
 2 Syed Mushtaq Ali Trophy, Deodhar Trophy, Santosh Trophy, Durand Cup
 3 Federation Cup, Nehru Cup, Agha Khan Cup, Rangaswamy Cup, Beighton Cup
 4 Subroto Cup, Azlan Shah Cup, Cooch Behar Trophy, Vijay Merchant Trophy, Vinoo Mankad Trophy, Kuppuswamy Naidu Trophy
-5 C.K. Nayudu Trophy, Buchi Babu Trophy, Moin-ud-Dowla Gold Cup, Bombay Gold Cup, Scindia Gold Cup, Indira Gandhi Gold Cup
+5 C.K. Nayudu Trophy, Buchi Babu Trophy, Moin-ud-Dowla Gold Cup, Bombay Gold Cup, Scindia Gold Cup, Indira Gandhi Gold Cup, NKP Salve Challenger Trophy, Rohinton Baria Trophy, Vizzy Trophy, MA Chidambaram Trophy
 
 ? newspaper | Name an Indian newspaper | भारत का कोई अख़बार बताओ
 1 Times of India, Hindustan Times, The Hindu, Indian Express
 2 Dainik Bhaskar, Dainik Jagran, Amar Ujala, Navbharat Times
 3 Maharashtra Times, Loksatta, Sakal, Lokmat, Ananda Bazar Patrika, Bartaman
 4 Eenadu, Sakshi, Andhra Jyothi, Dinamalar, Daily Thanthi, Mathrubhumi, Malayala Manorama, Deshabhimani
-5 Deccan Herald, Prajavani, Udayavani, Vijay Karnataka, Sandesh, Gujarat Samachar, Divya Bhaskar, Punjab Kesari, Ajit, The Tribune, Deccan Chronicle, The Telegraph, Business Standard, Economic Times, Mint, DNA, Mid-Day
+5 Deccan Herald, Prajavani, Udayavani, Vijay Karnataka, Sandesh, Gujarat Samachar, Divya Bhaskar, Punjab Kesari, Ajit, The Tribune, Deccan Chronicle, The Telegraph, Business Standard, Economic Times, Mint, DNA, Mid-Day, Rajasthan Patrika, Nai Dunia, Hari Bhoomi, Jansatta, The Statesman, The Pioneer, Free Press Journal, National Herald, Business Line, Sanmarg, Hindustan
 
 ? tvchannel | Name an Indian TV channel | भारत का कोई टीवी चैनल बताओ
 1 Star Plus, Zee TV, Sony, Colors
 2 Sab TV, Star Bharat, &TV, DD National, DD News
 3 Aaj Tak, NDTV, India Today, ABP News, Republic, Times Now, CNN-News18, Zee News, News18 India
 4 Star Sports, Sony Sports, Star Gold, Zee Cinema, Set Max, B4U, MTV, Pogo, Hungama
-5 Star Utsav, Dangal, Big Magic, Shemaroo, Goldmines, Zee Anmol, Ten Sports, Star Pravah, Colors Marathi, Zee Marathi, Star Jalsha, Zee Bangla, Asianet, Vijay TV, Star Maa, Gemini TV, Sun TV, Udaya TV, Surya TV
+5 Star Utsav, Dangal, Big Magic, Shemaroo, Goldmines, Zee Anmol, Ten Sports, Star Pravah, Colors Marathi, Zee Marathi, Star Jalsha, Zee Bangla, Asianet, Vijay TV, Star Maa, Gemini TV, Sun TV, Udaya TV, Surya TV, DD Sports, DD Bharati, DD Kisan, DD India, Sansad TV, Zee Business, CNBC Awaaz, CNBC-TV18, Mirror Now, News Nation, Sudarshan News, Zee Hindustan, IBC24
 
 ? airline | Name an Indian airline, past or present | भारत की कोई एयरलाइन बताओ, आज की या पुरानी
 1 Air India, IndiGo, SpiceJet, Vistara
 2 Jet Airways, Kingfisher, GoAir, AirAsia India, Akasa Air, Air India Express
 3 Alliance Air, Indian Airlines, Air Deccan, Deccan, Sahara Airlines, Paramount, MDLR, Jagson
 4 Air Costa, Zoom, Air Pegasus, TruJet, Star Air, Fly91, Air India Regional, Pawan Hans
-5 Kingfisher Red, Air Sahara, East-West Airlines, Damania Airways, NEPC Airlines, ModiLuft, Gujarat Airways, Archana Airways, Span Air
+5 Kingfisher Red, Air Sahara, East-West Airlines, Damania Airways, NEPC Airlines, ModiLuft, Gujarat Airways, Archana Airways, Span Air, JetLite, Jet Konnect, Vayudoot, Bharat Airways, Deccan Airways, Airways India, Himalayan Aviation
 
 ? phonebrand | Name a mobile phone brand sold in India | भारत में बिकने वाला कोई मोबाइल फ़ोन ब्रांड बताओ
 1 Samsung, Xiaomi, Realme, Oppo
 2 Vivo, OnePlus, Apple, Nokia, Motorola
 3 Micromax, Lava, Karbonn, Intex, Spice, Sony, LG
 4 HTC, Asus, iQOO, Poco, Nothing, Infinix, Tecno, Gionee, Lenovo, Huawei, Honor, Google
-5 BlackBerry, Maxx, Zen, Videocon, Onida, BPL, Philips, Panasonic, Sharp, Alcatel, Coolpad, LeEco, Meizu
+5 BlackBerry, Maxx, Zen, Videocon, Onida, BPL, Philips, Panasonic, Sharp, Alcatel, Coolpad, LeEco, Meizu, Itel, Jio, Wing, Forme, Kechaoda
 
 ? app | Name a mobile app popular in India | भारत में मशहूर कोई मोबाइल ऐप बताओ
 1 WhatsApp, Facebook, Instagram, YouTube
 2 Paytm, PhonePe, Google Pay, Amazon, Flipkart
 3 Swiggy, Zomato, Uber, Ola, Snapchat, Telegram, Twitter=X, ShareChat
 4 MX Player, Hotstar=Disney+ Hotstar, Netflix, Spotify, Gaana, JioSaavn, Meesho, Myntra
-5 Cred, Zepto, Blinkit, Dunzo, Rapido, BigBasket, Nykaa, Dream11, Ludo King, BHIM, DigiLocker, Google Maps, Truecaller, Moj, Josh, Roposo
+5 Cred, Zepto, Blinkit, Dunzo, Rapido, BigBasket, Nykaa, Dream11, Ludo King, BHIM, DigiLocker, Google Maps, Truecaller, Moj, Josh, Roposo, Dailyhunt, Inshorts, Groww, Zerodha Kite, Upstox, Angel One, PolicyBazaar, Practo, 1mg, PharmEasy, Urban Company, NoBroker, OLX, Quikr, Cars24, CarDekho, Spinny, Zoomcar
 
 ? nationalpark | Name a national park in India | भारत का कोई राष्ट्रीय उद्यान बताओ
 1 Jim Corbett, Ranthambore, Kaziranga, Gir
 2 Sundarbans, Kanha, Bandhavgarh, Pench, Tadoba, Satpura
 3 Bandipur, Nagarhole, Mudumalai, Periyar, Eravikulam, Silent Valley, Anamalai, Parambikulam, Wayanad, Bannerghatta
 4 Nagarjuna Sagar, Srisailam, Kawal, Simlipal, Bhitarkanika, Satkosia, Keoladeo, Sariska, Mukundara, Desert National Park
-5 Valley of Flowers, Nanda Devi, Hemis, Kishtwar, Dachigam, Salim Ali, Manas, Nameri, Orang, Dibru-Saikhowa, Namdapha, Mouling, Balphakram, Nokrek, Keibul Lamjao, Campbell Bay, Galathea, Mathikettan Shola, Anamudi Shola
+5 Valley of Flowers, Nanda Devi, Hemis, Kishtwar, Dachigam, Salim Ali, Manas, Nameri, Orang, Dibru-Saikhowa, Namdapha, Mouling, Balphakram, Nokrek, Keibul Lamjao, Campbell Bay, Galathea, Mathikettan Shola, Anamudi Shola, Anshi, Dandeli, Bhagwan Mahavir, Mollem, Bondla, Chinnar, Pampadum Shola, Grass Hills, Karian Shola, Mukurthi
 
 ? dam | Name a dam in India | भारत का कोई बाँध बताओ
 1 Bhakra Nangal=Bhakra, Hirakud, Sardar Sarovar, Tehri
 2 Nagarjuna Sagar, Tungabhadra, Mettur, Koyna, Rihand, Farakka
 3 Srisailam, Idukki, Mullaperiyar, Ukai, Kakrapar, Bansagar, Gandhi Sagar, Ranjit Sagar
 4 Salal, Baglihar, Dulhasti, Uri, Chamera, Pong, Nathpa Jhakri, Subansiri, Polavaram, Almatti
-5 Kadana, Dharoi, Supa, Kadra, Linganamakki, Bhadra, Malaprabha, Ghataprabha, Nizamsagar, Singur, Sriram Sagar, Jurala, Prakasam Barrage, Balimela, Rengali, Machkund
+5 Kadana, Dharoi, Supa, Kadra, Linganamakki, Bhadra, Malaprabha, Ghataprabha, Nizamsagar, Singur, Sriram Sagar, Jurala, Prakasam Barrage, Balimela, Rengali, Machkund, Bhatsa, Vaitarna, Upper Vaitarna, Modak Sagar, Tansa, Tulsi, Vihar, Khadakwasla, Panshet, Warasgaon, Temghar, Pawana, Mulshi, Chaskaman, Ujani, Nira, Warna, Radhanagari, Tillari, Jayakwadi, Isapur, Yeldari, Siddheshwar, Vishnupuri, Manjara, Urmodi, Kanher
 
 ? bridge | Name a famous bridge in India | भारत का कोई मशहूर पुल बताओ
 1 Howrah Bridge, Vidyasagar Setu, Bandra-Worli Sea Link, Pamban Bridge
 2 Chenab Bridge, Godavari Bridge, Bogibeel, Dhola-Sadiya, Atal Setu, Signature Bridge
 3 Naini Bridge, Koilwar Bridge, Mahatma Gandhi Setu, Rajendra Setu, Vivekananda Setu, Airoli Bridge, Ellis Bridge, Sardar Bridge
 4 Golden Bridge, Nehru Setu, Jawahar Setu, Vashi Bridge, Thane Creek Bridge, Vasai Creek Bridge, Sone Bridge
-5 Saraighat Bridge, Kolia Bhomora Setu, Naranarayan Setu, Teesta Bridge, Coronation Bridge, Chambal Bridge, Narmada Bridge, Brahmaputra Bridge
+5 Saraighat Bridge, Kolia Bhomora Setu, Naranarayan Setu, Teesta Bridge, Coronation Bridge, Chambal Bridge, Narmada Bridge, Brahmaputra Bridge, Worli-Haji Ali Sea Link, Versova-Bandra Sea Link, Vikramshila Setu, Mahanadi Bridge, Ganga Bridge Patna
 
 ? peak | Name a mountain peak in India | भारत की कोई पर्वत चोटी बताओ
 1 Kangchenjunga, Nanda Devi, Kamet, Anamudi
 2 Saltoro Kangri, Saser Kangri, Mamostong Kangri, Rimo, Hardeol, Trisul, Dunagiri
 3 Doddabetta, Mullayanagiri, Kalsubai, Salher, Guru Shikhar, Parasnath, Dhupgarh, Shillong Peak
 4 Saramati, Phawngpui, Mahendragiri, Arma Konda, Jindhagada, Velliangiri, Agasthyarkoodam, Biligirirangan
-5 Nanda Kot, Panchchuli, Chaukamba, Bhagirathi, Shivling, Meru, Thalay Sagar, Rathong, Kokthang, Kabru, Siniolchu, Pandim
+5 Nanda Kot, Panchchuli, Chaukamba, Bhagirathi, Shivling, Meru, Thalay Sagar, Rathong, Kokthang, Kabru, Siniolchu, Pandim, Nanda Devi East, Tirsuli, Nilkantha, Bandarpunch, Kedarnath Peak, Satopanth, Balakun, Kedar Dome, Manda, Jogin
 
 ? waterfall | Name a waterfall in India | भारत का कोई जलप्रपात बताओ
 1 Kunchikal, Jog=Gersoppa, Dudhsagar, Athirappilly
 2 Barehipani, Hogenakkal, Chitrakote, Dhuandhar, Nohkalikai
 3 Nohsngithiang, Kynrem, Vantawng, Duduma, Joranda, Shivasamudram, Kutralam, Palaruvi
 4 Soochipara, Meenmutty, Vazhachal, Thoseghar, Lingmala, Bhagsu, Kempty, Siruvani
-5 Amboli, Sathodi, Magod, Unchalli, Iruppu, Abbey, Chunchi, Gokak
+5 Amboli, Sathodi, Magod, Unchalli, Iruppu, Abbey, Chunchi, Gokak, Khandadhar, Hundru, Lodh Falls, Panchghagh, Krangsuri, Bishop Falls
 
 ? lake | Name a lake in India | भारत की कोई झील बताओ
 1 Wular, Dal, Chilika, Vembanad
 2 Sambhar, Loktak, Pulicat, Kolleru, Ashtamudi, Pichola
 3 Fateh Sagar, Hussain Sagar, Upper Lake Bhopal=Bhojtal, Nainital, Bhimtal, Sattal, Renuka, Gobind Sagar
 4 Tsomoriri, Pangong, Tso Kar, Gurudongmar, Chandratal, Roopkund, Suraj Tal, Deepor Beel
-5 Rudrasagar, Sukhna, Berijam, Kodaikanal Lake, Yercaud Lake, Ooty Lake, Nakki Lake, Khajjiar Lake, Prashar Lake, Rewalsar
+5 Rudrasagar, Sukhna, Berijam, Kodaikanal Lake, Yercaud Lake, Ooty Lake, Nakki Lake, Khajjiar Lake, Prashar Lake, Rewalsar, Anchar Lake, Manasbal Lake, Nigeen Lake, Konsar Nag, Tarsar, Gangbal, Sheshnag, Hokera
 `);
