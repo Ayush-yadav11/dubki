@@ -143,19 +143,19 @@ window.DUBKI_BANK = String.raw`
 
 # filmein | Films | फ़िल्में
 ? srk | Name a film Shah Rukh Khan has acted in | शाहरुख़ ख़ान की कोई फ़िल्म बताओ
-1 Dilwale Dulhania Le Jayenge=DDLJ, Kuch Kuch Hota Hai=KKHH, Jawan, Pathaan, Chennai Express, Om Shanti Om
-2 Kabhi Khushi Kabhie Gham=K3G=KKKG, Chak De India=Chak De, Don, Kal Ho Naa Ho=KHNH, Devdas, Baazigar, Main Hoon Na, My Name Is Khan, Dunki, Raees, Darr
+1 Dilwale Dulhania Le Jayenge=DDLJ=Dilwale Dulhaniya Le Jayenge, Kuch Kuch Hota Hai=KKHH=Kuch Kuch Hota Hain, Jawan, Pathaan, Chennai Express, Om Shanti Om
+2 Kabhi Khushi Kabhie Gham=K3G=KKKG=Kabhi Khushi Kabhi Gham, Chak De India=Chak De, Don, Kal Ho Naa Ho=KHNH, Devdas, Baazigar, Main Hoon Na, My Name Is Khan, Dunki, Raees, Darr
 3 Swades, Dil To Pagal Hai=DTPH, Veer-Zaara=Veer Zara, Mohabbatein, Karan Arjun, Happy New Year, Dilwale, Zero, Ra.One=Ra One, Fan, Dear Zindagi, Jab Tak Hai Jaan, Rab Ne Bana Di Jodi, Don 2, Kabhi Alvida Naa Kehna=KANK, Jab Harry Met Sejal, Pardes
 4 Dil Se, Deewana, Kabhi Haan Kabhi Naa, Koyla, Yes Boss, Baadshah, Asoka=Ashoka, Josh, Chalte Chalte, Anjaam, Paheli, Billu=Billu Barber, Raju Ban Gaya Gentleman, Phir Bhi Dil Hai Hindustani, Duplicate, Ram Jaane, Trimurti, Brahmastra
 5 Maya Memsaab, Hey Ram, Oh Darling Yeh Hai India, King Uncle, Chamatkar, Dil Aashna Hai, English Babu Desi Mem, Chaahat, Guddu, Zamaana Deewana, One 2 Ka 4, Hum Tumhare Hain Sanam, Idiot, In Which Annie Gives It Those Ones, Army, Shakti The Power=Shakti
 ? aamir | Name a film Aamir Khan has acted in | आमिर ख़ान की कोई फ़िल्म बताओ
 1 3 Idiots=Three Idiots, Dangal, PK, Lagaan
-2 Taare Zameen Par=TZP, Ghajini, Rang De Basanti=RDB, Dhoom 3, Laal Singh Chaddha, Sitaare Zameen Par
-3 Dil Chahta Hai=DCH, Raja Hindustani, Sarfarosh, Fanaa, Andaz Apna Apna, Thugs of Hindostan, Ghulam, Qayamat Se Qayamat Tak=QSQT, Ishq, Secret Superstar
-4 Jo Jeeta Wohi Sikandar=JJWS, Dil, Rangeela, Talaash, Mangal Pandey=Mangal Pandey The Rising=The Rising, Dil Hai Ke Manta Nahin, Mann, Mela, Hum Hain Rahi Pyar Ke, Akele Hum Akele Tum, Dhobi Ghat
+2 Taare Zameen Par=TZP=Tare Zameen Par, Ghajini, Rang De Basanti=RDB=Rang De Basanti, Dhoom 3, Laal Singh Chaddha, Sitaare Zameen Par
+3 Dil Chahta Hai=DCH, Raja Hindustani, Sarfarosh, Fanaa, Andaz Apna Apna, Thugs of Hindostan, Ghulam, Qayamat Se Qayamat Tak=QSQT=Qayamat Se Qayamat, Ishq, Secret Superstar
+4 Jo Jeeta Wohi Sikandar=JJWS=Jo Jeeta Wohi Sikander, Dil, Rangeela, Talaash, Mangal Pandey=Mangal Pandey The Rising=The Rising, Dil Hai Ke Manta Nahin, Mann, Mela, Hum Hain Rahi Pyar Ke, Akele Hum Akele Tum, Dhobi Ghat
 5 Raakh, Holi, 1947 Earth=Earth, Baazi, Love Love Love, Awwal Number, Tum Mere Ho, Deewana Mujh Sa Nahin, Jawani Zindabad, Afsana Pyar Ka, Isi Ka Naam Zindagi, Daulat Ki Jung, Parampara, Aatank Hi Aatank, Yaadon Ki Baaraat
 ? amitabh | Name a film Amitabh Bachchan has acted in | अमिताभ बच्चन की कोई फ़िल्म बताओ
-1 Sholay, Don, Deewaar, Kabhi Khushi Kabhie Gham=K3G=KKKG
+1 Sholay, Don, Deewaar, Kabhi Khushi Kabhie Gham=K3G=KKKG=Kabhi Khushi Kabhi Gham
 2 Zanjeer, Agneepath, Baghban, Coolie, Piku, Pink, Mohabbatein, Amar Akbar Anthony, Silsila, Kalki 2898 AD=Kalki
 3 Anand, Black, Paa, Sarkar, Bunty Aur Babli, Sooryavansham, Shahenshah, Namak Halaal, Chupke Chupke, Hum, Abhimaan, Kabhi Kabhie, Muqaddar Ka Sikandar, Brahmastra, Jhund, 102 Not Out, Uunchai, Badla
 4 Kaala Patthar, Trishul, Laawaris, Namak Haraam, Satte Pe Satta, Shakti, Naseeb, Mard, Mili, Bemisaal, Bhoothnath, Cheeni Kum, Khuda Gawah, Kaalia, Suhaag, Do Aur Do Paanch, Bade Miyan Chote Miyan, Lakshya, Waqt, Khakee, Gulabo Sitabo, Te3n=Teen, Wazir, Aankhen, Sharaabi, The Great Gambler=Great Gambler
@@ -167,37 +167,37 @@ window.DUBKI_BANK = String.raw`
 4 Vikramarkudu=Vikramarkudu, Chatrapathi=Chatrapati, Maryada Ramanna=Maryada Ramanna, Yamadonga, Simhadri
 5 Student No 1=Student Number One=Student No.1, Sye=Sye Telugu
 ? deepika | Name a film Deepika Padukone has acted in | दीपिका पादुकोण की कोई फ़िल्म बताओ
-1 Om Shanti Om, Chennai Express, Padmaavat=Padmavati, Pathaan, Yeh Jawaani Hai Deewani=YJHD
+1 Om Shanti Om, Chennai Express, Padmaavat=Padmavati=Padmavat, Pathaan, Yeh Jawaani Hai Deewani=YJHD=Yeh Jawani Hai Deewani
 2 Bajirao Mastani, Ram-Leela=Goliyon Ki Raasleela Ram Leela, Piku, Jawan, Kalki 2898 AD=Kalki, Fighter, Cocktail, Chhapaak, Happy New Year
 3 Tamasha, Love Aaj Kal, Gehraiyaan, 83, Race 2, Bachna Ae Haseeno, Housefull, Singham Again, xXx Return of Xander Cage=xXx
 4 Finding Fanny, Desi Boyz, Break Ke Baad, Aarakshan, Chandni Chowk to China, Karthik Calling Karthik, Lafangey Parindey, Kochadaiiyaan, Cirkus, Brahmastra
 5 Aishwarya, Khelein Hum Jee Jaan Sey, Billu=Billu Barber, Main Aur Mrs Khanna, Dum Maaro Dum, Bombay Talkies
 ? villain | Name a famous villain from a Hindi film | हिंदी फ़िल्मों का कोई मशहूर विलेन किरदार बताओ
-1 Gabbar Singh=Gabbar, Mogambo
-2 Shakaal, Crime Master Gogo=Gogo, Alauddin Khilji=Khilji=Allauddin Khilji, Kancha Cheena=Kancha
+1 Gabbar Singh=Gabbar=Gabbar Singh, Mogambo=Mogambo
+2 Shakaal=Shakal, Crime Master Gogo=Gogo=Crime Master Gogo, Alauddin Khilji=Khilji=Allauddin Khilji=Allaudin Khilji, Kancha Cheena=Kancha=Kancha Cheena
 3 Dr Dang=Doctor Dang, Langda Tyagi, Teja, Ramadhir Singh, Jim, Sikandar Khilji
 4 Bad Man=Badman, Lajja Shankar Pandey, Gokul Pandit, Bhiku Mhatre, Balwant Rai=Balwant Rai Chautala, Jaikant Shikre, Lion=Loin, Rauf Lala, Chedi Singh, Raaka, Captain Russell, Sir Judah=Judah
 5 Katya=Kaatya, Jagira, Kesariya Vilayati, Maharani, Jagavar Chaudhary=Jagavar, General Dong=Dong, Ballu, Bulla, Sukhi Lala
 ? filmfare | Name a film that won the Filmfare Award for Best Film | फ़िल्मफ़ेयर का बेस्ट फ़िल्म अवॉर्ड जीतने वाली कोई फ़िल्म बताओ
-1 Dilwale Dulhania Le Jayenge=DDLJ, 3 Idiots=Three Idiots, Lagaan, Dangal, Gully Boy
-2 Kuch Kuch Hota Hai=KKHH, Mother India, Devdas, Taare Zameen Par=TZP, Rang De Basanti=RDB, Queen, Bhaag Milkha Bhaag=BMB, Barfi, Hum Aapke Hain Koun=HAHK, Zindagi Na Milegi Dobara=ZNMD, 12th Fail=Twelfth Fail, Laapataa Ladies
-3 Mughal-e-Azam, Deewaar, Veer-Zaara=Veer Zara, Raazi, Bajirao Mastani, Shershaah, Gangubai Kathiawadi=Gangubai, Black, Jodhaa Akbar, Dabangg, Kaho Naa Pyaar Hai=KNPH, Koi Mil Gaya=KMG, Anand, Raja Hindustani, Dil To Pagal Hai=DTPH, Hum Dil De Chuke Sanam=HDDCS, Maine Pyar Kiya=MPK
-4 Hindi Medium, Thappad, Guide, Aradhana, Qayamat Se Qayamat Tak=QSQT, Jo Jeeta Wohi Sikandar=JJWS, Lamhe, Ghayal, Ram Teri Ganga Maili, Hum Hain Rahi Pyar Ke, Khubsoorat, Madhumati, Do Bigha Zamin, Shakti, Bandini, Upkar, Ardh Satya
+1 Dilwale Dulhania Le Jayenge=DDLJ=Dilwale Dulhaniya Le Jayenge, 3 Idiots=Three Idiots, Lagaan, Dangal, Gully Boy
+2 Kuch Kuch Hota Hai=KKHH=Kuch Kuch Hota Hain, Mother India, Devdas, Taare Zameen Par=TZP=Tare Zameen Par, Rang De Basanti=RDB=Rang De Basanti, Queen, Bhaag Milkha Bhaag=BMB=Bhag Milkha Bhag, Barfi, Hum Aapke Hain Koun=HAHK, Zindagi Na Milegi Dobara=ZNMD=Zindagi Na Milegi Dobara, 12th Fail=Twelfth Fail, Laapataa Ladies
+3 Mughal-e-Azam, Deewaar, Veer-Zaara=Veer Zara, Raazi, Bajirao Mastani, Shershaah, Gangubai Kathiawadi=Gangubai, Black, Jodhaa Akbar, Dabangg, Kaho Naa Pyaar Hai=KNPH, Koi Mil Gaya=KMG, Anand, Raja Hindustani, Dil To Pagal Hai=DTPH, Hum Dil De Chuke Sanam=HDDCS=Hum Dil De Chuke Sanam, Maine Pyar Kiya=MPK
+4 Hindi Medium, Thappad, Guide, Aradhana, Qayamat Se Qayamat Tak=QSQT=Qayamat Se Qayamat, Jo Jeeta Wohi Sikandar=JJWS=Jo Jeeta Wohi Sikander, Lamhe, Ghayal, Ram Teri Ganga Maili, Hum Hain Rahi Pyar Ke, Khubsoorat, Madhumati, Do Bigha Zamin, Shakti, Bandini, Upkar, Ardh Satya
 5 Boot Polish, Jagriti, Jhanak Jhanak Payal Baaje, Sujata, Jis Desh Mein Ganga Behti Hai, Sahib Bibi Aur Ghulam, Dosti, Himalay Ki God Mein=Himalaya Ki God Mein, Brahmachari, Khilona, Be-Imaan=Beimaan, Anuraag, Rajnigandha, Mausam, Bhumika, Main Tulsi Tere Aangan Ki, Junoon, Kalyug, Sparsh
 ? salman | Name a film Salman Khan has acted in | सलमान ख़ान की कोई फ़िल्म बताओ
 1 Maine Pyar Kiya, Hum Aapke Hain Koun=HAHK, Bajrangi Bhaijaan, Dabangg
-2 Hum Saath Saath Hain, Karan Arjun, Judwaa, Hum Dil De Chuke Sanam=HDDCS, Tere Naam, Sultan, Tiger Zinda Hai, Andaz Apna Apna
+2 Hum Saath Saath Hain, Karan Arjun, Judwaa, Hum Dil De Chuke Sanam=HDDCS=Hum Dil De Chuke Sanam, Tere Naam, Sultan, Tiger Zinda Hai, Andaz Apna Apna
 3 Pyar Kiya To Darna Kya, Biwi No 1, Mujhse Shaadi Karogi, No Entry, Partner, Wanted, Bodyguard, Ek Tha Tiger, Prem Ratan Dhan Payo, Bharat, Tiger 3, Saajan, Jeet, Judaai, Race 3
 4 Chal Mere Bhai, Har Dil Jo Pyar Karega, Kahin Pyaar Na Ho Jaaye, Chori Chori Chupke Chupke, Tumko Na Bhool Paayenge, Yeh Hai Jalwa, Hello Brother, Auzaar, Bandhan, Jab Pyaar Kisise Hota Hai, Dulhan Hum Le Jayenge, Ready, Veer, London Dreams, Yuvvraaj, God Tussi Great Ho, Dabangg 2, Dabangg 3, Radhe, Kisi Ka Bhai Kisi Ki Jaan, Antim, Tubelight
 5 Veergati, Nishchay, Jaagruti, Pathar Ke Phool, Chandra Mukhi, Sangdil Sanam, Salaami, Andolan, Chaand Kaa Tukdaa, Ek Ladka Ek Ladki, Suryavanshi, Baaghi, Sanam Bewafa, Love, Kurbaan, Hello
 ? hrithik | Name a film Hrithik Roshan has acted in | ऋतिक रोशन की कोई फ़िल्म बताओ
-1 Kaho Naa Pyaar Hai, Kabhi Khushi Kabhie Gham=K3G=KKKG, Koi Mil Gaya=KMG, Krrish
-2 Dhoom 2, Jodhaa Akbar, Zindagi Na Milegi Dobara=ZNMD, Agneepath, War, Super 30
+1 Kaho Naa Pyaar Hai, Kabhi Khushi Kabhie Gham=K3G=KKKG=Kabhi Khushi Kabhi Gham, Koi Mil Gaya=KMG, Krrish
+2 Dhoom 2, Jodhaa Akbar, Zindagi Na Milegi Dobara=ZNMD=Zindagi Na Milegi Dobara, Agneepath, War, Super 30
 3 Fiza, Mission Kashmir, Lakshya, Bang Bang, Kaabil, Vikram Vedha, Fighter, Krrish 3
 4 Main Prem Ki Diwani Hoon, Mujhse Dosti Karoge, Kites, Guzaarish, Mohenjo Daro, Luck By Chance
 5 Na Tum Jaano Na Hum, Aap Mujhe Achhe Lagne Lage
 ? ranbir | Name a film Ranbir Kapoor has acted in | रणबीर कपूर की कोई फ़िल्म बताओ
-1 Rockstar, Barfi, Yeh Jawaani Hai Deewani=YJHD, Sanju, Animal
+1 Rockstar, Barfi, Yeh Jawaani Hai Deewani=YJHD=Yeh Jawani Hai Deewani, Sanju, Animal
 2 Wake Up Sid, Ajab Prem Ki Ghazab Kahani, Raajneeti, Tamasha, Ae Dil Hai Mushkil, Brahmastra, Tu Jhoothi Main Makkaar
 3 Saawariya, Bachna Ae Haseeno, Rocket Singh, Anjaana Anjaani, Jagga Jasoos, Bombay Talkies
 4 Besharam, Bombay Velvet, Shamshera
@@ -240,7 +240,7 @@ window.DUBKI_BANK = String.raw`
 5 Schindler's List, Goodfellas, The Departed, Gladiator, Saving Private Ryan, The Prestige, Memento, Shutter Island, The Green Mile, The Silence of the Lambs, Cast Away, Pirates of the Caribbean, Star Wars, Rocky, Home Alone
 ? sportsfilm | Name an Indian film about a sport | खेल पर बनी कोई भारतीय फ़िल्म बताओ
 1 Lagaan, Chak De India=Chak De, Dangal, MS Dhoni The Untold Story=MS Dhoni
-2 83, Sultan, Bhaag Milkha Bhaag=BMB, Mary Kom, Iqbal, Jersey, Soorma, Gold
+2 83, Sultan, Bhaag Milkha Bhaag=BMB=Bhag Milkha Bhag, Mary Kom, Iqbal, Jersey, Soorma, Gold
 3 Azhar, Shabaash Mithu, Saala Khadoos, Mukkabaaz, Dhan Dhana Dhan Goal, Chain Kulii Ki Main Kulii, Kaun Pravin Tambe, Paan Singh Tomar
 4 Hip Hip Hurray, Saaheb, Speedy Singhs, Ta Ra Rum Pum, Budhia Singh, Lahore, Kanaa, Sarpatta Parambarai
 5 Patiala House, Say Salaam India, Chennai 600028, Vennila Kabadi Kuzhu, Ethir Neechal, Jeeva
@@ -251,9 +251,9 @@ window.DUBKI_BANK = String.raw`
 4 Aane Wala Pal, Ek Ladki Ko Dekha, Pehla Nasha, Rimjhim Gire Sawan, Chura Liya Hai Tumne, Dum Maro Dum, Piya Tu Ab To Aaja, Mera Joota Hai Japani, Awara Hoon, Yeh Dosti, Kabhi Kabhie, Ajeeb Dastan Hai Yeh, Mehndi Laga Ke Rakhna, Zara Sa Jhoom Loon Main
 5 Yeh Raaten Yeh Mausam, Abhi Na Jao Chhod Kar, Chaudhvin Ka Chand, Pyar Kiya To Darna Kya, Mohe Panghat Pe, Inhi Logon Ne, Babul Mora, Jab Deep Jale Aana, Ae Mere Humsafar, Dil Tadap Tadap Ke, Salaam-e-Ishq Meri Jaan, Aap Ki Ankhon Mein Kuch, Tere Mere Milan Ki Yeh Raina, Hawa Hawaii, Kate Nahin Kat Te, Chhod Do Aanchal, Ude Jab Jab Zulfein Teri, Aaja Piya Tohe Pyar Doon, O Mere Sona Re, Yeh Mera Dil
 ? hindifilm | Name a Hindi film | कोई हिंदी फ़िल्म बताओ
-1 Sholay, Dilwale Dulhania Le Jayenge=DDLJ, 3 Idiots=Three Idiots, PK
-2 Mughal-e-Azam, Mother India, Deewaar, Hum Aapke Hain Koun=HAHK, Kuch Kuch Hota Hai=KKHH, Lagaan, Dangal, Bajrangi Bhaijaan, Andhadhun, Gully Boy
-3 Anand, Shree 420, Guide, Awaara, Pyaasa, Madhumati, Sujata, Bandini, Sangam, Waqt, Aradhana, Zanjeer, Don, Mr India, Qayamat Se Qayamat Tak=QSQT, Maine Pyar Kiya, Jo Jeeta Wohi Sikandar=JJWS, Raja Hindustani, Dil To Pagal Hai=DTPH, Rangeela, Satya, Dil Chahta Hai=DCH, Swades, Rang De Basanti=RDB, Taare Zameen Par=TZP, Gangs of Wasseypur, Queen, Barfi, Zindagi Na Milegi Dobara=ZNMD, Bhaag Milkha Bhaag=BMB, Devdas, Black, Paa, Piku, Pink, Article 15, Raazi, Tumbbad, Badhaai Ho, Stree, Drishyam, Talvar
+1 Sholay, Dilwale Dulhania Le Jayenge=DDLJ=Dilwale Dulhaniya Le Jayenge, 3 Idiots=Three Idiots, PK
+2 Mughal-e-Azam, Mother India, Deewaar, Hum Aapke Hain Koun=HAHK, Kuch Kuch Hota Hai=KKHH=Kuch Kuch Hota Hain, Lagaan, Dangal, Bajrangi Bhaijaan, Andhadhun, Gully Boy
+3 Anand, Shree 420, Guide, Awaara, Pyaasa, Madhumati, Sujata, Bandini, Sangam, Waqt, Aradhana, Zanjeer, Don, Mr India, Qayamat Se Qayamat Tak=QSQT=Qayamat Se Qayamat, Maine Pyar Kiya, Jo Jeeta Wohi Sikandar=JJWS=Jo Jeeta Wohi Sikander, Raja Hindustani, Dil To Pagal Hai=DTPH, Rangeela, Satya, Dil Chahta Hai=DCH, Swades, Rang De Basanti=RDB=Rang De Basanti, Taare Zameen Par=TZP=Tare Zameen Par, Gangs of Wasseypur, Queen, Barfi, Zindagi Na Milegi Dobara=ZNMD=Zindagi Na Milegi Dobara, Bhaag Milkha Bhaag=BMB=Bhag Milkha Bhag, Devdas, Black, Paa, Piku, Pink, Article 15, Raazi, Tumbbad, Badhaai Ho, Stree, Drishyam, Talvar
 4 Aandhi, Mausam, Junoon, Kalyug, Sparsh, Arth, Jaane Bhi Do Yaaro, Chashme Buddoor, Mandi, Party, Salim Langde Pe Mat Ro, Mirch Masala, Tamas, Godhuli, Bhumika, Manthan, Ankur, Nishant, Mrigayaa, Suraj Ka Satvan Ghoda, Drohkaal, Bandit Queen, Is Raat Ki Subah Nahin, Shool, Zubeidaa, Maqbool, Omkara, Kaminey, Haider, Newton, Masaan, Court, Aligarh, Lipstick Under My Burkha, Trapped, Manto, Sonchiriya, Eeb Allay Ooo
 5 Ek Doctor Ki Maut, Dharavi, Naseem, Sardari Begum, Mammo, Hazaaron Khwaishein Aisi, Chandni Bar, Zakhm
 
@@ -265,21 +265,21 @@ window.DUBKI_BANK = String.raw`
 4 Rajbhog, Kala jamun, Shahi tukda, Basundi, Double ka meetha, Qubani ka meetha=Khubani ka meetha, Chhena poda=Chena poda, Pantua, Bebinca=Bebinka, Patishapta, Gajak, Chikki, Pinni, Seviyan=Sewai=Vermicelli kheer, Kaju roll=Kaju pista roll, Thekua, Anarsa, Langcha, Lavang latika, Adhirasam=Arisa=Ariselu, Mohanthal, Ghughra, Sohan halwa, Khaja, Boondi=Meethi boondi, Rewri=Revdi, Kheer kadam
 5 Pootharekulu=Putharekulu, Daulat ki chaat=Nimish=Malaiyo, Singori=Singodi, Bal mithai, Sitabhog=Mihidana, Parwal ki mithai, Unniyappam=Neyyappam, Sarbhaja=Sarpuria, Jaynagarer moa=Joynagar moa, Dharwad peda, Kunda=Belgaum kunda, Ada pradhaman, Chhena gaja, Tilkut, Chandrakala, Obbattu=Holige, Khurma, Patoleo, Dodol, Shufta, Sutarfeni, Kharwas=Junnu, Rasabali, Zauq-e-shahi
 ? roti | Name an Indian bread | कोई भारतीय रोटी या ब्रेड बताओ
-1 Roti=Chapati=Phulka=Chapathi, Naan=Butter naan=Garlic naan, Paratha=Parantha=Aloo paratha
-2 Puri=Poori, Kulcha=Amritsari kulcha, Bhatura=Bhature, Rumali roti=Roomali roti, Tandoori roti, Makki ki roti=Makke ki roti
+1 Roti=Chapati=Phulka=Chapathi=Chapatti, Naan=Butter naan=Garlic naan=Nan, Paratha=Parantha=Aloo paratha=Paratta
+2 Puri=Poori=, Kulcha=Amritsari kulcha=Kulche, Bhatura=Bhature=Bhatoora, Rumali roti=Roomali roti=Rumali, Tandoori roti=Tandoori, Makki ki roti=Makke ki roti=Makki roti
 3 Bajra roti=Bajre ki roti=Bhakri=Bhakhri, Thepla=Methi thepla, Missi roti, Jowar roti=Jowar bhakri=Jolada roti, Lachha paratha=Laccha paratha, Luchi, Pav=Pao, Malabar parotta=Parotta=Kerala parotta=Porotta, Ragi roti
 4 Baati=Bati, Litti, Sheermal=Shirmal, Akki roti, Thalipeeth, Kachori=Radhaballabhi, Puran poli, Bakarkhani=Baqarkhani, Khamiri roti, Appam=Palappam
 5 Khoba roti, Girda=Tchot=Lavasa, Kulthi roti, Pathiri, Siddu, Taftan=Taftoon, Tingmo, Khambir, Koki=Sindhi koki, Poee=Poi, Sanna, Babru, Mandige=Mande, Bafla, Dhebra, Rot, Khasta roti, Varqi paratha=Warqi paratha, Bhatooru
 ? dal | Name a dal, bean or other pulse eaten in India | भारत में खाई जाने वाली कोई दाल या दलहन बताओ
 1 Moong dal=Moong=Mung=Green gram, Toor dal=Arhar dal=Arhar=Toor=Tur=Tuvar, Chana dal=Chana=Bengal gram, Masoor dal=Masoor=Red lentil=Lentil
 2 Urad dal=Urad=Black gram=Kali dal, Rajma=Kidney bean=Kidney beans, Chole=Kabuli chana=Chickpea=Chickpeas=Chhole, Kala chana=Black chickpea
-3 Lobia=Black eyed pea=Rongi=Chawli=Black eyed beans, Soybean=Soya bean=Soya, Matar=Dried peas=Peas=Vatana=Matra
-4 Moth dal=Moth=Matki=Moth bean, Kulthi=Horse gram=Kulith=Kollu=Ulavalu=Gahat
-5 Val=Vaal=Field bean=Sem beans=Lablab=Avarekalu, Khesari dal=Khesari=Lakh dal, Bhatt=Bhat ki dal=Black soybean, Navrangi dal=Rice bean, Pavta, Broad bean=Bakla=Fava bean
+3 Lobia=Black eyed pea=Rongi=Chawli=Black eyed beans=Lobhiya, Soybean=Soya bean=Soya=Soyabean, Matar=Dried peas=Peas=Vatana=Matra=Mattar, Soya chunks=Soya nuggets=Meal maker, Rajma chitra=Rajma chitra, 
+4 Moth dal=Moth=Matki=Moth bean=Mothi, Kulthi=Horse gram=Kulith=Kollu=Ulavalu=Gahat=Hurali, 
+5 Val=Vaal=Field bean=Sem beans=Lablab=Avarekalu=Surti papdi, Khesari dal=Khesari=Lakh dal=Lakhori dal, Bhatt=Bhat ki dal=Black soybean=Bhatt ki dal, Navrangi dal=Rice bean, Pavta=Lilva, Broad bean=Bakla=Fava bean=Fava beans=Sem ki phali
 ? masala | Name a spice from an Indian kitchen | भारतीय रसोई का कोई मसाला बताओ
-1 Haldi=Turmeric, Jeera=Cumin=Zeera, Mirch=Lal mirch=Red chilli=Chilli=Chili=Red chilli powder, Dhania=Coriander=Dhaniya, Garam masala
-2 Elaichi=Cardamom=Green cardamom, Laung=Clove=Cloves=Lavang, Dalchini=Cinnamon, Kali mirch=Black pepper=Pepper, Rai=Mustard seed=Mustard=Sarson, Hing=Asafoetida, Saunf=Fennel
-3 Tej patta=Bay leaf=Tejpatta, Ajwain=Carom=Carom seeds, Methi=Fenugreek=Methi dana, Kasuri methi, Kesar=Saffron=Zafran, Amchur=Amchoor=Dry mango powder, Jaiphal=Nutmeg, Kala jeera=Shahi jeera=Black cumin, Chaat masala, Sonth=Dry ginger=Saunth
+1 Haldi=Turmeric=Halad, Jeera=Cumin=Zeera=Jeeru, Mirch=Lal mirch=Red chilli=Chilli=Chili=Red chilli powder=Lal Mirch, Dhania=Coriander=Dhaniya=Kothmir, Garam masala=Garam masala powder
+2 Elaichi=Cardamom=Green cardamom=Elaichi dana, Laung=Clove=Cloves=Lavang=Laving, Dalchini=Cinnamon=Dal chini, Kali mirch=Black pepper=Pepper=Kalimirch, Rai=Mustard seed=Mustard=Sarson=Sarso, Hing=Asafoetida=Heeng, Saunf=Fennel=Sauf
+3 Tej patta=Bay leaf=Tejpatta=Tej Patta, Ajwain=Carom=Carom seeds=Ajma, Methi=Fenugreek=Methi dana=Methi seeds, Kasuri methi=Kasoori methi, Kesar=Saffron=Zafran=Keshar, Amchur=Amchoor=Dry mango powder=Aamchur, Jaiphal=Nutmeg, Kala jeera=Shahi jeera=Black cumin=, Chaat masala=Chat masala, Sonth=Dry ginger=Saunth=Sund
 4 Javitri=Mace, Star anise=Chakri phool=Chakra phool, Kalonji=Nigella=Mangrail, Badi elaichi=Black cardamom=Moti elaichi, Khus khus=Poppy seeds=Poppy seed=Posto, Anardana, Til=Sesame, Kala namak=Black salt, Sambar masala=Sambar powder, Kalpasi=Dagad phool=Stone flower=Patthar ke phool, Imli=Tamarind, Kokum
 5 Pipli=Long pepper=Pippali, Radhuni=Celery seed=Ajmod, Nagkesar=Cobra saffron, Ratanjot=Alkanet, Kebab chini=Kabab chini=Cubeb, Triphal=Sichuan pepper=Teppal=Timur, Marathi moggu=Kapok buds, Mulethi=Liquorice, Jakhya, Vetiver=Khas=Khus, Kachri, Kudampuli=Malabar tamarind, Gandhraini=Jambu, Goda masala, Panch phoron
 ? chaat | Name an Indian street snack | कोई भारतीय स्ट्रीट स्नैक या चाट बताओ
