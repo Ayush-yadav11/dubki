@@ -28,8 +28,8 @@
 5 Puan=Puanchei, Phanek, Innaphi, Jainsem=Dhara, Dakmanda, Bakhu=Kho, Goncha, Risa, Rignai=Pachra, Dokhona, Perak, Pichhora=Pichora, Poshak, Luhanga, Rida, Antariya, Khada dupatta, Panche, Jhabla, Kanchuki, Peshwaz, Abochhini
 ? khel | Name a game Indian kids play, indoors or outdoors | भारतीय बच्चों का कोई खेल बताओ, घर का या मैदान का
 1 Cricket=Gully cricket, Kabaddi, Kho kho, Ludo, Hide and seek=Chhupan chhupai=Luka chuppi=Chupan chupai=Hide n seek=I spy, chaturanga, 2011 Indian Grand Prix
-2 Gilli danda=Gulli danda, Carrom, Football, Pakdam pakdai=Pakdan pakdai=Tag=Catch catch, Badminton, Snakes and ladders=Saanp seedhi, Kanche=Marbles=Goti, Pitthu=Lagori=Satoliya=Seven stones=Pittu, Stapu=Hopscotch=Kith kith=Langdi=Ikhat dukhat, Antakshari, Patangbazi=Kite flying=Patang, Chess=Shatranj, Hockey, Volleyball, 2012 Indian Grand Prix, Jallikattu, 2013 Indian Grand Prix, Major Dhyan Chand National Stadium
-3 Lattu=Spinning top=Bhawra, Chor police=Chor sipahi, Raja mantri chor sipahi=Raja mantri, Langdi tang=Langdi taang, Musical chairs, Rumaal chor=Kokla chhapaki=Rumal jhapatta, Vish amrit=Vish amrut, Blind man's buff=Aankh micholi=Ankh micholi, Unch neech=Oonch neech, Skipping rope=Rassi kood=Skipping, Tug of war=Rassa kashi, Business=Monopoly=Vyapar, Ghar ghar=House house, Dark room, Chidiya ud, Name place animal thing, Tic tac toe=Zero kata=Noughts and crosses, Posham pa, Statue, Cards=Taash, Uno, Table tennis, bridge, Kambala, Indian motorcycle Grand Prix, chaturaji, Maharajah and the Sepoys, Vallam Kali, Indian chess, Mumbai Marathon
+2 Gilli danda=Gulli danda, Carrom, Football, Pakdam pakdai=Pakdan pakdai=Tag=Catch catch, Badminton, Snakes and ladders=Saanp seedhi=Snake and ladder, Kanche=Marbles=Goti, Pitthu=Lagori=Satoliya=Seven stones=Pittu, Stapu=Hopscotch=Kith kith=Langdi=Ikhat dukhat, Antakshari, Patangbazi=Kite flying=Patang, Chess=Shatranj, Hockey, Volleyball, 2012 Indian Grand Prix, Jallikattu, 2013 Indian Grand Prix, Major Dhyan Chand National Stadium
+3 Lattu=Spinning top=Bhawra, Chor police=Chor sipahi, Raja mantri chor sipahi=Raja mantri, Langdi tang=Langdi taang, Musical chairs=Musical chair, Rumaal chor=Kokla chhapaki=Rumal jhapatta, Vish amrit=Vish amrut, Blind man's buff=Aankh micholi=Ankh micholi, Unch neech=Oonch neech, Skipping rope=Rassi kood=Skipping, Tug of war=Rassa kashi, Business=Monopoly=Vyapar, Ghar ghar=House house, Dark room, Chidiya ud, Name place animal thing, Tic tac toe=Zero kata=Noughts and crosses, Posham pa, Statue, Cards=Taash, Uno, Table tennis, bridge, Kambala, Indian motorcycle Grand Prix, chaturaji, Maharajah and the Sepoys, Vallam Kali, Indian chess, Mumbai Marathon
 4 Chaupar=Chausar=Pachisi, Gutte=Gitti=Five stones=Gatte, Atya patya, Dog and the bone=Dog and bone, Akkad bakkad=Akkad bakkad bambe bo, Hand cricket=Odd even, Book cricket, Nadi pahad=Nadi parvat, Ice water=Baraf pani=Lock and key=Vish amrit baraf, Red light green light, Chinese whispers=Kaan mein baat, Raja rani, Simon says, Dumb charades, Tyre race=Tyre, WWE cards=Trump cards, FLAMES, Dots and boxes, Chain chain=Saakli=Chain, Lemon and spoon race=Nimbu race, Sack race=Bori race, Gulel=Slingshot, Scrabble, Mallakhamb, Colour colour=Colour colour which colour, Kushti=Wrestling, Trailwalker, Hiyang Tannaba, Sabarmati Marathon, Great Tibetan Marathon, Bull Surfing, chadarangam, Markha Valley Trek, Kashmir International Half Marathon, Calicut Mini Marathon, Chennai Marathon, GiveLife Chennai Marathon
 5 Pallanguzhi=Pallankuzhi=Ali guli mane, Dahi handi, Bagh chal=Aadu puli=Aadu puli attam=Lambs and tigers, Chaukabara=Chowka bhara=Ashta chamma=Katte mane, Dhopkhel, Yubi lakpi, Surr, Hututu, Nondi, Kitti pul, Gend tadi=Maram pitti=Maar gend, Insuknawr, Thoda, Kiliyanthattu, Navakankari=Nine men's morris=Daadi, Poothamkolli, Sagol kangjei, Kang, Khong kangjei, Ganjifa, Vaikuntapali=Parama padam=Moksha patam, Ghoda jamal khaye=Ghoda badam khaye, Uriyadi, Solah guti=Sholo guti, Sikdi, Pune International Marathon, Kolkata Marathon, Ladakh Marathon, Hyderabad Marathon, Indore Marathon, Rugby Football Association of Bihar, Handball Federation of India, cycling in India, Deccan Derby, Tang-guti, Guwahati Half Marathon, Auroville Marathon, Indira Marathon, Taj Mahal Marathon, Goa Marathon, Vadodara Marathon, McDowell's Indian Derby, Raid De Himalaya, buffalo fighting, Maison de Medusa, Indian Gaming Cup
 ? nritya | Name a dance form of India | भारत का कोई नृत्य बताओ
@@ -40,16 +40,16 @@
 5 Lambadi, Dhimsa, Sambalpuri=Dalkhai, Gotipua, Karma=Karam dance, Hojagiri, Wangala, Bagurumba, Koodiyattam=Kutiyattam, Ottamthullal=Thullal, Chakyar koothu, Mayilattam, Veeragase=Veerabhadra, Kamsale, Fugdi, Dekhni=Dekhnni, Dhalo, Chang lo, Nongkrem, Laho, Thang ta, Singhi chham=Snow lion dance, Cham=Chham, Jabro, Kud=Kudd, Hafiza, Chholiya=Choliya, Jhora, Langvir nritya=Langvir, Jagar, Bidesia, Jat jatin, Paika, Domkach, Gambhira, Rai=Raai, Gaur maria=Bison horn, Saila, Raut nacha, Siddi dhamal=Dhamal, Gair, Chari=Chari dance, Margamkali, Kakkarissi, Velakali, Burrakatha, Mando, Jawara, Lezim=Lazim, Sua, Padayani
 ? gaadi | Name a car, bike or scooter company that has sold in India | भारत में गाड़ी, बाइक या स्कूटर बेचने वाली कोई कंपनी बताओ
 1 Tata=Tata Motors, Maruti Suzuki=Maruti=Suzuki, Mahindra=M&M, Honda, Hero=Hero Honda=Hero MotoCorp, Bajaj, Tata Motors Limited
-2 Hyundai, Toyota, Royal Enfield=Enfield=Bullet, TVS, BMW, Mercedes-Benz=Mercedes=Benz, Audi, Kia, Yamaha, Ola=Ola Electric, KTM, Mahindra & Mahindra
-3 Ford, Renault, Skoda, Volkswagen=VW, MG=MG Motor=Morris Garages, Ather, Jeep, Nissan, Jawa, Hindustan Motors=Ambassador=Contessa, Kawasaki, Tesla, Jaguar, Land Rover=Range Rover, Lamborghini, Ferrari, Rolls-Royce, Volvo, Porsche, Vespa=Piaggio, Harley-Davidson=Harley, Lexus, Ducati, BYD, Eicher Motors, BharatBenz
-4 Citroen, Chevrolet=GM=General Motors, Fiat, Mini=Mini Cooper, Force Motors=Force, Isuzu, Triumph, Datsun, Mitsubishi, Yezdi, LML, Premier=Padmini=Premier Padmini, Bentley, Aston Martin, Maserati, Aprilia, Benelli, Kinetic, Revolt, Ashok Leyland=Leyland, Husqvarna, VinFast, Eicher, Hero Electric, Okinawa, Rajdoot=Escorts, McLaren, BSA, Royal Enfield India, Lohia Machinery Limited, Bajaj Chetak
+2 Hyundai, Toyota, Royal Enfield=Enfield=Bullet=Royal Enfield Bullet, TVS, BMW, Mercedes-Benz=Mercedes=Benz, Audi, Kia, Yamaha, Ola=Ola Electric, KTM, Mahindra & Mahindra
+3 Ford, Renault, Skoda, Volkswagen=VW, MG=MG Motor=Morris Garages, Ather, Jeep, Nissan, Jawa, Hindustan Motors=Ambassador=Contessa, Kawasaki, Tesla, Jaguar, Land Rover=Range Rover=LandRover, Lamborghini, Ferrari, Rolls-Royce, Volvo, Porsche, Vespa=Piaggio, Harley-Davidson=Harley, Lexus, Ducati, BYD, Eicher Motors, BharatBenz
+4 Citroen, Chevrolet=GM=General Motors, Fiat, Mini=Mini Cooper, Force Motors=Force, Isuzu, Triumph, Datsun, Mitsubishi, Yezdi, LML, Premier=Padmini=Premier Padmini, Bentley, Aston Martin=Aston, Maserati, Aprilia, Benelli, Kinetic, Revolt, Ashok Leyland=Leyland, Husqvarna, VinFast, Eicher, Hero Electric=Hero Cycles, Okinawa, Rajdoot=Escorts, McLaren, BSA, Royal Enfield India, Lohia Machinery Limited, Bajaj Chetak=Chetak
 5 Daewoo, Opel, Standard=Standard Motors, Reva=Mahindra Reva, San Motors=San Storm, Sipani=Dolphin, DC=DC Design=DC Avanti, ICML=Rhino, Indian Motorcycle=Indian, Hyosung, Moto Guzzi, MV Agusta, Ultraviolette, Tork, Ampere, Lambretta, Vijay Super=Scooters India, Ideal Jawa, Allwyn, Moto Morini, Keeway, Zontes, CFMoto, QJ Motor, Bugatti, Lotus, Simple Energy=Simple, River, Matter, Oben, Pravaig, Bounce, Vida, Vayve, Strom Motors, Peugeot, Pure EV, Odysse, Asia MotorWorks, SML Mahindra, Tata Motors Passenger Vehicles, Renault India Private Limited, JSW Motors
 ? sport | Name a sport played in India | भारत में खेला जाने वाला कोई खेल बताओ
 1 Cricket, Football, Hockey, Kabaddi
-2 Badminton, Tennis, Chess, Athletics, Wrestling, Boxing, Shooting, Table tennis
+2 Badminton, Tennis, Chess, Athletics, Wrestling, Boxing, Shooting, Table tennis=TT
 3 Volleyball, Basketball, Kho kho, Archery, Weightlifting, Swimming, Golf, Squash, Billiards, Cycling, Gymnastics, Judo
-4 Polo, Snooker, Handball, Baseball, Softball, Rugby, Roller skating, Fencing, Taekwondo, Wushu, Karate, Kayaking, Canoeing, Sepak takraw, Mallakhamb, Gatka, Silambam, Kalaripayattu
-5 Yachting, Equestrian, Triathlon, Modern pentathlon, Ice hockey, Figure skating, Skiing, Snowboarding, Sport climbing, Skateboarding, Surfing, Netball, Korfball, Floorball, Ultimate frisbee, Pickleball, Padel, Darts, Bridge, Carrom
+4 Polo, Snooker, Handball, Baseball, Softball, Rugby, Roller skating=Skating, Fencing, Taekwondo, Wushu, Karate, Kayaking, Canoeing, Sepak takraw, Mallakhamb, Gatka, Silambam, Kalaripayattu
+5 Yachting, Equestrian, Triathlon, Modern pentathlon=Pentathlon, Ice hockey, Figure skating, Skiing, Snowboarding, Sport climbing, Skateboarding, Surfing, Netball, Korfball, Floorball, Ultimate frisbee=Frisbee, Pickleball, Padel, Darts, Bridge, Carrom
 ? crop | Name a crop grown in India | भारत में उगाई जाने वाली कोई फ़सल बताओ
 1 Rice=Paddy, Wheat, Sugarcane, Cotton
 2 Maize=Corn, Jowar, Bajra, Ragi, Tea, Coffee, Jute
@@ -69,16 +69,16 @@
 4 Great Indian bustard, Lesser florican, Bengal florican, Sarus crane, Black-necked crane, Siberian crane, Painted stork, Adjutant stork, Spot-billed pelican, Great hornbill, Malabar hornbill, Nicobar pigeon, Emerald dove, Red jungle fowl, Grey jungle fowl, Tragopan, Monal, Koklass, Cheer pheasant, Kalij pheasant, Peafowl, Spur fowl
 5 Jerdon's courser, Forest owlet, Himalayan quail, Pink-headed duck, White-rumped vulture, Slender-billed vulture, Long-billed vulture, Red-headed vulture, Egyptian vulture, Bearded vulture, Steppe eagle, Pallas's fish eagle, White-bellied sea eagle, Amur falcon, Lesser kestrel, Sociable lapwing, Indian skimmer, River tern, Crab plover, Ibisbill, Indian courser, Yellow-wattled lapwing
 ? scheme | Name a government scheme of India | भारत की कोई सरकारी योजना बताओ
-1 MGNREGA=MGNREGS, Swachh Bharat Abhiyan=Swachh Bharat, Ayushman Bharat, Jan Dhan Yojana=PMJDY
-2 Ujjwala Yojana=PMUY, PM-KISAN, Make in India, Digital India, Startup India, Skill India, Beti Bachao Beti Padhao, Mid-Day Meal=PM POSHAN
-3 Pradhan Mantri Awas Yojana=PMAY, Saubhagya, Atal Pension Yojana=APY, Sukanya Samriddhi, Mudra Yojana, Stand Up India, Fasal Bima Yojana=PMFBY, Soil Health Card, Jal Jeevan Mission, AMRUT, Smart Cities Mission, Namami Gange
-4 Jan Aushadhi, Poshan Abhiyaan, Mission Indradhanush, PM Garib Kalyan, Garib Kalyan Anna Yojana, One Nation One Ration Card, e-Shram, PM SVANidhi, KUSUM, UJALA, FAME India, PLI scheme, Semicon India
-5 Aspirational Districts Programme, Mission Karmayogi, PM Gati Shakti, National Logistics Policy, Sansad Adarsh Gram Yojana, Van Dhan Yojana, GoBARdhan, Jal Shakti Abhiyan, Atal Bhujal Yojana, Swadesh Darshan, PRASHAD, UDAN, Bharatmala, Sagarmala, Dedicated Freight Corridor
+1 MGNREGA=MGNREGS, Swachh Bharat Abhiyan=Swachh Bharat=SBM, Ayushman Bharat=PMJAY, Jan Dhan Yojana=PMJDY=Jan Dhan
+2 Ujjwala Yojana=PMUY=Ujjwala, PM-KISAN, Make in India, Digital India, Startup India, Skill India, Beti Bachao Beti Padhao, Mid-Day Meal=PM POSHAN
+3 Pradhan Mantri Awas Yojana=PMAY, Saubhagya, Atal Pension Yojana=APY, Sukanya Samriddhi=SSY, Mudra Yojana=MUDRA=PM Mudra, Stand Up India=SUI, Fasal Bima Yojana=PMFBY, Soil Health Card, Jal Jeevan Mission=JJM, AMRUT, Smart Cities Mission, Namami Gange
+4 Jan Aushadhi, Poshan Abhiyaan=Poshan Abhiyan, Mission Indradhanush=Indradhanush, PM Garib Kalyan=PMGKY, Garib Kalyan Anna Yojana=PMGKAY, One Nation One Ration Card=ONORC, e-Shram=eShram, PM SVANidhi=SVANidhi, KUSUM, UJALA, FAME India, PLI scheme=PLI, Semicon India
+5 Aspirational Districts Programme=ADP, Mission Karmayogi, PM Gati Shakti=Gati Shakti, National Logistics Policy=NLP, Sansad Adarsh Gram Yojana, Van Dhan Yojana, GoBARdhan, Jal Shakti Abhiyan=JSA, Atal Bhujal Yojana, Swadesh Darshan, PRASHAD, UDAN, Bharatmala, Sagarmala, Dedicated Freight Corridor
 ? bank | Name a bank in India | भारत का कोई बैंक बताओ
-1 SBI=State Bank of India, HDFC Bank, ICICI Bank, RBI=Reserve Bank of India
-2 Axis Bank, Kotak Mahindra Bank, Punjab National Bank=PNB, Bank of Baroda, Canara Bank, Union Bank of India, Bank of India, IDBI Bank
-3 Yes Bank, IndusInd Bank, Federal Bank, South Indian Bank, Karur Vysya Bank, City Union Bank, Karnataka Bank, Dhanlaxmi Bank, RBL Bank, Bandhan Bank, IDFC First Bank, AU Small Finance Bank, Equitas, Ujjivan, Jana Small Finance Bank
-4 Central Bank of India, Indian Bank, Indian Overseas Bank, UCO Bank, Bank of Maharashtra, Punjab and Sind Bank, Andhra Bank, Corporation Bank, Allahabad Bank, Oriental Bank of Commerce, Vijaya Bank, Dena Bank, Syndicate Bank, United Bank of India, State Bank of Hyderabad, State Bank of Mysore, State Bank of Patiala, State Bank of Travancore
+1 SBI=State Bank of India, HDFC Bank=HDFC, ICICI Bank=ICICI, RBI=Reserve Bank of India
+2 Axis Bank=Axis, Kotak Mahindra Bank=Kotak, Punjab National Bank=PNB, Bank of Baroda=BOB, Canara Bank=Canara, Union Bank of India=BOI=Union Bank, Bank of India, IDBI Bank
+3 Yes Bank=Yes, IndusInd Bank=IndusInd, Federal Bank=Federal, South Indian Bank, Karur Vysya Bank, City Union Bank, Karnataka Bank, Dhanlaxmi Bank, RBL Bank, Bandhan Bank=Bandhan, IDFC First Bank=IDFC, AU Small Finance Bank=AU Bank, Equitas, Ujjivan, Jana Small Finance Bank
+4 Central Bank of India=CBI, Indian Bank, Indian Overseas Bank, UCO Bank=UCO, Bank of Maharashtra, Punjab and Sind Bank, Andhra Bank, Corporation Bank, Allahabad Bank, Oriental Bank of Commerce, Vijaya Bank, Dena Bank, Syndicate Bank, United Bank of India, State Bank of Hyderabad, State Bank of Mysore, State Bank of Patiala, State Bank of Travancore
 5 Nainital Bank, Citibank, HSBC, Standard Chartered, Deutsche Bank, DBS Bank, Barclays, JP Morgan, Bank of America, BNP Paribas, Societe Generale, Mizuho, MUFG, Sumitomo Mitsui, UBS, Rabobank, Mashreq, Emirates NBD, First Abu Dhabi Bank, Qatar National Bank
 ? tree | Name a tree found in India | भारत में पाया जाने वाला कोई पेड़ बताओ
 1 Neem, Banyan=Bargad, Peepal, Mango tree=Aam ka ped
@@ -102,45 +102,45 @@
 5 Sora Sompeng, Warang Citi, Tulu-Tigalari, Masaram Gondi, Dogra, Siddham, Vatteluttu, Kolezhuthu, Mahajani, Multani, Bhattiprolu, Saurashtra, Khojki, Landa, Tibetan, Tulu Script, Kodava Script
 
 ? gharana | Name a Hindustani music gharana | हिंदुस्तानी संगीत का कोई घराना बताओ
-1 Gwalior, Kirana, Agra, Jaipur-Atrauli
-2 Rampur-Sahaswan, Benaras, Mewati, Patiala
-3 Bhendi Bazaar, Indore, Senia, Dagar, Maihar
-4 Shahjahanpur, Bishnupur, Delhi, Qawwal Bacchon, Kasur, Sham Chaurasi, Talwandi
+1 Gwalior, Kirana, Agra, Jaipur-Atrauli=Atrauli gharana
+2 Rampur-Sahaswan, Benaras=Banaras=Banaras gharana, Mewati, Patiala
+3 Bhendi Bazaar=Bhendibazaar, Indore, Senia, Dagar, Maihar
+4 Shahjahanpur, Bishnupur, Delhi, Qawwal Bacchon=Qawwal Bachon, Kasur, Sham Chaurasi=Sham Chaurasia, Talwandi
 5 Lucknow, Hapur, Sikar, Jodhpur, Atrauli, Rampur, Sahaswan, Kolhapur, Mysore, Travancore
 
 ? exam | Name an entrance exam taken in India | भारत में दिया जाने वाला कोई प्रवेश परीक्षा बताओ
 1 JEE, NEET, UPSC, CAT
 2 GATE, CLAT, NDA, CUET, BITSAT
 3 VITEEE, SRMJEEE, NIFT, NID, CEED, UCEED, AIIMS, JIPMER, ICAR
-4 CA Foundation, MAT, XAT, SNAP, NMAT, IIFT, CMAT, ATMA, IPMAT, NPAT, SET, AILET
-5 NCHM JEE, NATA, NEET PG, INI CET, LSAT India, GMAT, GRE, TOEFL, IELTS, SAT, KVPY, NTSE, JEE Advanced, CDS, AFCAT, CAPF, SSC CGL, SSC CHSL, IBPS PO, SBI PO, RBI Grade B, LIC AAO, RRB NTPC, CTET, UGC NET, CSIR NET, COMEDK, WBJEE, MHT CET, KCET, AP EAMCET, TS EAMCET, KEAM, KIITEE
+4 CA Foundation=CA, MAT, XAT, SNAP, NMAT, IIFT, CMAT, ATMA, IPMAT, NPAT, SET, AILET
+5 NCHM JEE=NCHM, NATA, NEET PG, INI CET, LSAT India=LSAT, GMAT, GRE, TOEFL, IELTS, SAT, KVPY, NTSE, JEE Advanced=JEE Adv, CDS, AFCAT, CAPF, SSC CGL=CGL, SSC CHSL=CHSL, IBPS PO=IBPS, SBI PO, RBI Grade B=RBI Grade B Officer, LIC AAO, RRB NTPC, CTET, UGC NET=NET, CSIR NET, COMEDK, WBJEE=WB JEE, MHT CET, KCET, AP EAMCET=EAMCET, TS EAMCET, KEAM, KIITEE
 
 ? trophy | Name a domestic sports trophy in India | भारत की कोई घरेलू खेल ट्रॉफ़ी बताओ
-1 Ranji Trophy, Duleep Trophy, Irani Cup, Vijay Hazare Trophy
-2 Syed Mushtaq Ali Trophy, Deodhar Trophy, Santosh Trophy, Durand Cup
-3 Federation Cup, Nehru Cup, Agha Khan Cup, Rangaswamy Cup, Beighton Cup
-4 Subroto Cup, Azlan Shah Cup, Cooch Behar Trophy, Vijay Merchant Trophy, Vinoo Mankad Trophy, Kuppuswamy Naidu Trophy
+1 Ranji Trophy=Ranji, Duleep Trophy=Duleep, Irani Cup=Irani, Vijay Hazare Trophy=Vijay Hazare
+2 Syed Mushtaq Ali Trophy=SMA Trophy=Syed Mushtaq Ali, Deodhar Trophy=Deodhar, Santosh Trophy=Santosh, Durand Cup=Durand
+3 Federation Cup=Fed Cup, Nehru Cup=Nehru, Agha Khan Cup, Rangaswamy Cup, Beighton Cup
+4 Subroto Cup=Subroto, Azlan Shah Cup, Cooch Behar Trophy, Vijay Merchant Trophy, Vinoo Mankad Trophy, Kuppuswamy Naidu Trophy
 5 C.K. Nayudu Trophy, Buchi Babu Trophy, Moin-ud-Dowla Gold Cup, Bombay Gold Cup, Scindia Gold Cup, Indira Gandhi Gold Cup, NKP Salve Challenger Trophy, Rohinton Baria Trophy, Vizzy Trophy, MA Chidambaram Trophy
 
 ? newspaper | Name an Indian newspaper | भारत का कोई अख़बार बताओ
-1 Times of India, Hindustan Times, The Hindu, Indian Express
-2 Dainik Bhaskar, Dainik Jagran, Amar Ujala, Navbharat Times
+1 Times of India=TOI, Hindustan Times=HT, The Hindu=Hindu, Indian Express=The Indian Express
+2 Dainik Bhaskar, Dainik Jagran, Amar Ujala, Navbharat Times=NBT
 3 Maharashtra Times, Loksatta, Sakal, Lokmat, Ananda Bazar Patrika, Bartaman
 4 Eenadu, Sakshi, Andhra Jyothi, Dinamalar, Daily Thanthi, Mathrubhumi, Malayala Manorama, Deshabhimani
-5 Deccan Herald, Prajavani, Udayavani, Vijay Karnataka, Sandesh, Gujarat Samachar, Divya Bhaskar, Punjab Kesari, Ajit, The Tribune, Deccan Chronicle, The Telegraph, Business Standard, Economic Times, Mint, DNA, Mid-Day, Rajasthan Patrika, Nai Dunia, Hari Bhoomi, Jansatta, The Statesman, The Pioneer, Free Press Journal, National Herald, Business Line, Sanmarg, Hindustan
+5 Deccan Herald, Prajavani, Udayavani, Vijay Karnataka, Sandesh, Gujarat Samachar, Divya Bhaskar, Punjab Kesari, Ajit, The Tribune, Deccan Chronicle, The Telegraph=Telegraph, Business Standard=BS, Economic Times=ET, Mint, DNA, Mid-Day, Rajasthan Patrika, Nai Dunia, Hari Bhoomi, Jansatta, The Statesman, The Pioneer, Free Press Journal=FPJ, National Herald, Business Line, Sanmarg, Hindustan
 
 ? tvchannel | Name an Indian TV channel | भारत का कोई टीवी चैनल बताओ
 1 Star Plus, Zee TV, Sony, Colors
-2 Sab TV, Star Bharat, &TV, DD National, DD News
+2 Sab TV=SAB, Star Bharat, &TV=And TV, DD National=DD1, DD News
 3 Aaj Tak, NDTV, India Today, ABP News, Republic, Times Now, CNN-News18, Zee News, News18 India
-4 Star Sports, Sony Sports, Star Gold, Zee Cinema, Set Max, B4U, MTV, Pogo, Hungama
-5 Star Utsav, Dangal, Big Magic, Shemaroo, Goldmines, Zee Anmol, Ten Sports, Star Pravah, Colors Marathi, Zee Marathi, Star Jalsha, Zee Bangla, Asianet, Vijay TV, Star Maa, Gemini TV, Sun TV, Udaya TV, Surya TV, DD Sports, DD Bharati, DD Kisan, DD India, Sansad TV, Zee Business, CNBC Awaaz, CNBC-TV18, Mirror Now, News Nation, Sudarshan News, Zee Hindustan, IBC24
+4 Star Sports=Star Sports 1, Sony Sports, Star Gold, Zee Cinema, Set Max=Sony Max, B4U, MTV, Pogo, Hungama
+5 Star Utsav, Dangal, Big Magic, Shemaroo, Goldmines=Goldmines Telefilms, Zee Anmol, Ten Sports, Star Pravah, Colors Marathi, Zee Marathi, Star Jalsha, Zee Bangla, Asianet, Vijay TV, Star Maa, Gemini TV, Sun TV, Udaya TV, Surya TV, DD Sports, DD Bharati, DD Kisan, DD India, Sansad TV=Lok Sabha TV=Rajya Sabha TV, Zee Business, CNBC Awaaz, CNBC-TV18, Mirror Now, News Nation, Sudarshan News, Zee Hindustan, IBC24
 
 ? airline | Name an Indian airline, past or present | भारत की कोई एयरलाइन बताओ, आज की या पुरानी
-1 Air India, IndiGo, SpiceJet, Vistara
-2 Jet Airways, Kingfisher, GoAir, AirAsia India, Akasa Air, Air India Express
-3 Alliance Air, Indian Airlines, Air Deccan, Deccan, Sahara Airlines, Paramount, MDLR, Jagson
-4 Air Costa, Zoom, Air Pegasus, TruJet, Star Air, Fly91, Air India Regional, Pawan Hans
+1 Air India=Air India AI, IndiGo, SpiceJet=Spice Jet, Vistara
+2 Jet Airways=Jet, Kingfisher, GoAir=Go First, AirAsia India=AirAsia, Akasa Air=Akasa, Air India Express=AIX
+3 Alliance Air=Alliance, Indian Airlines, Air Deccan, Deccan, Sahara Airlines, Paramount, MDLR, Jagson
+4 Air Costa, Zoom, Air Pegasus, TruJet, Star Air=Starair, Fly91, Air India Regional, Pawan Hans
 5 Kingfisher Red, Air Sahara, East-West Airlines, Damania Airways, NEPC Airlines, ModiLuft, Gujarat Airways, Archana Airways, Span Air, JetLite, Jet Konnect, Vayudoot, Bharat Airways, Deccan Airways, Airways India, Himalayan Aviation
 
 ? phonebrand | Name a mobile phone brand sold in India | भारत में बिकने वाला कोई मोबाइल फ़ोन ब्रांड बताओ
@@ -152,29 +152,29 @@
 
 ? app | Name a mobile app popular in India | भारत में मशहूर कोई मोबाइल ऐप बताओ
 1 WhatsApp, Facebook, Instagram, YouTube
-2 Paytm, PhonePe, Google Pay, Amazon, Flipkart
-3 Swiggy, Zomato, Uber, Ola, Snapchat, Telegram, Twitter=X, ShareChat
-4 MX Player, Hotstar=Disney+ Hotstar, Netflix, Spotify, Gaana, JioSaavn, Meesho, Myntra
-5 Cred, Zepto, Blinkit, Dunzo, Rapido, BigBasket, Nykaa, Dream11, Ludo King, BHIM, DigiLocker, Google Maps, Truecaller, Moj, Josh, Roposo, Dailyhunt, Inshorts, Groww, Zerodha Kite, Upstox, Angel One, PolicyBazaar, Practo, 1mg, PharmEasy, Urban Company, NoBroker, OLX, Quikr, Cars24, CarDekho, Spinny, Zoomcar
+2 Paytm, PhonePe=Phone Pe, Google Pay=GPay=G Pay, Amazon, Flipkart
+3 Swiggy, Zomato, Uber, Ola, Snapchat, Telegram, Twitter=X, ShareChat=Share Chat
+4 MX Player=MX, Hotstar=Disney+ Hotstar, Netflix, Spotify, Gaana, JioSaavn=Saavn, Meesho, Myntra
+5 Cred, Zepto, Blinkit, Dunzo, Rapido, BigBasket=Big Basket, Nykaa, Dream11=Dream 11, Ludo King=LudoKing, BHIM, DigiLocker, Google Maps, Truecaller=True Caller, Moj, Josh, Roposo, Dailyhunt=Daily Hunt, Inshorts, Groww, Zerodha Kite=Kite=Zerodha, Upstox, Angel One, PolicyBazaar=Policy Bazaar, Practo, 1mg, PharmEasy=Pharm Easy, Urban Company=UrbanClap, NoBroker=No Broker, OLX, Quikr, Cars24, CarDekho, Spinny, Zoomcar
 
 ? nationalpark | Name a national park in India | भारत का कोई राष्ट्रीय उद्यान बताओ
-1 Jim Corbett, Ranthambore, Kaziranga, Gir
+1 Jim Corbett=Corbett, Ranthambore, Kaziranga, Gir
 2 Sundarbans, Kanha, Bandhavgarh, Pench, Tadoba, Satpura
 3 Bandipur, Nagarhole, Mudumalai, Periyar, Eravikulam, Silent Valley, Anamalai, Parambikulam, Wayanad, Bannerghatta
-4 Nagarjuna Sagar, Srisailam, Kawal, Simlipal, Bhitarkanika, Satkosia, Keoladeo, Sariska, Mukundara, Desert National Park
-5 Valley of Flowers, Nanda Devi, Hemis, Kishtwar, Dachigam, Salim Ali, Manas, Nameri, Orang, Dibru-Saikhowa, Namdapha, Mouling, Balphakram, Nokrek, Keibul Lamjao, Campbell Bay, Galathea, Mathikettan Shola, Anamudi Shola, Anshi, Dandeli, Bhagwan Mahavir, Mollem, Bondla, Chinnar, Pampadum Shola, Grass Hills, Karian Shola, Mukurthi
+4 Nagarjuna Sagar, Srisailam, Kawal, Simlipal, Bhitarkanika, Satkosia, Keoladeo=Keoladeo Ghana=Bharatpur Bird Sanctuary, Sariska, Mukundara, Desert National Park=Desert NP
+5 Valley of Flowers=VoF, Nanda Devi, Hemis, Kishtwar, Dachigam, Salim Ali, Manas, Nameri, Orang, Dibru-Saikhowa, Namdapha, Mouling, Balphakram, Nokrek, Keibul Lamjao=Keibul Lamjao Floating, Campbell Bay, Galathea, Mathikettan Shola, Anamudi Shola, Anshi, Dandeli, Bhagwan Mahavir, Mollem, Bondla, Chinnar, Pampadum Shola, Grass Hills, Karian Shola, Mukurthi
 
 ? dam | Name a dam in India | भारत का कोई बाँध बताओ
-1 Bhakra Nangal=Bhakra, Hirakud, Sardar Sarovar, Tehri
-2 Nagarjuna Sagar, Tungabhadra, Mettur, Koyna, Rihand, Farakka
-3 Srisailam, Idukki, Mullaperiyar, Ukai, Kakrapar, Bansagar, Gandhi Sagar, Ranjit Sagar
-4 Salal, Baglihar, Dulhasti, Uri, Chamera, Pong, Nathpa Jhakri, Subansiri, Polavaram, Almatti
+1 Bhakra Nangal=Bhakra=Bhakra Dam, Hirakud=Hirakud Dam, Sardar Sarovar=Narmada Dam, Tehri=Tehri Dam
+2 Nagarjuna Sagar=Nagarjuna Sagar Dam, Tungabhadra, Mettur, Koyna, Rihand, Farakka
+3 Srisailam=Srisailam Dam, Idukki, Mullaperiyar, Ukai, Kakrapar, Bansagar, Gandhi Sagar, Ranjit Sagar
+4 Salal, Baglihar, Dulhasti, Uri, Chamera, Pong, Nathpa Jhakri=Nathpa Jhakri Dam, Subansiri, Polavaram, Almatti
 5 Kadana, Dharoi, Supa, Kadra, Linganamakki, Bhadra, Malaprabha, Ghataprabha, Nizamsagar, Singur, Sriram Sagar, Jurala, Prakasam Barrage, Balimela, Rengali, Machkund, Bhatsa, Vaitarna, Upper Vaitarna, Modak Sagar, Tansa, Tulsi, Vihar, Khadakwasla, Panshet, Warasgaon, Temghar, Pawana, Mulshi, Chaskaman, Ujani, Nira, Warna, Radhanagari, Tillari, Jayakwadi, Isapur, Yeldari, Siddheshwar, Vishnupuri, Manjara, Urmodi, Kanher
 
 ? bridge | Name a famous bridge in India | भारत का कोई मशहूर पुल बताओ
-1 Howrah Bridge, Vidyasagar Setu, Bandra-Worli Sea Link, Pamban Bridge
-2 Chenab Bridge, Godavari Bridge, Bogibeel, Dhola-Sadiya, Atal Setu, Signature Bridge
-3 Naini Bridge, Koilwar Bridge, Mahatma Gandhi Setu, Rajendra Setu, Vivekananda Setu, Airoli Bridge, Ellis Bridge, Sardar Bridge
+1 Howrah Bridge=Rabindra Setu, Vidyasagar Setu=Second Hooghly Bridge, Bandra-Worli Sea Link=BWSL, Pamban Bridge=Pamban Rail Bridge
+2 Chenab Bridge=Chenab Rail Bridge, Godavari Bridge, Bogibeel=Bogibeel Bridge, Dhola-Sadiya=Dhola Sadiya Bridge=Bhupen Hazarika Setu, Atal Setu=MTHL=Mumbai Trans Harbour Link, Signature Bridge=Signature bridge Delhi
+3 Naini Bridge, Koilwar Bridge, Mahatma Gandhi Setu=Gandhi Setu, Rajendra Setu, Vivekananda Setu, Airoli Bridge, Ellis Bridge, Sardar Bridge
 4 Golden Bridge, Nehru Setu, Jawahar Setu, Vashi Bridge, Thane Creek Bridge, Vasai Creek Bridge, Sone Bridge
 5 Saraighat Bridge, Kolia Bhomora Setu, Naranarayan Setu, Teesta Bridge, Coronation Bridge, Chambal Bridge, Narmada Bridge, Brahmaputra Bridge, Worli-Haji Ali Sea Link, Versova-Bandra Sea Link, Vikramshila Setu, Mahanadi Bridge, Ganga Bridge Patna
 
