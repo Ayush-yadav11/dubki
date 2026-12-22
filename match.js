@@ -79,8 +79,13 @@
   function index(q) {
     if (q.index) return q.index;
     q.index = [];
-    for (const a of q.answers) for (const n of a.names)
-      q.index.push({ a, full: squash(n), sound: sound(n), bones: bones(n), words: q.people ? plain(n).split(' ').filter(w => w.length > 2) : [] });
+    for (const a of q.answers) for (const n of a.names) {
+      const w = plain(n).split(' ').filter(Boolean);
+      const words = q.people ? w.filter(x => x.length > 2) : [];
+      // Every trailing run of words, squashed: "Martin-Jenkins" typed as one word still lands.
+      const subs = q.people ? w.map((_, i) => w.slice(i).join('')).filter(x => x.length > 4) : [];
+      q.index.push({ a, full: squash(n), sound: sound(n), bones: bones(n), words, subs });
+    }
     return q.index;
   }
 
@@ -95,12 +100,17 @@
       const u = unique(list);
       return u.length === 1 ? { hit: u[0] } : u.length ? { many: u } : null;
     };
-    const steps = [e => e.full === full, e => e.sound === key];
-    if (hindi && bone.length > 1) steps.push(e => e.bones === bone);
-    if (q.people && !plain(t).includes(' ')) {
-      steps.push(e => e.words.includes(full), e => e.words.some(w => sound(w) === key));
-      if (hindi && bone.length > 1) steps.push(e => e.words.some(w => bones(w) === bone));
+    // A bare surname or short form must beat a sound-alike full name of somebody else.
+    const steps = [e => e.full === full];
+    if (q.people) {
+      if (!plain(t).includes(' ')) {
+        steps.push(e => e.words.includes(full), e => e.words.some(w => sound(w) === key));
+        if (hindi && bone.length > 1) steps.push(e => e.words.some(w => bones(w) === bone));
+      }
+      steps.push(e => e.subs.includes(full));
     }
+    steps.push(e => e.sound === key);
+    if (hindi && bone.length > 1) steps.push(e => e.bones === bone);
     for (const step of steps) {
       const r = settle(idx.filter(step));
       if (r) return r;
