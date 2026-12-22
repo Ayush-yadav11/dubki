@@ -742,6 +742,125 @@ window.DUBKI_BANK = String.raw`
 3 Surkotada, Desalpur, Rojdi, Rangpur, Bhagatrav, Kuntasi, Balakot, Sutkagendor, Amri
 4 Rehman Dheri, Mehrgarh, Nausharo, Kot Diji, Lakhanjo-daro, Judeirjo-daro, Padri, Nagwada, Kanmer, Shikarpur
 5 Bhirrana, Kunal, Farmana, Baror, Sanauli, Mitathal, Banawali, Balu, Hulas, Sanghol, Rohira, Mahorana, Bagasra, Oriyo Timbo, Ratanpura, Juni Kuran, Valabhi
+? sultan | Name a ruler of the Delhi Sultanate | दिल्ली सल्तनत का कोई शासक बताओ | p
+1 Qutb-ud-din Aibak=Aibak, Iltutmish, Razia Sultana=Razia, Alauddin Khilji=Alauddin Khalji
+2 Balban, Muhammad bin Tughlaq, Firoz Shah Tughlaq, Sikandar Lodi, Ibrahim Lodi
+3 Bahlul Lodi, Khizr Khan, Jalal-ud-din Khilji=Jalaluddin Khilji, Ghiyas-ud-din Tughlaq, Nasir-ud-din Mahmud, Kaiqubad, Mubarak Khilji
+4 Aram Shah, Rukn-ud-din Firoz, Khusrau Khan, Ala-ud-din Masud, Qutb-ud-din Mubarak, Ala-ud-din Alam Shah=Alam Shah, Daulat Khan Lodi
+5 Kayumars, Qabacha, Yildiz, Bahram Shah, Masud Shah, Rukn-ud-din Ibrahim, Shihab-ud-din Umar, Mubarak Shah Sayyid, Muhammad Shah Sayyid
+
+? gupta | Name a ruler of the Gupta empire | गुप्त साम्राज्य का कोई शासक बताओ | p
+1 Chandragupta I, Samudragupta, Chandragupta II=Vikramaditya, Skandagupta
+2 Kumaragupta I=Kumaragupta, Ghatotkacha, Ramagupta, Budhagupta
+3 Purugupta, Narasimhagupta, Kumaragupta II, Kumaragupta III, Vishnugupta, Bhanugupta
+4 Sri Gupta, Kacha, Govindagupta, Vainyagupta, Narasimhagupta Baladitya
+5 Mahasenagupta, Damodaragupta, Jivitagupta, Krishnagupta, Harshagupta, Adityasena, Devaraja
+
+? mauryan | Name a ruler of the Maurya empire | मौर्य साम्राज्य का कोई शासक बताओ | p
+1 Chandragupta Maurya=Chandragupta, Ashoka=Asoka, Bindusara
+2 Dasharatha, Samprati, Brihadratha
+3 Kunala, Susima, Jalauka, Tivala
+4 Shatadhanvan, Bandhupalita, Indrapalita, Devavarman
+5 Shalishuka, Sophagasenos, Dashasidhaka, Sampadi, Devadharma
+
+? ancientbook | Name an ancient Indian text or scripture | कोई प्राचीन भारतीय ग्रंथ या शास्त्र बताओ
+1 Bhagavad Gita=Gita, Ramayana, Mahabharata, Rigveda
+2 Samaveda, Yajurveda, Atharvaveda, Upanishads, Puranas, Arthashastra
+3 Manusmriti, Natyashastra, Kamasutra, Panchatantra, Charaka Samhita, Sushruta Samhita, Ashtadhyayi, Vedas
+4 Brahmanas, Aranyakas, Nyaya Sutras, Yoga Sutras, Abhijnanashakuntalam, Meghaduta, Raghuvamsha, Kumarasambhava, Mudrarakshasa, Rajatarangini
+5 Ain-i-Akbari, Baburnama, Akbarnama, Tuzuk-i-Jahangiri, Gita Govinda, Ramcharitmanas, Thirukkural, Silappatikaram, Manimekalai, Tolkappiyam, Dharmashastra, Smriti
+
+? princelystate | Name a princely state of British India | ब्रिटिश भारत की कोई रियासत बताओ
+1 Hyderabad, Mysore, Kashmir, Jaipur
+2 Jodhpur, Udaipur, Gwalior, Baroda, Travancore, Cochin, Bhopal, Indore
+3 Patiala, Kapurthala, Junagadh, Kolhapur, Kutch, Sikkim, Manipur, Tripura, Benares, Rampur
+4 Tehri Garhwal, Bahawalpur, Khairpur, Swat, Chitral, Kalat, Las Bela, Makran, Dewas, Dhar, Aundh, Bikaner
+5 Alwar, Kota, Bundi, Kishangarh, Jaisalmer, Sirohi, Dungarpur, Banswara, Partabgarh, Shahpura, Tonk, Karauli, Idar, Rajpipla, Wankaner, Morvi, Nawanagar, Porbandar, Palitana, Limbdi, Radhanpur, Cambay, Sachin, Janjira, Mudhol, Sangli, Savantvadi, Ramdurg, Kurundwad, Jamkhandi, Sandur, Pudukkottai, Banganapalle, Arcot
+
+? viceroy | Name a British Governor-General or Viceroy of India | भारत का कोई ब्रिटिश गवर्नर-जनरल या वायसराय बताओ | p
+1 Lord Mountbatten=Mountbatten, Lord Curzon=Curzon, Lord Canning=Canning, Warren Hastings
+2 Lord Dalhousie=Dalhousie, Lord Wavell=Wavell, Lord Irwin=Irwin, Lord Linlithgow=Linlithgow, Lord Ripon=Ripon, Lord Cornwallis=Cornwallis
+3 Lord Wellesley=Wellesley, Lord William Bentinck=William Bentinck, Lord Hardinge=Hardinge, Lord Minto=Minto, Lord Chelmsford=Chelmsford, Lord Reading=Reading, Lord Lytton=Lytton, Lord Mayo=Mayo
+4 Lord Lawrence=Lawrence, Lord Elgin=Elgin, Lord Auckland=Auckland, Lord Ellenborough=Ellenborough, Lord Northbrook=Northbrook, Lord Dufferin=Dufferin, Lord Lansdowne=Lansdowne, Lord Willingdon=Willingdon
+5 Sir John Shore=John Shore, Lord Amherst=Amherst, Lord Hastings=Hastings, Sir Charles Metcalfe=Metcalfe, Sir George Barlow=Barlow, John Macpherson=Macpherson, Lord Elgin II=Elgin II, Lord Minto II=Minto II, Lord Hardinge II=Hardinge II
+
+? sikhguru | Name a Sikh Guru | कोई सिख गुरु बताओ | p
+1 Guru Nanak, Guru Gobind Singh, Guru Arjan Dev=Guru Arjan, Guru Tegh Bahadur
+2 Guru Angad, Guru Amar Das, Guru Ram Das
+3 Guru Hargobind, Guru Har Rai
+4 Guru Har Krishan
+5 Guru Granth Sahib
+
+? bhaktisaint | Name a Bhakti or Sufi saint of India | भारत का कोई भक्ति या सूफ़ी संत बताओ | p
+1 Kabir, Mirabai, Tulsidas, Surdas
+2 Ravidas=Raidas, Namdev, Eknath, Tukaram, Dnyaneshwar=Jnaneshwar
+3 Chaitanya Mahaprabhu=Chaitanya, Ramanuja, Madhvacharya, Adi Shankaracharya=Shankaracharya, Basavanna, Akka Mahadevi, Andal
+4 Nammalvar, Appar, Sundarar, Sambandar, Manikkavacakar, Allama Prabhu, Chokhamela, Janabai, Narsi Mehta, Shankaradeva
+5 Dadu Dayal, Dhanna, Pipa, Sadna, Sena Nhavi, Gora Kumbhar, Savata Mali, Khwaja Moinuddin Chishti=Moinuddin Chishti, Nizamuddin Auliya, Baba Farid, Amir Khusrau, Gesudaraz, Bulleh Shah, Shah Abdul Latif, Lal Ded
+
+? womenruler | Name a woman ruler or queen in Indian history | भारतीय इतिहास की कोई महिला शासक या रानी बताओ | p
+1 Rani Lakshmibai=Lakshmibai=Jhansi Ki Rani, Razia Sultana=Razia, Ahilyabai Holkar=Ahilyabai, Rani Durgavati=Durgavati
+2 Chand Bibi, Kittur Chennamma=Chennamma, Rani Abbakka=Abbakka, Rudrama Devi, Noor Jahan=Nur Jahan
+3 Tarabai, Begum Hazrat Mahal=Hazrat Mahal, Rani Mangammal=Mangammal, Velu Nachiyar, Didda
+4 Sugandha, Rani Padmini=Padmini, Zeenat Mahal, Jahanara, Rani Gaidinliu, Uda Devi
+5 Prabhavatigupta, Akkadevi, Obavva, Belawadi Mallamma, Chennabhairadevi
+
+? invader | Name a foreign invader who attacked India | भारत पर हमला करने वाला कोई विदेशी आक्रांता बताओ | p
+1 Alexander=Alexander the Great=Sikandar, Mahmud of Ghazni=Mahmud Ghazni, Muhammad Ghori=Ghori, Babur
+2 Timur=Tamerlane, Nadir Shah, Ahmad Shah Abdali=Abdali, Muhammad bin Qasim=Bin Qasim
+3 Mihirakula, Toramana, Kanishka, Menander=Milinda
+4 Demetrius, Subuktigin, Genghis Khan=Changez Khan, Hulagu Khan, Eucratides
+5 Apollodotus, Euthydemus, Kujula Kadphises, Vima Kadphises, Antialcidas
+
+? treaty | Name a treaty or pact from Indian history | भारतीय इतिहास की कोई संधि या समझौता बताओ
+1 Treaty of Allahabad, Treaty of Lahore, Gandhi-Irwin Pact, Tashkent Agreement
+2 Poona Pact, Lucknow Pact, Shimla Agreement=Simla Agreement, Treaty of Bassein, Treaty of Seringapatam
+3 Treaty of Salbai, Treaty of Purandar, Treaty of Surat, Treaty of Amritsar, Treaty of Gandamak, Indo-Soviet Treaty
+4 Assam Accord, Mizo Accord, Punjab Accord, Bodo Accord, Nehru-Liaquat Pact, Lahore Declaration, Panchsheel Agreement, Karachi Agreement
+5 Treaty of Rajghat, Treaty of Mangalore, Treaty of Deogaon, Treaty of Chunar, Treaty of Faizabad, Treaty of Bharuch, Treaty of Mandsaur
+
+? southkingdom | Name a kingdom of South India | दक्षिण भारत का कोई राज्य या साम्राज्य बताओ
+1 Chola, Chera, Pandya, Pallava
+2 Chalukya, Rashtrakuta, Hoysala, Kakatiya, Vijayanagara
+3 Bahmani, Kadamba, Ganga, Satavahana, Yadavas of Devagiri=Yadava, Nayakas=Nayaka
+4 Travancore, Mysore, Ikshvaku, Vishnukundina, Eastern Chalukya, Reddy, Velama, Zamorin
+5 Kolathiri, Venad, Kochi, Pudukkottai, Thanjavur Nayak, Madurai Nayak, Keladi, Chitradurga, Wodeyar, Alupa, Tuluva, Ays
+
+? mughalmonument | Name a monument built by the Mughals | मुग़लों द्वारा बनवाया गया कोई स्मारक बताओ
+1 Taj Mahal, Red Fort, Jama Masjid, Humayun's Tomb
+2 Fatehpur Sikri, Agra Fort, Lahore Fort, Shalimar Gardens, Badshahi Mosque, Bibi Ka Maqbara
+3 Moti Masjid, Panch Mahal, Buland Darwaza, Itmad-ud-Daulah, Akbar's Tomb, Chini Ka Rauza, Wazir Khan Mosque
+4 Shalimar Bagh, Nishat Bagh, Chashme Shahi, Pari Mahal, Tomb of Jahangir, Sunehri Masjid, Zeenat-ul-Masjid
+5 Lahore Gate, Delhi Gate, Alamgir Gate, Naulakha Pavilion, Khas Mahal, Sheesh Mahal, Diwan-i-Aam, Diwan-i-Khas, Musamman Burj, Mina Masjid, Nagina Masjid
+
+? ancientuniversity | Name an ancient centre of learning in India | भारत का कोई प्राचीन शिक्षा केंद्र बताओ
+1 Nalanda, Takshashila=Taxila, Vikramashila, Vallabhi
+2 Sharada Peeth, Odantapuri, Somapura, Jagaddala, Kanchipuram
+3 Ujjain, Kashi=Varanasi, Mithila, Pushpagiri, Ratnagiri, Lalitgiri
+4 Amaravati, Nagarjunakonda, Dhar, Ennayiram, Melkote, Sringeri
+5 Telhara, Bikrampur, Nadia, Tribhuvana, Ajanta, Ellora
+
+? colonialcity | Name a city that was a colonial capital or settlement in India | भारत का कोई औपनिवेशिक शहर या बस्ती बताओ
+1 Bombay=Mumbai, Calcutta=Kolkata, Madras=Chennai, Pondicherry=Puducherry
+2 Goa, Cochin=Kochi, Surat, Hugli=Hooghly, Chinsurah
+3 Serampore=Srirampur, Tranquebar=Tharangambadi, Nagapattinam, Pulicat, Masulipatnam=Machilipatnam
+4 Tellicherry=Thalassery, Calicut=Kozhikode, Cannanore=Kannur, Mangalore, Daman, Diu
+5 Bassein=Vasai, Thana=Thane, Karaikal=Karikal, Mahe, Yanam, Balasore, Kasimbazar, Bandel, Chandernagore=Chandannagar, Sutanuti, Kalikata
+
+? independentevent | Name an event from independent India's history | आज़ाद भारत के इतिहास की कोई घटना बताओ
+1 Partition, 1971 war=Indo-Pakistani War of 1971, Emergency, Kargil war
+2 Operation Blue Star, Babri demolition, 1962 war, 1965 war, Pokhran tests, Green Revolution, White Revolution
+3 Goa liberation, integration of Hyderabad, 26/11 attacks=26/11, Mandal Commission, liberalisation, Bhopal gas tragedy, Operation Meghdoot
+4 Naxalbari uprising, Assam agitation, anti-Sikh riots, Indira Gandhi assassination, Rajiv Gandhi assassination, IPKF, Siachen conflict, Khalistan movement
+5 JP movement, Navnirman movement, Operation Parakram, Pokhran-II, Godhra riots, Telangana movement, Uttarakhand movement, Gorkhaland agitation, Bodo movement, Punjabi Suba movement, Bank nationalisation
+
+? maratharuler | Name a Maratha ruler or Peshwa | कोई मराठा शासक या पेशवा बताओ | p
+1 Shivaji=Chhatrapati Shivaji, Baji Rao I, Sambhaji, Shahu
+2 Balaji Vishwanath, Balaji Baji Rao, Madhavrao I, Rajaram, Tarabai
+3 Narayanrao, Madhavrao II, Baji Rao II, Raghunathrao, Nana Phadnavis
+4 Mahadaji Shinde, Kanhoji Angre, Tanaji Malusare, Pratap Singh, Sambhaji II
+5 Rajaram II, Shahu II, Chimaji Appa, Sadashivrao Bhau, Vishwasrao, Malhar Rao Holkar, Ranoji Shinde, Damaji Gaikwad, Pilaji Gaikwad, Moropant Pingle, Baji Prabhu Deshpande, Netaji Palkar, Hambirrao Mohite, Santaji Ghorpade, Dhanaji Jadhav, Bahirji Naik
+
 
 # zindagi | Everyday India | रोज़ का भारत
 ? bhasha | Name a language of India | भारत की कोई भाषा बताओ
@@ -822,6 +941,125 @@ window.DUBKI_BANK = String.raw`
 3 Yes Bank, IndusInd Bank, Federal Bank, South Indian Bank, Karur Vysya Bank, City Union Bank, Karnataka Bank, Dhanlaxmi Bank, RBL Bank, Bandhan Bank, IDFC First Bank, AU Small Finance Bank, Equitas, Ujjivan, Jana Small Finance Bank
 4 Central Bank of India, Indian Bank, Indian Overseas Bank, UCO Bank, Bank of Maharashtra, Punjab and Sind Bank, Andhra Bank, Corporation Bank, Allahabad Bank, Oriental Bank of Commerce, Vijaya Bank, Dena Bank, Syndicate Bank, United Bank of India, State Bank of Hyderabad, State Bank of Mysore, State Bank of Patiala, State Bank of Travancore
 5 Nainital Bank, Citibank, HSBC, Standard Chartered, Deutsche Bank, DBS Bank, Barclays, JP Morgan, Bank of America, BNP Paribas, Societe Generale, Mizuho, MUFG, Sumitomo Mitsui, UBS, Rabobank, Mashreq, Emirates NBD, First Abu Dhabi Bank, Qatar National Bank
+? tree | Name a tree found in India | भारत में पाया जाने वाला कोई पेड़ बताओ
+1 Neem, Banyan=Bargad, Peepal, Mango tree=Aam ka ped
+2 Tulsi, Ashoka, Gulmohar, Amaltas, Sal, Teak=Sagwan
+3 Deodar, Pine, Eucalyptus, Rubber, Coconut, Palm, Sandalwood=Chandan
+4 Babool, Ber, Jamun, Arjun, Shisham, Khair, Bamboo=Bans, Kadam, Semal, Mahua
+5 Chir pine, Blue pine, Fir, Spruce, Juniper, Rhododendron=Burans, Silver oak, Jacaranda, Rain tree, Copper pod, Coral tree, Palash, Kusum, Harad, Baheda, Amla, Karanj, Pilkhan, Siris, Imli=Tamarind
+
+? flower | Name a flower grown in India | भारत में उगाया जाने वाला कोई फूल बताओ
+1 Rose=Gulab, Lotus=Kamal, Marigold=Genda, Jasmine=Chameli
+2 Sunflower=Surajmukhi, Hibiscus=Gudhal, Lily, Orchid, Dahlia, Chrysanthemum=Guldaudi
+3 Bougainvillea, Ixora, Oleander=Kaner, Periwinkle=Sadabahar, Poppy, Petunia, Gerbera, Tuberose=Rajnigandha
+4 Crossandra, Balsam, Cosmos, Zinnia, Aster, Carnation, Pansy, Daffodil, Tulip, Gladiolus, Larkspur
+5 Kadamba, Palash, Parijat, Champak, Bakul, Bluebell, Morning glory, Rangoon creeper
+
+? script | Name a script used in India | भारत में इस्तेमाल होने वाली कोई लिपि बताओ
+1 Devanagari, Tamil, Bengali, Gurmukhi
+2 Gujarati, Odia=Oriya, Telugu, Kannada, Malayalam, Urdu
+3 Assamese, Meitei Mayek=Manipuri, Ol Chiki, Brahmi, Kharosthi, Grantha
+4 Sharada, Modi, Kaithi, Takri, Ranjana, Lepcha, Limbu, Newari, Ahom, Chakma
+5 Sora Sompeng, Warang Citi, Tulu-Tigalari, Masaram Gondi, Dogra, Siddham, Vatteluttu, Kolezhuthu, Mahajani, Multani, Bhattiprolu
+
+? gharana | Name a Hindustani music gharana | हिंदुस्तानी संगीत का कोई घराना बताओ
+1 Gwalior, Kirana, Agra, Jaipur-Atrauli
+2 Rampur-Sahaswan, Benaras, Mewati, Patiala
+3 Bhendi Bazaar, Indore, Senia, Dagar, Maihar
+4 Shahjahanpur, Bishnupur, Delhi, Qawwal Bacchon, Kasur, Sham Chaurasi, Talwandi
+5 Lucknow, Hapur, Sikar, Jodhpur, Atrauli, Rampur
+
+? exam | Name an entrance exam taken in India | भारत में दिया जाने वाला कोई प्रवेश परीक्षा बताओ
+1 JEE, NEET, UPSC, CAT
+2 GATE, CLAT, NDA, CUET, BITSAT
+3 VITEEE, SRMJEEE, NIFT, NID, CEED, UCEED, AIIMS, JIPMER, ICAR
+4 CA Foundation, MAT, XAT, SNAP, NMAT, IIFT, CMAT, ATMA, IPMAT, NPAT, SET, AILET
+5 NCHM JEE, NATA, NEET PG, INI CET, LSAT India, GMAT, GRE, TOEFL, IELTS, SAT, KVPY, NTSE, JEE Advanced
+
+? trophy | Name a domestic sports trophy in India | भारत की कोई घरेलू खेल ट्रॉफ़ी बताओ
+1 Ranji Trophy, Duleep Trophy, Irani Cup, Vijay Hazare Trophy
+2 Syed Mushtaq Ali Trophy, Deodhar Trophy, Santosh Trophy, Durand Cup
+3 Federation Cup, Nehru Cup, Agha Khan Cup, Rangaswamy Cup, Beighton Cup
+4 Subroto Cup, Azlan Shah Cup, Cooch Behar Trophy, Vijay Merchant Trophy, Vinoo Mankad Trophy, Kuppuswamy Naidu Trophy
+5 C.K. Nayudu Trophy, Buchi Babu Trophy, Moin-ud-Dowla Gold Cup, Bombay Gold Cup, Scindia Gold Cup, Indira Gandhi Gold Cup
+
+? newspaper | Name an Indian newspaper | भारत का कोई अख़बार बताओ
+1 Times of India, Hindustan Times, The Hindu, Indian Express
+2 Dainik Bhaskar, Dainik Jagran, Amar Ujala, Navbharat Times
+3 Maharashtra Times, Loksatta, Sakal, Lokmat, Ananda Bazar Patrika, Bartaman
+4 Eenadu, Sakshi, Andhra Jyothi, Dinamalar, Daily Thanthi, Mathrubhumi, Malayala Manorama, Deshabhimani
+5 Deccan Herald, Prajavani, Udayavani, Vijay Karnataka, Sandesh, Gujarat Samachar, Divya Bhaskar, Punjab Kesari, Ajit, The Tribune, Deccan Chronicle, The Telegraph, Business Standard, Economic Times, Mint, DNA, Mid-Day
+
+? tvchannel | Name an Indian TV channel | भारत का कोई टीवी चैनल बताओ
+1 Star Plus, Zee TV, Sony, Colors
+2 Sab TV, Star Bharat, &TV, DD National, DD News
+3 Aaj Tak, NDTV, India Today, ABP News, Republic, Times Now, CNN-News18, Zee News, News18 India
+4 Star Sports, Sony Sports, Star Gold, Zee Cinema, Set Max, B4U, MTV, Pogo, Hungama
+5 Star Utsav, Dangal, Big Magic, Shemaroo, Goldmines, Zee Anmol, Ten Sports, Star Pravah, Colors Marathi, Zee Marathi, Star Jalsha, Zee Bangla, Asianet, Vijay TV, Star Maa, Gemini TV, Sun TV, Udaya TV, Surya TV
+
+? airline | Name an Indian airline, past or present | भारत की कोई एयरलाइन बताओ, आज की या पुरानी
+1 Air India, IndiGo, SpiceJet, Vistara
+2 Jet Airways, Kingfisher, GoAir, AirAsia India, Akasa Air, Air India Express
+3 Alliance Air, Indian Airlines, Air Deccan, Deccan, Sahara Airlines, Paramount, MDLR, Jagson
+4 Air Costa, Zoom, Air Pegasus, TruJet, Star Air, Fly91, Air India Regional, Pawan Hans
+5 Kingfisher Red, Air Sahara, East-West Airlines, Damania Airways, NEPC Airlines, ModiLuft, Gujarat Airways, Archana Airways, Span Air
+
+? phonebrand | Name a mobile phone brand sold in India | भारत में बिकने वाला कोई मोबाइल फ़ोन ब्रांड बताओ
+1 Samsung, Xiaomi, Realme, Oppo
+2 Vivo, OnePlus, Apple, Nokia, Motorola
+3 Micromax, Lava, Karbonn, Intex, Spice, Sony, LG
+4 HTC, Asus, iQOO, Poco, Nothing, Infinix, Tecno, Gionee, Lenovo, Huawei, Honor, Google
+5 BlackBerry, Maxx, Zen, Videocon, Onida, BPL, Philips, Panasonic, Sharp, Alcatel, Coolpad, LeEco, Meizu
+
+? app | Name a mobile app popular in India | भारत में मशहूर कोई मोबाइल ऐप बताओ
+1 WhatsApp, Facebook, Instagram, YouTube
+2 Paytm, PhonePe, Google Pay, Amazon, Flipkart
+3 Swiggy, Zomato, Uber, Ola, Snapchat, Telegram, Twitter=X, ShareChat
+4 MX Player, Hotstar=Disney+ Hotstar, Netflix, Spotify, Gaana, JioSaavn, Meesho, Myntra
+5 Cred, Zepto, Blinkit, Dunzo, Rapido, BigBasket, Nykaa, Dream11, Ludo King, BHIM, DigiLocker, Google Maps, Truecaller, Moj, Josh, Roposo
+
+? nationalpark | Name a national park in India | भारत का कोई राष्ट्रीय उद्यान बताओ
+1 Jim Corbett, Ranthambore, Kaziranga, Gir
+2 Sundarbans, Kanha, Bandhavgarh, Pench, Tadoba, Satpura
+3 Bandipur, Nagarhole, Mudumalai, Periyar, Eravikulam, Silent Valley, Anamalai, Parambikulam, Wayanad, Bannerghatta
+4 Nagarjuna Sagar, Srisailam, Kawal, Simlipal, Bhitarkanika, Satkosia, Keoladeo, Sariska, Mukundara, Desert National Park
+5 Valley of Flowers, Nanda Devi, Hemis, Kishtwar, Dachigam, Salim Ali, Manas, Nameri, Orang, Dibru-Saikhowa, Namdapha, Mouling, Balphakram, Nokrek, Keibul Lamjao, Campbell Bay, Galathea, Mathikettan Shola, Anamudi Shola
+
+? dam | Name a dam in India | भारत का कोई बाँध बताओ
+1 Bhakra Nangal=Bhakra, Hirakud, Sardar Sarovar, Tehri
+2 Nagarjuna Sagar, Tungabhadra, Mettur, Koyna, Rihand, Farakka
+3 Srisailam, Idukki, Mullaperiyar, Ukai, Kakrapar, Bansagar, Gandhi Sagar, Ranjit Sagar
+4 Salal, Baglihar, Dulhasti, Uri, Chamera, Pong, Nathpa Jhakri, Subansiri, Polavaram, Almatti
+5 Kadana, Dharoi, Supa, Kadra, Linganamakki, Bhadra, Malaprabha, Ghataprabha, Nizamsagar, Singur, Sriram Sagar, Jurala, Prakasam Barrage, Balimela, Rengali, Machkund
+
+? bridge | Name a famous bridge in India | भारत का कोई मशहूर पुल बताओ
+1 Howrah Bridge, Vidyasagar Setu, Bandra-Worli Sea Link, Pamban Bridge
+2 Chenab Bridge, Godavari Bridge, Bogibeel, Dhola-Sadiya, Atal Setu, Signature Bridge
+3 Naini Bridge, Koilwar Bridge, Mahatma Gandhi Setu, Rajendra Setu, Vivekananda Setu, Airoli Bridge, Ellis Bridge, Sardar Bridge
+4 Golden Bridge, Nehru Setu, Jawahar Setu, Vashi Bridge, Thane Creek Bridge, Vasai Creek Bridge, Sone Bridge
+5 Saraighat Bridge, Kolia Bhomora Setu, Naranarayan Setu, Teesta Bridge, Coronation Bridge, Chambal Bridge, Narmada Bridge, Brahmaputra Bridge
+
+? peak | Name a mountain peak in India | भारत की कोई पर्वत चोटी बताओ
+1 Kangchenjunga, Nanda Devi, Kamet, Anamudi
+2 Saltoro Kangri, Saser Kangri, Mamostong Kangri, Rimo, Hardeol, Trisul, Dunagiri
+3 Doddabetta, Mullayanagiri, Kalsubai, Salher, Guru Shikhar, Parasnath, Dhupgarh, Shillong Peak
+4 Saramati, Phawngpui, Mahendragiri, Arma Konda, Jindhagada, Velliangiri, Agasthyarkoodam, Biligirirangan
+5 Nanda Kot, Panchchuli, Chaukamba, Bhagirathi, Shivling, Meru, Thalay Sagar, Rathong, Kokthang, Kabru, Siniolchu, Pandim
+
+? waterfall | Name a waterfall in India | भारत का कोई जलप्रपात बताओ
+1 Kunchikal, Jog=Gersoppa, Dudhsagar, Athirappilly
+2 Barehipani, Hogenakkal, Chitrakote, Dhuandhar, Nohkalikai
+3 Nohsngithiang, Kynrem, Vantawng, Duduma, Joranda, Shivasamudram, Kutralam, Palaruvi
+4 Soochipara, Meenmutty, Vazhachal, Thoseghar, Lingmala, Bhagsu, Kempty, Siruvani
+5 Amboli, Sathodi, Magod, Unchalli, Iruppu, Abbey, Chunchi, Gokak
+
+? lake | Name a lake in India | भारत की कोई झील बताओ
+1 Wular, Dal, Chilika, Vembanad
+2 Sambhar, Loktak, Pulicat, Kolleru, Ashtamudi, Pichola
+3 Fateh Sagar, Hussain Sagar, Upper Lake Bhopal=Bhojtal, Nainital, Bhimtal, Sattal, Renuka, Gobind Sagar
+4 Tsomoriri, Pangong, Tso Kar, Gurudongmar, Chandratal, Roopkund, Suraj Tal, Deepor Beel
+5 Rudrasagar, Sukhna, Berijam, Kodaikanal Lake, Yercaud Lake, Ooty Lake, Nakki Lake, Khajjiar Lake, Prashar Lake, Rewalsar
+
 
 # sitare | Stars and icons | सितारे
 ? serial | Name a Hindi TV show, old or new | कोई हिंदी टीवी शो बताओ, नया या पुराना
