@@ -277,11 +277,11 @@ window.DUBKI_BANK = String.raw`
 4 Moth dal=Moth=Matki=Moth bean=Mothi, Kulthi=Horse gram=Kulith=Kollu=Ulavalu=Gahat=Hurali
 5 Val=Vaal=Field bean=Sem beans=Lablab=Avarekalu=Surti papdi, Khesari dal=Khesari=Lakh dal=Lakhori dal, Bhatt=Bhat ki dal=Black soybean=Bhatt ki dal, Navrangi dal=Rice bean, Pavta=Lilva, Broad bean=Bakla=Fava bean=Fava beans=Sem ki phali
 ? masala | Name a spice from an Indian kitchen | भारतीय रसोई का कोई मसाला बताओ
-1 Haldi=Turmeric=Halad, Jeera=Cumin=Zeera=Jeeru, Mirch=Lal mirch=Red chilli=Chilli=Chili=Red chilli powder, Dhania=Coriander=Dhaniya=Kothmir, Garam masala=Garam masala powder
-2 Elaichi=Cardamom=Green cardamom=Elaichi dana, Laung=Clove=Cloves=Lavang=Laving, Dalchini=Cinnamon, Kali mirch=Black pepper=Pepper, Rai=Mustard seed=Mustard=Sarson=Sarso, Hing=Asafoetida=Heeng, Saunf=Fennel=Sauf
-3 Tej patta=Bay leaf, Ajwain=Carom=Carom seeds=Ajma, Methi=Fenugreek=Methi dana=Methi seeds, Kasuri methi=Kasoori methi, Kesar=Saffron=Zafran=Keshar, Amchur=Amchoor=Dry mango powder=Aamchur, Jaiphal=Nutmeg, Kala jeera=Shahi jeera=Black cumin, Chaat masala=Chat masala, Sonth=Dry ginger=Saunth=Sund
-4 Javitri=Mace, Star anise=Chakri phool=Chakra phool, Kalonji=Nigella=Mangrail, Badi elaichi=Black cardamom=Moti elaichi, Khus khus=Poppy seeds=Poppy seed=Posto, Anardana, Til=Sesame, Kala namak=Black salt, Sambar masala=Sambar powder, Kalpasi=Dagad phool=Stone flower=Patthar ke phool, Imli=Tamarind, Kokum
-5 Pipli=Long pepper=Pippali, Radhuni=Celery seed=Ajmod, Nagkesar=Cobra saffron, Ratanjot=Alkanet, Kebab chini=Kabab chini=Cubeb, Triphal=Sichuan pepper=Teppal=Timur, Marathi moggu=Kapok buds, Mulethi=Liquorice, Jakhya, Vetiver=Khas=Khus, Kachri, Kudampuli=Malabar tamarind, Gandhraini=Jambu, Goda masala, Panch phoron
+1 Haldi=Turmeric=Halad, Jeera=Cumin=Zeera=Jeeru, Mirch=Lal mirch=Red chilli=Chilli=Chili=Red chilli powder, Dhania=Coriander=Dhaniya=Kothmir, Garam masala=Garam masala powder, Curry leaves=Kadi patta=Curry leaf=Meetha neem
+2 Elaichi=Cardamom=Green cardamom=Elaichi dana, Laung=Clove=Cloves=Lavang=Laving, Cinnamon, Kali mirch=Black pepper=Pepper, Rai=Mustard seed=Mustard=Sarson=Sarso, Hing=Asafoetida=Heeng, Saunf=Fennel=Sauf, Gingelly
+3 Ajwain=Carom=Carom seeds=Ajma, Methi=Fenugreek=Methi dana=Methi seeds, Kasuri methi=Kasoori methi, Kesar=Saffron=Zafran=Keshar, Amchur=Amchoor=Dry mango powder=Aamchur, Jaiphal, Kala jeera, Chaat masala=Chat masala, Sonth=Dry ginger=Saunth=Sund, Onion seed
+4 Chakri phool, Poppy seeds, Anardana, Kala namak=Black salt, Sambar masala=Sambar powder, Kalpasi=Dagad phool=Stone flower=Patthar ke phool, Caraway, Cassia=Taj, Garcinia indica, Gambooge
+5 Pipli, Celery seed=Ajmod, Cobra saffron, Kebab chini, Triphal=Timur, Vetiver=Khas=Khus, Kachri, Kudampuli=Malabar tamarind, Gandhraini=Jambu, Goda masala, Tirphal, Nagakesar, Wild celery, Dog mustard, Panch foron, Harad=Haritaki, Tragacanth=Gond katira, Pandan=Ramba, Rose petals=Gulab patti, Char magaz
 ? chaat | Name an Indian street snack | कोई भारतीय स्ट्रीट स्नैक या चाट बताओ
 1 Golgappa=Puchka=Phuchka=Gupchup, Samosa=Singara=Shingara, Vada pav=Wada pav, Pav bhaji, papad
 2 Bhel, Aloo tikki=Tikki, Dahi puri, Papdi chaat=Papri chaat, Pakora=Bhajiya=Pakoda=Bhajji=Bhajia, Momos=Momo, Kachori=Kachauri, Chole bhature=Chhole bhature, Dahi bhalla=Dahi vada=Dahi bhalle, Jalebi, Dosa=Masala dosa, Idli=Idly
@@ -452,6 +452,62 @@ window.DUBKI_BANK = String.raw`
 3 Pir Panjal, Ladakh Range, Zanskar, Dhauladhar, Kumaon=Kumaon Himalaya, Garhwal=Garhwal Himalaya, Purvanchal
 4 Pir Panjal Range, Great Himalaya=Greater Himalaya, Lesser Himalaya, Trans-Himalaya, Anaimalai=Anamalai, Palani Hills, Cardamom Hills
 5 Mikir Hills, Khasi Hills, Garo Hills, Jaintia Hills, Naga Hills, Mizo Hills, Patkai, Barail, Mahadeo Hills, Maikal Hills, Rajmahal Hills, Chota Nagpur Plateau, Deccan Plateau, Malwa Plateau, Meghalaya Plateau
+? rivercity | Name an Indian city on a river | भारत का कोई शहर बताओ जो नदी के किनारे बसा है
+1 Varanasi=Banaras=Kashi, Delhi, Agra, Kolkata=Calcutta, Patna
+2 Ahmedabad, Surat, Nashik, Kanpur, Prayagraj=Allahabad, Haridwar, Hyderabad
+3 Cuttack, Vijayawada, Ludhiana, Srinagar, Guwahati, Kota, Jabalpur, Vadodara, Rajahmundry, Tiruchirappalli=Trichy
+4 Rishikesh, Mathura, Ayodhya, Moradabad, Bareilly, Dibrugarh, Bharuch, Panaji, Mangaluru, Kozhikode, Kollam, Thanjavur, Mysuru, Madurai, Pune
+5 Ferozepur, Sri Ganganagar, Saharanpur, Etawah, Chunar, Mirzapur, Ballia, Bhagalpur, Munger, Begusarai, Nanded, Jalgaon, Burhanpur, Khandwa, Gwalior, Dholpur, Karauli, Sambalpur, Kolhapur, Sangli, Karad, Firozabad
+
+? pass | Name a mountain pass in India | भारत का कोई दर्रा बताओ
+1 Rohtang Pass=Rohtang, Nathu La=Nathula, Zoji La=Zojila, Khardung La=Khardungla
+2 Chang La, Shipki La, Baralacha La, Kunzum Pass, Mana Pass, Banihal Pass
+3 Lipulekh Pass=Lipu Lekh, Niti Pass, Sach Pass, Namika La, Fotu La, Se La=Sela Pass, Bomdi La=Bomdila, Jelep La, Naku La
+4 Karakoram Pass, Sasser Pass, Bilafond La, Sia La, Indira Col, Debsa Pass, Tanglang La, Lachulung La, Nakee La, Marsimik La
+5 Diphu Pass, Chaukan Pass, Pangsau Pass, Traill's Pass, Nanda Devi Pass, Rupin Pass, Borasu Pass, Kalindi Khal, Auden's Col, Mayali Pass, Lamkhaga Pass, Bhabha Pass, Charang Pass, Phirtia Pass, Kumjawng Pass
+
+? metro | Name an Indian city that has a metro rail | भारत का कोई शहर बताओ जहाँ मेट्रो चलती है
+1 Delhi, Mumbai, Bengaluru=Bangalore, Kolkata=Calcutta
+2 Chennai, Hyderabad, Jaipur, Kochi=Cochin
+3 Lucknow, Pune, Nagpur, Ahmedabad, Noida
+4 Gurugram=Gurgaon, Kanpur, Agra, Indore, Bhopal
+5 Patna, Surat, Navi Mumbai, Meerut
+
+? goa | Name a town or city in Goa | गोवा का कोई शहर या कस्बा बताओ
+1 Panaji=Panjim, Margao=Madgaon, Vasco=Vasco da Gama, Calangute
+2 Baga, Candolim, Anjuna, Mapusa, Ponda, Palolem, Old Goa
+3 Colva, Benaulim, Arambol, Vagator, Morjim, Agonda, Cavelossim, Sinquerim, Bicholim, Canacona, Quepem
+4 Sanguem, Valpoi, Pernem, Curtorim, Navelim, Cuncolim, Chapora, Nerul, Reis Magos, Verem, Aldona, Socorro, Porvorim, Saligao, Moira
+5 Sanquelim, Dharbandora, Mollem, Kulem, Chorla, Netravali, Cotigao, Poinguinim, Loliem, Betul, Cacora, Assolna, Velim, Dramapur, Chinchinim, Orlim, Carmona, Varca, Utorda, Majorda, Arpora, Parra, Pilerne, Penha de Franca, St Estevam
+
+? kerala | Name a city or town in Kerala | केरल का कोई शहर या कस्बा बताओ
+1 Thiruvananthapuram=Trivandrum, Kochi=Cochin, Kozhikode=Calicut, Thrissur=Trichur
+2 Kollam=Quilon, Kannur=Cannanore, Alappuzha=Alleppey, Palakkad, Kottayam, Malappuram
+3 Pathanamthitta, Idukki, Kasaragod, Ernakulam, Munnar, Varkala, Kovalam, Guruvayur, Bekal, Kalpetta
+4 Thalassery, Payyanur, Kanhangad, Chalakudy, Kodungallur, North Paravur, Perumbavoor, Aluva, Angamaly, Muvattupuzha, Thodupuzha, Pala, Changanassery, Kayamkulam, Karunagappally, Adoor, Thiruvalla, Chengannur
+5 Nilambur, Manjeri, Tirur, Ponnani, Kuttippuram, Koyilandy, Vatakara, Thaliparamba, Mattannur, Iritty, Sultan Bathery, Mananthavady, Vythiri, Devikulam, Kumily, Vagamon, Konni, Ranni, Kozhencherry, Aranmula, Harippad, Ambalapuzha, Cherthala, Vaikom, Ettumanoor, Piravom, Kolenchery, Kothamangalam, Adimali, Nedumkandam
+
+? gujarat | Name a city or town in Gujarat | गुजरात का कोई शहर या कस्बा बताओ
+1 Ahmedabad, Surat, Vadodara=Baroda, Rajkot
+2 Bhavnagar, Jamnagar, Junagadh, Gandhinagar, Gandhidham, Anand
+3 Navsari, Morbi, Mehsana, Bharuch, Porbandar, Veraval, Vapi, Surendranagar, Bhuj, Palanpur
+4 Godhra, Dahod, Botad, Amreli, Deesa, Patan, Keshod, Dwarka, Somnath, Modhera, Saputara, Ankleshwar, Kalol, Nadiad, Kadi, Visnagar, Himmatnagar, Dhoraji, Jetpur
+5 Mandvi, Mundra, Kandla, Okha, Chorwad, Valsad, Dharampur, Chikhli, Bilimora, Gandevi, Bardoli, Vyara, Songadh, Rajpipla, Dediapada, Halol, Pavagadh, Chhota Udaipur, Lunawada, Idar, Khedbrahma, Kapadvanj, Balasinor, Dakor, Umreth, Borsad, Petlad, Khambhat, Mahuva, Talaja, Palitana, Sihor, Savarkundla, Dhari, Kodinar, Una, Mangrol, Manavadar, Vanthali, Wankaner
+
+? pur | Name an Indian city whose name ends in pur | जिसका नाम 'पुर' पर खत्म होता है ऐसा कोई भारतीय शहर बताओ
+1 Jaipur, Kanpur, Nagpur, Raipur
+2 Jabalpur, Gorakhpur, Bilaspur, Muzaffarpur, Rampur, Shahjahanpur
+3 Bharatpur, Sultanpur, Sitapur, Mirzapur, Chandrapur, Anantapur, Tirupur=Tiruppur, Kanchipuram, Thiruvananthapuram
+4 Kolhapur, Solapur, Ghazipur, Jaunpur, Bhagalpur, Sambalpur, Berhampur, Dispur, Tezpur, Bishnupur, Durgapur, Baruipur, Sonarpur, Rajpur, Raghunathpur, Jajpur, Amalapuram, Narasapuram, Bhimavaram, Parvathipuram, Pithapuram, Ramachandrapuram
+5 Lakhimpur, Balrampur, Fatehpur, Hajipur, Samastipur, Jagatsinghpur, Nabarangpur, Sonepur, Sonitpur, Tamulpur
+
+? island | Name an island in India | भारत का कोई द्वीप बताओ
+1 Andaman Islands=Andaman, Lakshadweep, Majuli, Diu
+2 Havelock Island=Swaraj Dweep, Neil Island=Shaheed Dweep, Elephanta Island, Sriharikota, Rameswaram Island=Pamban Island
+3 Netrani, St Mary's Island, Divar, Chorao, Great Nicobar, Little Andaman, Barren Island, Minicoy, Ross Island
+4 Bangaram, Kadmat, Kavaratti, Agatti, Kalpeni, Andrott, Car Nicobar, Katchal, Nancowry, Viper Island, Munroe Island, Vypin, Willingdon Island
+5 Bitra, Chetlat, Kiltan, Amini, Suheli, Pitti, Tinnakara, Umananda, Peacock Island, Butcher Island, Sagar Island, Ghoramara, Nayachar, Jambudwip, Mousuni, Henry Island
+
 
 # itihas | History and epics | इतिहास और पुराण
 ? mahabharat | Name a character from the Mahabharata | महाभारत का कोई पात्र बताओ
