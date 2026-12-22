@@ -3,15 +3,15 @@
 (window.DUBKI_MORE = window.DUBKI_MORE || []).push(String.raw`
 # itihas | History and epics | इतिहास और पुराण
 ? mahabharat | Name a character from the Mahabharata | महाभारत का कोई पात्र बताओ
-1 Arjun=Arjuna, Krishna=Shri Krishna, Karna=Karn, Draupadi=Panchali, Duryodhan=Duryodhana, Bhim=Bheem=Bhima, Ghaṭotkaca
-2 Yudhishthir=Yudhisthira=Dharmaraj, Bhishma=Bhishma Pitamah=Devavrata, Shakuni, Dronacharya=Drona=Dron, Nakul=Nakula, Sahadev=Sahadeva, Abhimanyu, Kunti=Pritha, Dhritarashtra, Gandhari, Dushasan=Dushasana, Durvāsā, Mayasura
-3 Ashwatthama, Eklavya=Ekalavya, Ghatotkacha=Ghatotkach, Vidur=Vidura, Pandu, Sanjay=Sanjaya, Shikhandi, Subhadra, Balram=Balarama, Jayadratha=Jaydrath, Kripacharya=Kripa, Drupad=Drupada, Ved Vyas=Vyasa=Vyas, Madri, Amba, Radha, Śaunaka, Mārkaṇḍeya, Śhukdev
+1 Arjun=Arjuna, Krishna=Shri Krishna, Karna=Karn, Draupadi=Panchali=Draupdi, Duryodhan=Duryodhana, Bhim=Bheem=Bhima, Ghaṭotkaca
+2 Yudhishthir=Yudhisthira=Dharmaraj, Bhishma=Bhishma Pitamah=Devavrata, Shakuni, Dronacharya=Drona=Dron, Nakul=Nakula, Sahadev=Sahadeva, Abhimanyu, Kunti=Pritha, Dhritarashtra=Dhritrashtra, Gandhari, Dushasan=Dushasana, Durvāsā, Mayasura
+3 Ashwatthama=Ashwathama, Eklavya=Ekalavya, Ghatotkacha=Ghatotkach, Vidur=Vidura, Pandu, Sanjay=Sanjaya, Shikhandi, Subhadra, Balram=Balarama, Jayadratha=Jaydrath, Kripacharya=Kripa, Drupad=Drupada, Ved Vyas=Vyasa=Vyas, Madri, Amba, Radha, Śaunaka, Mārkaṇḍeya, Śhukdev
 4 Hidimba, Shantanu, Satyavati, Ganga, Dhrishtadyumna=Drishtadyumna, Barbarik=Khatu Shyam, Uttara, Virat=Virata, Kichak=Keechaka, Parikshit, Shishupal=Shishupala, Jarasandh=Jarasandha, Vikarna, Ambika, Ambalika, Shalya, Satyaki, Parashuram=Parashurama, Kansa=Kans, Vasudev=Vasudeva, Iravan=Aravan, Ulupi, Chitrangada, Adhirath=Adhiratha, Ugrasena, Aruni, Vaisampayana, Wives of Duryodhana, Shurasena, Rukmī, Kalmāṣapāda
 5 Yuyutsu, Babruvahana=Babhruvahana, Vrishasena, Vrishaketu, Bhurishravas=Bhurishrava, Kritavarma, Bhagadatta, Dushala, Chitrasena, Vichitravirya, Lakshmana Kumara=Lakshman Kumar, Janamejaya, Bakasura=Bakasur, Devayani, Yayati, Uttamaujas, Yudhamanyu, Susharma, Prativindhya, Sudakshina, Purochana, Lopamudra, Shakuntala, Bharat=Bharata, Takshaka=Takshak, Chekitana, Alambusha, Sudeshna, Bhanumati, Rukmini, Sudhanva, Dhaumya, Kirmira, Amshuman, Chitralekha, Brihadbala, Svetaketu, Devapi, Indradyumna, Laxman Kumara, Dhanumati, Savitri, Niramitra, Śala
 ? ramayan | Name a character from the Ramayana | रामायण का कोई पात्र बताओ
-1 Ram=Rama=Shri Ram, Sita=Seeta=Janaki, Hanuman=Bajrangbali, Ravan=Ravana, Lakshman=Laxman=Lakshmana, Indra, Garuda
-2 Bharat=Bharata, Dasharath=Dashrath=Dasharatha, Kumbhakarna=Kumbhkaran, Meghnad=Indrajit=Meghnath, Vibhishan=Vibhishana, Kaikeyi=Kaikai, Kaushalya=Kausalya, Sugriv=Sugriva, Jatayu, Shatrughna=Shatrughan, Luv=Lava=Lav, Kush=Kusha, Surpanakha=Shurpanakha=Soorpnakha, Daksha, Lanka
-3 Manthara, Bali=Vali=Baali, Angad=Angada, Shabari=Sabari, Sumitra, Jambavan=Jamvant=Jambavant, Mandodari, Valmiki, Janak=Janaka, Urmila, Maricha=Mareech=Marich, Vishwamitra=Vishvamitra, Vashishtha=Vasishtha, Bharadwaja, Mayasura
+1 Ram=Rama=Shri Ram, Sita=Seeta=Janaki, Hanuman=Bajrangbali=Hanuman ji, Ravan=Ravana, Lakshman=Laxman=Lakshmana, Indra, Garuda
+2 Bharat=Bharata, Dasharath=Dashrath=Dasharatha, Kumbhakarna=Kumbhkaran=Kumbhakaran, Meghnad=Indrajit=Meghnath, Vibhishan=Vibhishana, Kaikeyi=Kaikai, Kaushalya=Kausalya, Sugriv=Sugriva, Jatayu, Shatrughna=Shatrughan, Luv=Lava=Lav, Kush=Kusha, Surpanakha=Shurpanakha=Soorpnakha, Daksha, Lanka
+3 Manthara, Bali=Vali=Baali, Angad=Angada, Shabari=Sabari=Shabri, Sumitra, Jambavan=Jamvant=Jambavant, Mandodari, Valmiki, Janak=Janaka, Urmila, Maricha=Mareech=Marich, Vishwamitra=Vishvamitra, Vashishtha=Vasishtha, Bharadwaja, Mayasura
 4 Ahalya=Ahilya, Nal=Nala, Neel=Nila, Sampati, Kevat=Guha=Nishadraj, Tara, Trijata, Akshaya Kumar=Aksha=Akshayakumara, Tadaka=Tataka=Taraka, Khar=Khara, Dushan=Dushana, Parashuram=Parashurama, Subahu, Shravan Kumar=Shravana, Anjani=Anjana, Kesari, Lankini, Ahiravan=Mahiravana, Sulochana, Shanta, Anasuya, Arundhati, Shravan, Vedavati, Maya Sita, Narantaka-Devantaka, Aja, Ashok Vatika, Kushadhwaja, Manibhadra, Sumali
 5 Malyavan=Malyavantha, Atikaya, Mandavi, Shrutakirti, Sumantra=Sumant, Kabandha, Viradha=Viradh, Rishyasringa=Rishyashringa, Dhanyamalini, Prahasta, Narantaka, Devantaka, Trishira, Simhika=Sinhika, Surasa, Makardhwaja=Makardhwaj, Ruma, Kushadhvaja=Kushadhwaj, Vishrava, Kaikesi=Kaikasi, Shatananda, Sushena=Sushen, Gautama=Gautam, Agastya, Bharadwaj=Bharadvaja, Sharabhanga, Sutikshna, Nikumbha, Kumbha, Dvivida, Mainda, Sarama, Shambuka, Kubera=Kuber, Dadhimukha, Sharan=Sarana, Gavaksha, Shunashepa, Ayodhya, Danda Kingdom, Macchanu, Sage Kambhoja, Jabali, Ketumati, Vershini, Ilavida, Kalanemi, Dharmabhrit, Suketu, Upasunda, Akampana, Mali, Rompad, Characters in the Ramayana, Sukesa, Devavati, mayil Ravanan, Kushik, Sunda, Krishashva, Jaya, Vijaya, Samhara, Shiva Trisirah, The Type of Scene Statue
 ? pm | Name someone who has been Prime Minister of India | भारत के कोई प्रधानमंत्री बताओ, आज के या पुराने | p
@@ -33,9 +33,9 @@
 4 Batukeshwar Dutt, Aruna Asaf Ali, Begum Hazrat Mahal, Nana Saheb=Nana Sahib, Kunwar Singh=Veer Kunwar Singh, VO Chidambaram Pillai=VOC, Subramania Bharati=Bharathiyar, Alluri Sitarama Raju, Chittaranjan Das=CR Das, Motilal Nehru, Kasturba Gandhi, Lakshmi Sahgal=Captain Lakshmi, Surya Sen=Masterda, Matangini Hazra, Bhikaji Cama=Madam Cama, Sucheta Kripalani, Vinoba Bhave, Jayaprakash Narayan, Ram Manohar Lohia, Usha Mehta, Aurobindo Ghosh=Sri Aurobindo, Madan Mohan Malaviya, Kittur Chennamma=Rani Chennamma, Veerapandiya Kattabomman=Kattabomman, Jatindra Nath Das=Jatin Das, Pritilata Waddedar, K Kamaraj, Sarat Chandra Bose, Pulin Behari Das, Bhagat Ram Talwar, Bhai Bhagwan Singh, Hare Krishna Konar, Trailokyanath Chakravarty, Jayi Rajaguru, Lalmohan Sen, Nepal Nag, Raghunath Vinayak Dhulekar, Baba Gurdit Singh, Bhavabhushan Mitra, Bipin Behari Ganguli, Ram Nath Puri, Haripada Chattopadhyay, Sohan Singh Josh, Narendra Mohan Sen, Amarendranath Chatterjee, Atulkrishna Ghosh, Baba Gurmukh Singh, S. R. Rana, Mohan Kishore Namadas, Mohit Moitra, Jangal Santhal
 5 Tirupur Kumaran=Kodi Kaatha Kumaran, Rani Gaidinliu, Kanaklata Barua, Potti Sreeramulu, Bagha Jatin=Jatindranath Mukherjee, Durgawati Devi=Durga Bhabhi, Rajendra Lahiri, Roshan Singh, Kalpana Datta, Bina Das, Velu Nachiyar, Komaram Bheem, Sidhu Murmu=Sidhu Kanhu, Vasudev Balwant Phadke, Madan Lal Dhingra, Kartar Singh Sarabha, Lala Har Dayal, Shyamji Krishna Varma, Rash Behari Bose, Sangolli Rayanna, U Tirot Sing=Tirot Sing, Maniram Dewan, Gopinath Bordoloi, Pingali Venkayya, Tanguturi Prakasam, Kamaladevi Chattopadhyay, Rajkumari Amrit Kaur, NG Ranga, Jhalkari Bai, Uda Devi, Baji Rout, Kushal Konwar, Chapekar=Damodar Chapekar, Anant Kanhere, Hemu Kalani, Barindra Ghosh, Vanchinathan, Peer Ali Khan, Acharya Kripalani=JB Kripalani, Tilka Manjhi, Govind Guru, Saifuddin Kitchlew, Hakim Ajmal Khan, Murari Sharma, Sohanlal Pathak, Anabheri Prabhakar Rao, Niranjan Singh Talib, Santi Sudha Ghosh, Gopal Mukund Huddar, Satish Pakrashi, Shashibhushan Raychaudhury, Babu Amar Singh, Bhai Randhir Singh, Munsha Singh Dukhi, Bhima Nayak, Narayan Sen, Ram Rakha, Rana Beni Madho, Bivabati Bose, Pramod Ranjan Sengupta, Satyendranath Bosu, Upendranath Bandyopadhyay, Arikkad Varghese, M. P. T. Acharya, Ram Prasad Nautiyal, Surendra Mohan Ghose, Achhar Singh Chhina, Amritlal Sarkar, Jatindramohan Roy, Amulya Chandra Adhikari, Hara Sundar Chakrabarty, Bhupati Majumdar, Nalini Ranjan Sengupta, Ranadhir Das Gupta, Sahayram Das, Manilal Dutta, Bibhabati Bose, Bhabani Sen, Satya Gupta, Damodar Swarup Seth
 ? rajvansh | Name a dynasty that ruled in India | भारत पर राज करने वाला कोई राजवंश बताओ
-1 Mughal=Mughals=Mughal Empire, Maurya=Mauryan=Mauryas, Gupta=Guptas, Maratha=Marathas=Bhonsle, Chola=Cholas=Chozha, Chalukya dynasty, Pandya dynasty, Bahmani Sultanate
-2 Rajput=Rajputs, Khilji=Khalji, Tughlaq=Tughlak, Lodi=Lodhi, Slave=Slave Dynasty=Mamluk=Ghulam, Vijayanagara=Vijayanagar, Pandya=Pandyas, Chera=Cheras, Pallava=Pallavas, Kushan=Kushana=Kushans, Chera dynasty, Kakatiya dynasty, Sena dynasty, Chandelas of Jejakabhukti, Kadamba dynasty
-3 Chalukya=Chalukyas, Rashtrakuta=Rashtrakutas, Pala=Palas, Peshwa=Peshwas, Sayyid=Syed, Nanda=Nandas, Satavahana=Satavahanas, Hoysala=Hoysalas, Chauhan=Chahamana=Chauhans, Nizam=Asaf Jahi=Nizams, Sisodia=Mewar, Scindia=Shinde, Bahmani, Suri=Sur, Paramara dynasty, Qutb Shahi dynasty, Eastern Chalukyas, Kabul Shahi, Keladi Nayaka, Thanjavur Nayak kingdom, Kalachuris of Mahishmati, Guhilas of Medapata, Deva dynasty
+1 Mughal=Mughals=Mughal Empire, Maurya=Mauryan=Mauryas, Gupta=Guptas=Gupta Empire, Maratha=Marathas=Bhonsle, Chola=Cholas=Chozha, Chalukya dynasty, Pandya dynasty, Bahmani Sultanate
+2 Rajput=Rajputs, Khilji=Khalji, Tughlaq=Tughlak=Tughlaq Dynasty, Lodi=Lodhi=Lodi Dynasty, Slave=Slave Dynasty=Mamluk=Ghulam, Vijayanagara=Vijayanagar, Pandya=Pandyas, Chera=Cheras, Pallava=Pallavas, Kushan=Kushana=Kushans, Chera dynasty, Kakatiya dynasty, Sena dynasty, Chandelas of Jejakabhukti, Kadamba dynasty
+3 Chalukya=Chalukyas, Rashtrakuta=Rashtrakutas, Pala=Palas, Peshwa=Peshwas, Sayyid=Syed=Syed Dynasty, Nanda=Nandas, Satavahana=Satavahanas, Hoysala=Hoysalas, Chauhan=Chahamana=Chauhans, Nizam=Asaf Jahi=Nizams, Sisodia=Mewar, Scindia=Shinde, Bahmani, Suri=Sur, Paramara dynasty, Qutb Shahi dynasty, Eastern Chalukyas, Kabul Shahi, Keladi Nayaka, Thanjavur Nayak kingdom, Kalachuris of Mahishmati, Guhilas of Medapata, Deva dynasty
 4 Kakatiya=Kakatiyas, Haryanka, Shishunaga=Shaishunaga, Shunga=Sunga, Sena=Senas, Chandela=Chandel=Chandelas, Paramara=Parmar, Pratihara=Gurjara Pratihara=Pratiharas, Solanki, Ahom=Ahoms, Wodeyar=Wadiyar, Holkar, Gaekwad, Rathore=Rathores, Kachwaha=Kachhwaha, Vakataka=Vakatakas, Kadamba=Kadambas, Yadava=Seuna=Yadavas, Adil Shahi, Qutb Shahi, Nizam Shahi, Tomar=Tomara, Travancore, Pushyabhuti=Vardhana=Vardhan, Kalachuri, Nayakas of Chitradurga, Tomaras of Delhi, Andhra Ikshvaku, Later Gupta dynasty, Aulikaras, Asaf Jahi Dynasty, Pala dynasty (Kamarupa), Raj Darbhanga, Salankayana, Pratiharas of Mandavyapura, Mitra dynasty, Oiniwar Dynasty, Kadambas of Goa, Chalukyas of Lata, Kalachuris of Tripuri, Chahamanas of Jalor
 5 Western Ganga=Ganga, Eastern Ganga, Gajapati, Kanva=Kanvas, Karkota, Lohara, Shaka=Saka=Western Kshatrapa=Kshatrapa, Maitraka, Maukhari, Gahadavala, Ikshvaku=Ikshvakus, Vishnukundina, Shilahara, Reddy, Musunuri Nayaka, Nayak=Nayaka=Madurai Nayak, Bhauma Kara, Zamorin=Samoothiri, Manikya, Barid Shahi, Imad Shahi, Faruqi=Farooqi, Sharqi, Kalabhra=Kalabhras, Chutu, Abhira, Naga, Koch, Kamata, Varman=Varmana, Mlechchha, Utpala, Alupa=Alupas, Keladi, Dogra, Bundela, Vaghela, Chudasama, Jadeja, Chutia, Meitei=Ningthouja, Chahamanas of Naddula, Kachchhapaghata dynasty, Chudasama dynasty, Chahamanas of Ranastambhapura, Apraca, Nayaks of Kalahasti, Velanati Chodas, Recherla Nayaks, Chalukyas of Vemulavada, Mathara dynasty, Nala dynasty, Parivrajaka dynasty, Pandalam dynasty, Kalachuris of Ratnapura, Pitrbhakta dynasty, Moilang, Khayaravala dynasty, Chagi, Nellore Chodas, Kadamba of Hangal, Yajvapala dynasty, Kadambas of Halasi, Pericchedi, Vasishtha dynasty, Patwardhan dynasty, Cher, Sen
 ? bharatratna | Name someone awarded the Bharat Ratna | भारत रत्न से सम्मानित कोई हस्ती बताओ | p
@@ -57,16 +57,16 @@
 4 Periyar, Narayana Guru=Sree Narayana Guru, Chattampi Swamikal, Ayyankali, Dhondo Keshav Karve=Maharshi Karve, Henry Vivian Derozio=Derozio
 5 Sahodaran Ayyappan, Kandukuri Viresalingam=Viresalingam, Gurajada Apparao, Vinoba Bhave, Tarabai Shinde, Ramabai Ranade, Pandurang Shastri Athavale
 ? movement | Name a movement in India's freedom struggle | स्वतंत्रता संग्राम का कोई आंदोलन बताओ
-1 Quit India Movement, Non-Cooperation Movement, Civil Disobedience Movement, Dandi March=Salt March
-2 Swadeshi Movement, Khilafat Movement, Home Rule Movement, Champaran Satyagraha, Kheda Satyagraha, Ahmedabad Mill Strike
-3 Bardoli Satyagraha, Rowlatt Satyagraha, Individual Satyagraha, Jungle Satyagraha, Kisan Sabha movement, Moplah rebellion, Rampa rebellion
+1 Quit India Movement=Quit India=Bharat Chhodo, Non-Cooperation Movement=Non Cooperation=Asahyog Andolan, Civil Disobedience Movement=Civil Disobedience=Namak Satyagrah, Dandi March=Salt March=Salt Satyagraha
+2 Swadeshi Movement=Swadeshi Andolan, Khilafat Movement=Khilafat, Home Rule Movement=Home Rule, Champaran Satyagraha=Champaran, Kheda Satyagraha=Kheda, Ahmedabad Mill Strike
+3 Bardoli Satyagraha=Bardoli, Rowlatt Satyagraha=Rowlatt, Individual Satyagraha, Jungle Satyagraha, Kisan Sabha movement, Moplah rebellion, Rampa rebellion
 4 Tebhaga movement, Telangana movement, Naxalbari uprising, Bhoodan movement, Sarvodaya movement, Eka movement, Indigo revolt, Pabna uprising, Deccan riots, Bhil rebellion, Santhal rebellion
-5 Vaikom Satyagraha, Guruvayur Satyagraha, Temple Entry Movement, Self-Respect Movement, Flag Satyagraha, Awadh Peasant Movement, Goa Liberation Movement, Ho rebellion, Kol rebellion, Khurda rebellion, Paika rebellion, Chuar rebellion, Bhumij rebellion
+5 Vaikom Satyagraha=Vaikom, Guruvayur Satyagraha, Temple Entry Movement, Self-Respect Movement, Flag Satyagraha, Awadh Peasant Movement, Goa Liberation Movement, Ho rebellion, Kol rebellion, Khurda rebellion, Paika rebellion, Chuar rebellion, Bhumij rebellion
 ? battle | Name a famous battle fought in India | भारत में लड़ा गया कोई मशहूर युद्ध बताओ
-1 Battle of Plassey, Battle of Buxar, Battle of Panipat, Battle of Haldighati
-2 Battle of Talikota, Battle of Khanwa, Battle of Chausa, Battle of Ghaghra, Battle of Wandiwash, Battle of Srirangapatna
-3 Battle of Assaye, Battle of Laswari, Battle of Delhi, Battle of Farrukhabad, Battle of Bharatpur, Battle of Mudki, Battle of Ferozeshah, Battle of Sobraon, Battle of Aliwal, Battle of Chillianwala, Battle of Gujrat
-4 Battle of Koregaon, Battle of Kirkee, Battle of Wadgaon, Battle of Kharda, Battle of Palkhed, Battle of Bhopal, Battle of Porto Novo, Battle of Pollilur
+1 Battle of Plassey=Plassey, Battle of Buxar=Buxar, Battle of Panipat=Panipat, Battle of Haldighati=Haldighati
+2 Battle of Talikota=Talikota=Rakshasa Tangadi, Battle of Khanwa=Khanwa, Battle of Chausa=Chausa, Battle of Ghaghra, Battle of Wandiwash=Wandiwash, Battle of Srirangapatna
+3 Battle of Assaye=Assaye, Battle of Laswari, Battle of Delhi, Battle of Farrukhabad, Battle of Bharatpur, Battle of Mudki, Battle of Ferozeshah, Battle of Sobraon, Battle of Aliwal, Battle of Chillianwala, Battle of Gujrat
+4 Battle of Koregaon, Battle of Kirkee, Battle of Wadgaon, Battle of Kharda, Battle of Palkhed, Battle of Bhopal, Battle of Porto Novo, Battle of Pollilur=Pollilur
 5 Battle of Adyar, Battle of Colachel, Battle of Chengam, Battle of Bedara, Battle of Ambur, Battle of Trichinopoly, Battle of Arcot, Battle of Seringapatam
 ? empire | Name an empire or kingdom that ruled in India | भारत में राज करने वाला कोई साम्राज्य या राज्य बताओ
 1 Mughal Empire, Maurya Empire=Mauryan Empire, Gupta Empire, Maratha Empire=Maratha Confederacy
@@ -75,8 +75,8 @@
 4 Bahmani Sultanate, Bijapur Sultanate, Golconda Sultanate, Ahmadnagar Sultanate, Bidar Sultanate, Berar Sultanate, Malwa Sultanate, Gujarat Sultanate, Jaunpur Sultanate, Bengal Sultanate, Mamluk dynasty, Khilji dynasty, Tughlaq dynasty, Sayyid dynasty, Lodi dynasty
 5 Kadamba dynasty, Western Ganga dynasty, Vakataka dynasty, Kalachuri dynasty, Paramara dynasty, Chandela dynasty, Solanki dynasty=Chaulukya, Tomara dynasty, Sisodia dynasty, Rathore dynasty, Kachwaha dynasty, Scindia dynasty, Holkar dynasty, Gaekwad dynasty, Peshwa dynasty, Bhonsle dynasty, Nizam dynasty
 ? ivc | Name an Indus Valley Civilisation site | सिंधु घाटी सभ्यता का कोई स्थल बताओ
-1 Harappa, Mohenjo-daro, Lothal, Dholavira
-2 Kalibangan, Rakhigarhi, Chanhudaro, Ganweriwala, Ropar, Alamgirpur
+1 Harappa, Mohenjo-daro=Mohenjodaro, Lothal, Dholavira=Dhola Vira
+2 Kalibangan=Kalibanga, Rakhigarhi=Rakhigarhi Haryana, Chanhudaro=Chanhu Daro, Ganweriwala, Ropar, Alamgirpur
 3 Surkotada, Desalpur, Rojdi, Rangpur, Bhagatrav, Kuntasi, Balakot, Sutkagendor, Amri
 4 Rehman Dheri, Mehrgarh, Nausharo, Kot Diji, Lakhanjo-daro, Judeirjo-daro, Padri, Nagwada, Kanmer, Shikarpur
 5 Bhirrana, Kunal, Farmana, Baror, Sanauli, Mitathal, Banawali, Balu, Hulas, Sanghol, Rohira, Mahorana, Bagasra, Oriyo Timbo, Ratanpura, Juni Kuran, Valabhi
@@ -102,16 +102,16 @@
 5 Shalishuka, Sophagasenos, Dashasidhaka, Sampadi, Devadharma
 
 ? ancientbook | Name an ancient Indian text or scripture | कोई प्राचीन भारतीय ग्रंथ या शास्त्र बताओ
-1 Bhagavad Gita=Gita, Ramayana, Mahabharata, Rigveda
-2 Samaveda, Yajurveda, Atharvaveda, Upanishads, Puranas, Arthashastra
-3 Manusmriti, Natyashastra, Kamasutra, Panchatantra, Charaka Samhita, Sushruta Samhita, Ashtadhyayi, Vedas
-4 Brahmanas, Aranyakas, Nyaya Sutras, Yoga Sutras, Abhijnanashakuntalam, Meghaduta, Raghuvamsha, Kumarasambhava, Mudrarakshasa, Rajatarangini
+1 Bhagavad Gita=Gita, Ramayana=Ramayan, Mahabharata=Mahabharat, Rigveda=Rig Veda
+2 Samaveda, Yajurveda, Atharvaveda, Upanishads=Upanishad, Puranas=Purana, Arthashastra=Arthasastra
+3 Manusmriti=Manu Smriti, Natyashastra, Kamasutra=Kama Sutra, Panchatantra=Pancha Tantra, Charaka Samhita=Charak Samhita, Sushruta Samhita=Sushrut Samhita, Ashtadhyayi, Vedas
+4 Brahmanas, Aranyakas, Nyaya Sutras, Yoga Sutras, Abhijnanashakuntalam=Shakuntala, Meghaduta, Raghuvamsha, Kumarasambhava, Mudrarakshasa, Rajatarangini=Rajatarangni
 5 Ain-i-Akbari, Baburnama, Akbarnama, Tuzuk-i-Jahangiri, Gita Govinda, Ramcharitmanas, Thirukkural, Silappatikaram, Manimekalai, Tolkappiyam, Dharmashastra, Smriti, Bhagavata Purana, Vishnu Purana, Shiva Purana, Devi Mahatmya, Yogavasishtha, Brahma Sutras, Mimamsa Sutras, Vaisheshika Sutras, Samkhya Karika, Brihadaranyaka Upanishad, Chandogya Upanishad, Katha Upanishad, Isha Upanishad, Mundaka Upanishad, Mandukya Upanishad, Shatapatha Brahmana, Aitareya Brahmana
 
 ? princelystate | Name a princely state of British India | ब्रिटिश भारत की कोई रियासत बताओ
-1 Hyderabad, Mysore, Kashmir, Jaipur
-2 Jodhpur, Udaipur, Gwalior, Baroda, Travancore, Cochin, Bhopal, Indore
-3 Patiala, Kapurthala, Junagadh, Kolhapur, Kutch, Sikkim, Manipur, Tripura, Benares, Rampur
+1 Hyderabad=Hyderabad State, Mysore=Mysuru, Kashmir=Kashmir State, Jaipur
+2 Jodhpur, Udaipur=Mewar=Udaipur State, Gwalior=Gwalior State, Baroda=Vadodara, Travancore=Thiruvithamkoor, Cochin, Bhopal, Indore
+3 Patiala, Kapurthala, Junagadh=Junagarh, Kolhapur, Kutch, Sikkim, Manipur, Tripura, Benares, Rampur
 4 Tehri Garhwal, Bahawalpur, Khairpur, Swat, Chitral, Kalat, Las Bela, Makran, Dewas, Dhar, Aundh, Bikaner
 5 Alwar, Kota, Bundi, Kishangarh, Jaisalmer, Sirohi, Dungarpur, Banswara, Partabgarh, Shahpura, Tonk, Karauli, Idar, Rajpipla, Wankaner, Morvi, Nawanagar, Porbandar, Palitana, Limbdi, Radhanpur, Cambay, Sachin, Janjira, Mudhol, Sangli, Savantvadi, Ramdurg, Kurundwad, Jamkhandi, Sandur, Pudukkottai, Banganapalle, Arcot, Bharatpur, Dholpur, Jhalawar, Pratapgarh, Palanpur, Bhor, Akkalkot, Miraj, Savanur, Jath, Charkhari, Chhatarpur, Panna, Orchha, Samthar, Ajaigarh, Bijawar, Nagod, Maihar, Rewa, Datia, Sirmur, Bilaspur, Mandi, Suket, Nahan, Bushahr, Jubbal
 
@@ -151,30 +151,30 @@
 5 Apollodotus, Euthydemus, Kujula Kadphises, Vima Kadphises, Antialcidas
 
 ? treaty | Name a treaty or pact from Indian history | भारतीय इतिहास की कोई संधि या समझौता बताओ
-1 Treaty of Allahabad, Treaty of Lahore, Gandhi-Irwin Pact, Tashkent Agreement
-2 Poona Pact, Lucknow Pact, Shimla Agreement=Simla Agreement, Treaty of Bassein, Treaty of Seringapatam
-3 Treaty of Salbai, Treaty of Purandar, Treaty of Surat, Treaty of Amritsar, Treaty of Gandamak, Indo-Soviet Treaty
+1 Treaty of Allahabad=Allahabad Treaty, Treaty of Lahore=Lahore Treaty, Gandhi-Irwin Pact, Tashkent Agreement=Tashkent Declaration
+2 Poona Pact, Lucknow Pact, Shimla Agreement=Simla Agreement, Treaty of Bassein=Bassein, Treaty of Seringapatam=Seringapatam
+3 Treaty of Salbai=Salbai, Treaty of Purandar=Purandar, Treaty of Surat, Treaty of Amritsar=Amritsar Treaty, Treaty of Gandamak, Indo-Soviet Treaty
 4 Assam Accord, Mizo Accord, Punjab Accord, Bodo Accord, Nehru-Liaquat Pact, Lahore Declaration, Panchsheel Agreement, Karachi Agreement
-5 Treaty of Rajghat, Treaty of Mangalore, Treaty of Deogaon, Treaty of Chunar, Treaty of Faizabad, Treaty of Bharuch, Treaty of Mandsaur, Treaty of Sugauli, Treaty of Yandabo, Treaty of Chushul, Treaty of Rawalpindi, Treaty of Bhairowal
+5 Treaty of Rajghat, Treaty of Mangalore=Mangalore Treaty, Treaty of Deogaon, Treaty of Chunar, Treaty of Faizabad, Treaty of Bharuch, Treaty of Mandsaur, Treaty of Sugauli, Treaty of Yandabo, Treaty of Chushul, Treaty of Rawalpindi=Rawalpindi Treaty, Treaty of Bhairowal
 
 ? southkingdom | Name a kingdom of South India | दक्षिण भारत का कोई राज्य या साम्राज्य बताओ
-1 Chola, Chera, Pandya, Pallava
-2 Chalukya, Rashtrakuta, Hoysala, Kakatiya, Vijayanagara
-3 Bahmani, Kadamba, Ganga, Satavahana, Yadavas of Devagiri=Yadava, Nayakas=Nayaka
+1 Chola=Chola Empire=Cholas, Chera=Cheras, Pandya=Pandyas, Pallava=Pallavas
+2 Chalukya=Chalukyas=Badami Chalukya, Rashtrakuta=Rashtrakutas, Hoysala=Hoysalas, Kakatiya=Kakatiyas, Vijayanagara=Vijayanagar
+3 Bahmani=Bahmani Sultanate, Kadamba=Kadambas, Ganga, Satavahana=Satavahanas, Yadavas of Devagiri=Yadava, Nayakas=Nayaka
 4 Travancore, Mysore, Ikshvaku, Vishnukundina, Eastern Chalukya, Reddy, Velama, Zamorin
 5 Kolathiri, Venad, Kochi, Pudukkottai, Thanjavur Nayak, Madurai Nayak, Keladi, Chitradurga, Wodeyar, Alupa, Tuluva, Ays, Vakataka, Ay, Mushika, Ezhimala, Valluvanad, Thekkumkur, Vadakkumkur, Poonjar, Chirakkal, Nileshwar, Western Chalukya
 
 ? mughalmonument | Name a monument built by the Mughals | मुग़लों द्वारा बनवाया गया कोई स्मारक बताओ
-1 Taj Mahal, Red Fort, Jama Masjid, Humayun's Tomb
-2 Fatehpur Sikri, Agra Fort, Lahore Fort, Shalimar Gardens, Badshahi Mosque, Bibi Ka Maqbara
+1 Taj Mahal=Taj, Red Fort=Lal Qila, Jama Masjid=Jama Masjid Delhi, Humayun's Tomb=Humayun Tomb
+2 Fatehpur Sikri, Agra Fort, Lahore Fort=Shahi Qila, Shalimar Gardens, Badshahi Mosque, Bibi Ka Maqbara
 3 Moti Masjid, Panch Mahal, Buland Darwaza, Itmad-ud-Daulah, Akbar's Tomb, Chini Ka Rauza, Wazir Khan Mosque
 4 Shalimar Bagh, Nishat Bagh, Chashme Shahi, Pari Mahal, Tomb of Jahangir, Sunehri Masjid, Zeenat-ul-Masjid
 5 Lahore Gate, Delhi Gate, Alamgir Gate, Naulakha Pavilion, Khas Mahal, Sheesh Mahal, Diwan-i-Aam, Diwan-i-Khas, Musamman Burj, Mina Masjid, Nagina Masjid, Jodha Bai Palace, Anup Talao, Hiran Minar, Salim Chishti Tomb, Mariam's Tomb, Aram Bagh, Zafar Mahal, Hayat Bakhsh Bagh, Rang Mahal
 
 ? ancientuniversity | Name an ancient centre of learning in India | भारत का कोई प्राचीन शिक्षा केंद्र बताओ
-1 Nalanda, Takshashila=Taxila, Vikramashila, Vallabhi
-2 Sharada Peeth, Odantapuri, Somapura, Jagaddala, Kanchipuram
-3 Ujjain, Kashi=Varanasi, Mithila, Pushpagiri, Ratnagiri, Lalitgiri
+1 Nalanda=Nalanda University, Takshashila=Taxila, Vikramashila=Vikramshila, Vallabhi=Valabhi
+2 Sharada Peeth=Sharada Peetha, Odantapuri, Somapura, Jagaddala, Kanchipuram=Kanchi
+3 Ujjain, Kashi=Varanasi=Banaras, Mithila=Mithila University, Pushpagiri, Ratnagiri, Lalitgiri
 4 Amaravati, Nagarjunakonda, Dhar, Ennayiram, Melkote, Sringeri
 5 Telhara, Bikrampur, Nadia, Tribhuvana, Ajanta, Ellora
 
@@ -187,7 +187,7 @@
 
 ? independentevent | Name an event from independent India's history | आज़ाद भारत के इतिहास की कोई घटना बताओ
 1 Partition, 1971 war=Indo-Pakistani War of 1971, Emergency, Kargil war
-2 Operation Blue Star, Babri demolition, 1962 war, 1965 war, Pokhran tests, Green Revolution, White Revolution
+2 Operation Blue Star=Blue Star, Babri demolition, 1962 war, 1965 war, Pokhran tests, Green Revolution, White Revolution
 3 Goa liberation, integration of Hyderabad, 26/11 attacks=26/11, Mandal Commission, liberalisation, Bhopal gas tragedy, Operation Meghdoot
 4 Naxalbari uprising, Assam agitation, anti-Sikh riots, Indira Gandhi assassination, Rajiv Gandhi assassination, IPKF, Siachen conflict, Khalistan movement
 5 JP movement, Navnirman movement, Operation Parakram, Pokhran-II, Godhra riots, Telangana movement, Uttarakhand movement, Gorkhaland agitation, Bodo movement, Punjabi Suba movement, Bank nationalisation, Demonetisation, GST rollout, Article 370 abrogation, Farmers protest, COVID lockdown, Pulwama attack, Balakot airstrike, Galwan clash, Chandrayaan-3 landing, Mangalyaan, Shah Bano case, Cauvery dispute, Anti-Hindi agitations
