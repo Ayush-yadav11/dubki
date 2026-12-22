@@ -37,7 +37,7 @@
 2 Shakaal=Shakal, Crime Master Gogo=Gogo, Alauddin Khilji=Khilji=Allauddin Khilji=Allaudin Khilji, Kancha Cheena=Kancha
 3 Dr Dang=Doctor Dang, Langda Tyagi, Teja, Ramadhir Singh, Jim, Sikandar Khilji
 4 Bad Man, Lajja Shankar Pandey, Gokul Pandit, Bhiku Mhatre, Balwant Rai=Balwant Rai Chautala, Jaikant Shikre, Lion=Loin, Rauf Lala, Chedi Singh, Raaka, Captain Russell, Sir Judah=Judah
-5 Katya=Kaatya, Jagira, Kesariya Vilayati, Maharani, Jagavar Chaudhary=Jagavar, General Dong=Dong, Ballu, Bulla, Sukhi Lala
+5 Katya=Kaatya, Jagira, Kesariya Vilayati, Maharani, Jagavar Chaudhary=Jagavar, General Dong=Dong, Ballu, Bulla, Sukhi Lala, Pasha, Anna
 ? filmfare | Name a film that won the Filmfare Award for Best Film | फ़िल्मफ़ेयर का बेस्ट फ़िल्म अवॉर्ड जीतने वाली कोई फ़िल्म बताओ
 1 Dilwale Dulhania Le Jayenge=DDLJ=Dilwale Dulhaniya Le Jayenge, 3 Idiots=Three Idiots, Lagaan, Dangal, Gully Boy, Arbaaz Khan
 2 Kuch Kuch Hota Hai=KKHH=Kuch Kuch Hota Hain, Mother India, Devdas, Taare Zameen Par=TZP=Tare Zameen Par, Rang De Basanti=RDB, Queen, Bhaag Milkha Bhaag=BMB=Bhag Milkha Bhag, Barfi, Hum Aapke Hain Koun=HAHK, Zindagi Na Milegi Dobara=ZNMD, 12th Fail=Twelfth Fail, Laapataa Ladies, Mehboob Khan
