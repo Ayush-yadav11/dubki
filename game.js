@@ -1,10 +1,14 @@
 {
 const { parse, match } = DubkiMatch, scene = DubkiScene;
 const bank = (() => {
-  const a = parse(DUBKI_BANK), b = window.DUBKI_BANK_MORE ? parse(DUBKI_BANK_MORE) : { packs: [], prompts: [] };
-  for (const p of b.packs) if (!a.packs.some(x => x.id === p.id)) a.packs.push(p);
-  a.prompts.push(...b.prompts);
-  return a;
+  const texts = [DUBKI_BANK, ...(window.DUBKI_MORE || []), ...(window.DUBKI_BANK_MORE ? [window.DUBKI_BANK_MORE] : [])];
+  const out = { packs: [], prompts: [] };
+  for (const text of texts) {
+    const b = parse(text);
+    for (const p of b.packs) if (!out.packs.some(x => x.id === p.id)) out.packs.push(p);
+    out.prompts.push(...b.prompts);
+  }
+  return out;
 })();
 const byId = Object.fromEntries(bank.prompts.map(q => [q.id, q]));
 
