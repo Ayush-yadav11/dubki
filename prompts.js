@@ -256,6 +256,83 @@ window.DUBKI_BANK = String.raw`
 3 Anand, Shree 420, Guide, Awaara, Pyaasa, Madhumati, Sujata, Bandini, Sangam, Waqt, Aradhana, Zanjeer, Don, Mr India, Qayamat Se Qayamat Tak=QSQT=Qayamat Se Qayamat, Maine Pyar Kiya, Jo Jeeta Wohi Sikandar=JJWS=Jo Jeeta Wohi Sikander, Raja Hindustani, Dil To Pagal Hai=DTPH, Rangeela, Satya, Dil Chahta Hai=DCH, Swades, Rang De Basanti=RDB, Taare Zameen Par=TZP=Tare Zameen Par, Gangs of Wasseypur, Queen, Barfi, Zindagi Na Milegi Dobara=ZNMD, Bhaag Milkha Bhaag=BMB=Bhag Milkha Bhag, Devdas, Black, Paa, Piku, Pink, Article 15, Raazi, Tumbbad, Badhaai Ho, Stree, Drishyam, Talvar, Baazi, Deewana, After the Wedding, Lage Raho Munna Bhai, English Vinglish, Brothers, All We Imagine as Light, Jab Tak Hai Jaan, Ghajini, Pardes, Guru, Fire, Kabhi Alvida Naa Kehna, Aashiqui 2, Neerja, Raees, Chalte Chalte, Pathaan, Fanaa, Seeta Aur Geeta, Krrish 3, Dost, Aakrosh, Elaan, Fashion, Yeh Jawaani Hai Deewani, Dhurandhar, Gangubai Kathiawadi, Andaz, Jab We Met, Hum Dil De Chuke Sanam, Bandhan, Bobby, Masoom, Koyla, Sanam Teri Kasam, Dillagi, Himmatwala, FAN, Sultan, Munna Bhai M.B.B.S., The Chess Players, Bride and Prejudice, Hum Tum, Karan Arjun, Amar Akbar Anthony, Khoobsurat, Saudagar, Goliyon Ki Rasleela Ram-Leela, Tiger Zinda Hai, The Dirty Picture, Secret Superstar, Ramayana: Rise of a Legend, Jawan, Mary Kom, Prem Ratan Dhan Payo, War, Udta Punjab, Anari, Garam Masala, Ittefaq, Kahaani, Yaadein, Dil, Josh, Sarfarosh
 4 Aandhi, Mausam, Junoon, Kalyug, Sparsh, Arth, Jaane Bhi Do Yaaro, Chashme Buddoor, Mandi, Party, Salim Langde Pe Mat Ro, Mirch Masala, Tamas, Godhuli, Bhumika, Manthan, Ankur, Nishant, Mrigayaa, Suraj Ka Satvan Ghoda, Drohkaal, Bandit Queen, Is Raat Ki Subah Nahin, Shool, Zubeidaa, Maqbool, Omkara, Kaminey, Haider, Newton, Masaan, Court, Aligarh, Lipstick Under My Burkha, Trapped, Manto, Sonchiriya, Eeb Allay Ooo, Veer, The Mistress of Spices, Baaghi, Ajnabee, Dhadkan, Kapoor & Sons, Darr, Vivah, Taal, Kabhi Haan Kabhi Naa, Saawariya, King Uncle, Duplicate, Parwana, Will You Marry Me?, Alibaba Aur 40 Chor, Chaahat, Mission Kashmir, Karma, Earth, A Wednesday!, Airlift, Sohni Mahiwal, Azaad, Dear Zindagi, Sir, Sanju, Fiza, Tanhaji, Jab Harry Met Sejal, Kalki 2898 AD, Ae Dil Hai Mushkil, Badrinath Ki Dulhania, Chamatkar, Do Bigha Zamin, Jeet, Laila Majnu, Chori Chori, Yuva, Ek Hi Raasta, Kurbaan, Dastak, Armaan, Hey Ram, Gangster, Pati Patni Aur Woh, Aa Gale Lag Jaa, Life in a Day, Baghban, A Jihad for Love, Heropanti, Kaabil, Amrapali, Period. End of Sentence., Baaghi 2, 12th Fail, Pad Man, Baaghi: A Rebel For Love, Race 2, Lakshya, Bunty Aur Babli, Heyy Babyy, Kaho Naa... Pyaar Hai, Phir Milenge, Mujhse Dosti Karoge!, Lamhe, Dabangg 2, Coolie No. 1, Sanjog, Achanak, Mirza Ghalib, Shikari, Mela, Coolie, Maa, Kick, Kismat, Bang Bang!, Mardaani, Haqeeqat, Hera Pheri, Highway, Hindi Medium, Ziddi, Zero, Uri: The Surgical Strike, Sahib Bibi Aur Ghulam, Tere Naam, Bhuvan Shome, Trimurti, C.I.D., Bhabhi, Gumrah, Mera Naam Joker, Andaz Apna Apna, Hum Saath-Saath Hain, Jhoom Barabar Jhoom, Naya Daur, Pyaar Kiya To Darna Kya, Luck by Chance, Salaam-e-Ishq, Milan, Guzaarish, No Entry, Dhanwan, 7 Khoon Maaf, Aashiqui, Agent Vinod, Nazrana, Aitraaz, Bhool Bhulaiyaa, Million Dollar Arm
 5 Ek Doctor Ki Maut, Dharavi, Naseem, Sardari Begum, Mammo, Hazaaron Khwaishein Aisi, Chandni Bar, Zakhm, Manzil, Nagin, Badla, Arzoo, Hum Dono, Laal Singh Chaddha, Thugs of Hindostan, The Kashmir Files, Besharam, Dil Aashna Hai, One 2 Ka 4, Saathiya, Dhamaal, Silsila, Kaal, Boot Polish, Page 3, Suhaag, Ishq, Raju Ban Gaya Gentleman, Pyaar To Hona Hi Tha, Phir Bhi Dil Hai Hindustani, Parinda, Baadshah, Kaagaz Ke Phool, Majboor, Jaane Tu... Ya Jaane Na, Junglee, Hum Tumhare Hain Sanam, Neecha Nagar, Mangal Pandey: The Rising, Ram Jaane, Judaai, LOC Kargil, Raincoat, Journey Beyond Three Seas, Salaam Namaste, Nadiya Ke Paar, Udaan, Deedar, Devi, Kudrat, Housefull, Mahabharat, Zameen Aasmaan, Hindustan Ki Kasam, Toilet - Ek Prem Katha, Musafir, Hichki, Julie, Laapataa Ladies, Shootout at Wadala, M.S.Dhoni : The Untold Story, Panipat, Roadside Romeo, Zamaana Deewana, 36 China Town, Biwi No.1, Bhoothnath, Ta Ra Rum Pum, Lajja, Gaja Gamini, Housefull 2, Judwaa, Main Prem Ki Diwani Hoon, Sarkar, Chameli, Mili, Talaash: The Answer Lies Within, Yes Boss, Ram Aur Shyam, The Legend of Bhagat Singh, Saat Hindustani, Kabhi Kabhie, Yeh Dillagi, Singh Is Kinng, Yakeen, Race, Swami, Tezaab, Aashiq, Aaina, Tamanna, 2 States, Mamta, Dream Girl, Tamasha, Hathyar, Dev.D, Dishoom, Shivaay, Saagar, Ek Villain, Duniya, Welcome, Arjun Pandit, Chhichhore, The Kerala Story, Dhurandhar: The Revenge, Thappad, Race 3, Raid, Tubelight, Akele Hum Akele Tum, Har Dil Jo Pyar Karega, Band Baaja Baaraat, 1942: A Love Story, Zinda, Saajan, Singham, Kaalia, Shaheed, Kismat Konnection, Dor, Army, Ghulam, Commando, Gadar: Ek Prem Katha, Mahal, English Babu Desi Mem, Neel Kamal, Mere Jeevan Saathi, Shararat, Paar, Rudaali, Shakti: The Power, Raja, Dil Hi To Hai, Khel Khel Mein, Parvarish, Henna, Border, Yaadon Ki Baaraat, Khuda Gawah, Murder, No One Killed Jessica, Shaandaar, Bazaar, Peepli Live, Santosh, Cocktail, Reshma Aur Shera, Aap Ki Khatir, Ajab Prem Ki Ghazab Kahani, Anjaana Anjaani, Taqdeer, Players, Mard, Himmat, Vijay, Aurat, Singham Returns, Aulad, Izzat, Inkaar, Madhosh, Naseeb, The Sky Is Pink, Tiger 3, Andhaa Kaanoon, Pyaar Impossible!, Rustom, Housefull 3, Student of the Year 2, Mom, Do Aankhen Barah Haath, Dhool Ka Phool, The Way Home, Chandni, Lucky: No Time for Love, Chup Chup Ke, Biraj Bahu, Kaala Patthar, Maya Memsaab, Gupt: The Hidden Truth, Khandhar, Naach, Khubsoorat, Alag, Ek Duuje Ke Liye, Astitva, Jaan-E-Mann, Baabul, Life in a... Metro, Namastey London, Hare Rama Hare Krishna, Love Marriage
+? franchise | Name a Hindi film series or franchise | हिंदी फ़िल्मों की कोई सीरीज़ या फ्रैंचाइज़ी बताओ
+1 Dhoom, Golmaal, Housefull, Baaghi
+2 Singham, Dabangg, Krrish, Don
+3 Race, Hera Pheri, Welcome, Fukrey, Bhool Bhulaiyaa, Stree, Munna Bhai
+4 Judwaa, Coolie No 1, Dhamaal, Masti, Raaz, Murder, Gadar, Tiger
+5 Khiladi, Bhoothnath, Grand Masti, Shootout, Sarkar, Rakta Charitra, Once Upon a Time in Mumbaai, Jannat, 1920, Kya Kool Hain Hum
+
+? southdirector | Name a famous South Indian film director | दक्षिण भारतीय फ़िल्मों का कोई मशहूर निर्देशक बताओ | p
+1 SS Rajamouli=Rajamouli, Mani Ratnam, Shankar, Prashanth Neel
+2 AR Murugadoss=Murugadoss, Vetrimaaran, Lokesh Kanagaraj=Lokesh, Sukumar, Trivikram Srinivas=Trivikram
+3 Puri Jagannadh, Atlee, Karthik Subbaraj, Pa Ranjith, Sandeep Reddy Vanga, Nag Ashwin, Sekhar Kammula, Koratala Siva
+4 Gautham Vasudev Menon=Gautham Menon, Selvaraghavan, Bala, Mysskin, Hari, Lingusamy, Venkat Prabhu, Jeethu Joseph, Amal Neerad, Lijo Jose Pellissery
+5 Ameer, Vasanthabalan, AL Vijay, Mohan Raja, Anil Ravipudi, Boyapati Srinu, Harish Shankar, Vamshi Paidipally, Rosshan Andrrews, Dileesh Pothan, Aashiq Abu, Anwar Rasheed, Martin Prakkat, Mahesh Narayanan, Siva, Sundar C, Rajiv Menon, Priyadarshan, Fazil, Sathyan Anthikad, Joshiy, Shaji Kailas
+
+? villainactor | Name an actor known for playing villains in Hindi films | हिंदी फ़िल्मों में विलेन बनाने वाला कोई मशहूर अभिनेता बताओ | p
+1 Amrish Puri, Amjad Khan, Shakti Kapoor, Kader Khan
+2 Gulshan Grover, Ranjeet, Danny Denzongpa=Danny, Paresh Rawal, Sadashiv Amrapurkar=Amrapurkar
+3 Om Puri, Ashutosh Rana, Mukesh Rishi, Kiran Kumar, Prakash Raj, Kabir Bedi, Prem Chopra, Ajit, Madan Puri, Jeevan, Mac Mohan, Viju Khote
+4 Sayaji Shinde, Aditya Pancholi, Ashish Vidyarthi, Akhilendra Mishra, Vineet Kumar, Sharat Saxena, Mushtaq Khan, Rahul Dev, Mukesh Tiwari, Yashpal Sharma, Manoj Bajpayee, Ronit Roy, Deepak Shirke, Sudhir, Bob Christo, Tom Alter, Jack Gaud, Rami Reddy, Tinnu Anand, Saurabh Shukla, Pankaj Tripathi
+5 Raza Murad, Kulbhushan Kharbanda, Om Shivpuri, Zakir Hussain, Nawab Shah, Deepraj Rana, Ganesh Yadav, Rajesh Vivek, Vishwajeet Pradhan, Anupam Shyam, Ravi Kale, Raj Zutshi
+
+? hollywoodactor | Name a Hollywood actor popular in India | भारत में मशहूर कोई हॉलीवुड अभिनेता बताओ | p
+1 Tom Cruise, Leonardo DiCaprio=DiCaprio, Arnold Schwarzenegger=Arnold, Jackie Chan
+2 Sylvester Stallone=Stallone, Will Smith, Robert Downey Jr=RDJ=Downey, Brad Pitt, Johnny Depp
+3 Bruce Lee, Tom Hanks, Dwayne Johnson=The Rock, Vin Diesel, Jason Statham, Keanu Reeves, Morgan Freeman
+4 Al Pacino, Robert De Niro=De Niro, Jim Carrey, Rowan Atkinson=Mr Bean, Chris Hemsworth, Chris Evans, Scarlett Johansson, Angelina Jolie, Emma Watson, Daniel Radcliffe, Tom Holland
+5 Clint Eastwood, Nicolas Cage, Tom Hardy, Ryan Gosling, Matt Damon, Ben Affleck, Christian Bale, Hugh Jackman, Robert Pattinson, Kristen Stewart, Jennifer Lawrence, Meryl Streep, Julia Roberts, Sandra Bullock, Nicole Kidman, Denzel Washington, Samuel L Jackson
+
+? comedyfilm | Name a famous Hindi comedy film | कोई मशहूर हिंदी कॉमेडी फ़िल्म बताओ
+1 Hera Pheri, Golmaal, Andaz Apna Apna, Chupke Chupke
+2 Padosan, Welcome, Phir Hera Pheri, Dhamaal, Bhagam Bhag, Housefull, Hungama
+3 Jaane Bhi Do Yaaro, Deewana Mastana, Judwaa, Coolie No 1, Bade Miyan Chote Miyan, Awara Paagal Deewana, Mujhse Shaadi Karogi, Partner, Malamaal Weekly, Chachi 420
+4 Khosla Ka Ghosla, Fukrey, Stree, Bareilly Ki Barfi, Hindi Medium, Bhool Bhulaiyaa, Chhichhore, Dhol, Bol Bachchan, Ready
+5 Khatta Meetha, Chhoti Si Baat, Angoor, Khubsoorat, Rang Birangi, Shaukeen, Naram Garam, Chashme Buddoor, Hero No 1, Anari, Half Ticket, Bombay to Goa, Amar Akbar Anthony, Son of Sardaar, Entertainment
+
+? biopic | Name a Hindi film based on a real person's life | किसी असली इंसान की ज़िंदगी पर बनी कोई हिंदी फ़िल्म बताओ
+1 Dangal, Bhaag Milkha Bhaag, MS Dhoni: The Untold Story=MS Dhoni, Mary Kom, Sanju
+2 Paan Singh Tomar, Neerja, Super 30, Chhapaak, Gunjan Saxena
+3 Manjhi, Sarbjit, Aligarh, Shahid, Talvar, Sardar Udham, Shakuntala Devi, Thackeray, PM Narendra Modi
+4 Kesari, Tanhaji, Samrat Prithviraj, Chandu Champion, Maidaan, 12th Fail, Sam Bahadur, Major
+5 The Dirty Picture, Azhar, Rustom, Raid, Daddy, Pad Man, Shershaah, The Accidental Prime Minister, Main Atal Hoon, Swatantrya Veer Savarkar, Poorna, Budhia Singh, The Sky Is Pink, Kaun Pravin Tambe
+
+? southfilm | Name a famous South Indian film | दक्षिण भारत की कोई मशहूर फ़िल्म बताओ
+1 Baahubali, RRR, KGF, Pushpa
+2 Robot=Enthiran, 2.0, Nayakan, Vikram, Jailer, Kantara, Salaar
+3 Ponniyin Selvan, Drishyam, Premam, Bangalore Days, Kumbalangi Nights, Manjummel Boys, 96, Soorarai Pottru, Jai Bhim, Asuran
+4 Vikram Vedha, Kaithi, Master, Leo, Vettaiyan, Rangasthalam, Arjun Reddy, Ala Vaikunthapurramuloo, Eega, Magadheera, Pokiri, Dookudu
+5 Athadu, Sye, Gabbar Singh, Vedalam, Mersal, Bigil, Varisu, Beast, Pudhupettai, Aayirathil Oruvan, Super Deluxe, Jigarthanda, Pariyerum Perumal, Karnan, Visaranai, Angamaly Diaries, Maheshinte Prathikaaram, Charlie, Ennu Ninte Moideen, Ustad Hotel, Take Off, The Great Indian Kitchen, Joji, Minnal Murali, Bheeshma Parvam, Aavesham, Premalu, Bramayugam, Aattam, Kishkindha Kaandam
+
+? classic | Name a classic Hindi film from before 1970 | 1970 से पहले की कोई क्लासिक हिंदी फ़िल्म बताओ
+1 Mughal-e-Azam, Mother India, Guide, Pyaasa, Do Bigha Zamin
+2 Madhumati, Awara, Shree 420, Devdas, Kaagaz Ke Phool, Sahib Bibi Aur Ghulam
+3 CID, Aar Paar, Naya Daur, Waqt, Jewel Thief, Teesri Manzil, Dosti, Haqeeqat, Hum Dono
+4 Bandini, Sujata, Sangam, Bees Saal Baad, Gumnaam, Kohraa, Jagte Raho, Boot Polish, Do Aankhen Barah Haath, Parineeta
+5 Aarti, Barsaat, Andaz, Aag, Jis Desh Mein Ganga Behti Hai, Hum Hindustani, Dhool Ka Phool, Dil Apna Aur Preet Parai, Ganga Jamuna, Milan, Chaudhvin Ka Chand, Love in Tokyo, An Evening in Paris, Kashmir Ki Kali, Junglee, Professor, Tere Ghar Ke Samne, Sasural, Gumrah, Mere Mehboob, Leader
+
+? hits90s | Name a hit Hindi film from the 1990s | 1990 के दशक की कोई हिट हिंदी फ़िल्म बताओ
+1 Dilwale Dulhania Le Jayenge=DDLJ, Hum Aapke Hain Koun=HAHK, Kuch Kuch Hota Hai=KKHH, Raja Hindustani
+2 Dil To Pagal Hai, Baazigar, Darr, Gupt, Judwaa, Hero No 1, Coolie No 1
+3 Rangeela, Bombay, Roja, Ishq, Dulhe Raja, Judaai, Pardes, Dil Se, Zakhm, Karan Arjun, Khal Nayak, Sadak, Saajan, Beta, Deewana
+4 Khuda Gawah, Aankhen, Andaz Apna Apna, Kabhi Haan Kabhi Naa, 1942 A Love Story, Hum, Lamhe, Phool Aur Kaante, Aashiqui, Maine Pyar Kiya, Tridev, Tezaab, Qayamat Se Qayamat Tak, Chandni, Ram Lakhan, Parinda, Salaam Bombay
+5 Akele Hum Akele Tum, Ghatak, Ziddi, Agneepath, Ghayal, Damini, Vaastav, Satya, Sarfarosh, Border, Refugee, Hum Saath Saath Hain, Biwi No 1, Taal, Josh, Hum Dil De Chuke Sanam, Mann, Dushman, Jaan Tere Naam
+
+? hits2010s | Name a big Hindi film hit from 2010 onwards | 2010 के बाद की कोई बड़ी हिंदी हिट फ़िल्म बताओ
+1 Dangal, PK, Bajrangi Bhaijaan, Pathaan
+2 Jawan, Animal, War, Sultan, Tiger Zinda Hai, Gadar 2, Stree 2
+3 Dhoom 3, Chennai Express, Kick, Ek Tha Tiger, Bajirao Mastani, Padmaavat, Tanhaji, Simmba, Sooryavanshi, Uri
+4 Kabir Singh, Andhadhun, Gully Boy, Queen, Barfi, Vicky Donor, Zindagi Na Milegi Dobara, Yeh Jawaani Hai Deewani, Aashiqui 2, Badhaai Ho, Dream Girl, Tanu Weds Manu, Chhichhore, Super 30, Mission Mangal, Kesari, Good Newwz
+5 83, Drishyam 2, The Kerala Story, 12th Fail, Laapataa Ladies, Bhool Bhulaiyaa 3, Singham Again, Chhaava, Saiyaara, Shershaah, Brahmastra, Article 15, Raazi, Tumbbad, Newton, Masaan
+
+? hollywoodfilm | Name a Hollywood film popular in India | भारत में मशहूर कोई हॉलीवुड फ़िल्म बताओ
+1 Titanic, Avatar, Avengers, Spider-Man
+2 Iron Man, The Dark Knight, Inception, Interstellar, Fast and Furious, Jurassic Park
+3 Terminator, The Matrix, Mission Impossible, Harry Potter, Lord of the Rings, Deadpool, Black Panther, Endgame, Infinity War, Transformers
+4 Star Wars, Pirates of the Caribbean, Rocky, Rambo, Die Hard, Gladiator, The Godfather, Forrest Gump, Toy Story, Finding Nemo, Lion King, Frozen, Kung Fu Panda, Madagascar, Ice Age, Shrek
+5 Top Gun, Top Gun Maverick, Joker, Oppenheimer, Barbie, Dune, Spider-Man No Way Home, Doctor Strange, Thor, Captain America Civil War, Iron Man 3, Age of Ultron, Captain Marvel, Ant-Man, Guardians of the Galaxy, Venom, Batman Begins, Superman, Wonder Woman, Aquaman, Justice League, The Shawshank Redemption, Pulp Fiction, Fight Club, The Wolf of Wall Street
+
 
 # khana | Food | खाना
 ? mithai | Name an Indian sweet | कोई भारतीय मिठाई बताओ
@@ -372,6 +449,83 @@ window.DUBKI_BANK = String.raw`
 3 Laal maas, Kolhapuri mutton, Chettinad chicken, Chicken korma, Mutton korma, Vindaloo, Xacuti, Sorpotel, Dhansak, Galouti kebab, Tunday kebab, Pathar ka gosht, Machher jhol, Shorshe ilish, Chingri malai curry
 4 Tabak maas, Safed maas, Jungli maas, Saoji mutton, Bhopali korma, Yakhni, Pasanda, Nargisi kofta, Kakori kebab, Boti kebab, Reshmi kebab, Malai tikka, Afghani chicken
 5 Champaran mutton, Mutton sukka, Bangda fry, Bombil fry, Surmai fry, Prawn balchao, Ambot tik, Chicken cafreal, Coorg pandi curry, Kerala beef fry, Beef ularthiyathu
+? dryfruit | Name a dry fruit or nut eaten in India | भारत में खाया जाने वाला कोई मेवा या सूखा फल बताओ
+1 Almond=Badam, Cashew=Kaju, Pistachio=Pista, Walnut=Akhrot
+2 Raisin=Kishmish=Kismis, Date=Khajoor, Fig=Anjeer, Peanut=Moongphali, Coconut=Nariyal
+3 Apricot=Khubani, Prune, Makhana=Fox nut, Chilgoza, Charoli=Chironji
+4 Pine nut, Hazelnut, Pecan, Brazil nut, Melon seeds, Watermelon seeds, Pumpkin seeds, Sunflower seeds, Flaxseed=Alsi, Sabja=Tukmaria
+5 Munakka, Water chestnut=Singhara, Chestnut, Chia seeds, Dried cranberry, Dried blueberry, Betel nut=Supari, Lotus seeds, Amaranth seeds
+
+? curry | Name a famous Indian curry or gravy dish | भारत का कोई मशहूर करी या ग्रेवी वाला व्यंजन बताओ
+1 Butter chicken, Paneer butter masala, Dal makhani, Chicken tikka masala
+2 Rogan josh, Korma, Vindaloo, Chole, Rajma, Kadhi, Saag, Palak paneer
+3 Shahi paneer, Kadai chicken, Chettinad chicken, Laal maas, Dhansak, Nihari, Keema, Aloo gobi, Dum aloo, Malai kofta
+4 Sambar, Rasam, Machher jhol, Xacuti, Cafreal, Kolhapuri mutton, Methi chicken, Do pyaza, Handi, Navratan korma, Makhani, Paya
+5 Amti, Kootu, Pulusu, Kosha mangsho, Rezala, Kalia, Shorba, Buna, Tariwala, Sorpotel
+
+? biryanitype | Name a type of biryani | बिरयानी की कोई किस्म बताओ
+1 Hyderabadi, Lucknowi=Awadhi, Kolkata, Dum
+2 Ambur, Dindigul, Thalassery, Malabar, Kacchi
+3 Bhatkali, Memoni, Sindhi, Bombay, Delhi, Muradabadi, Moradabadi
+4 Pakki, Tehari, Yakhni, Bohri, Donne, Andhra, Kerala, Kashmiri, Karnataka
+5 Bengali, Chettinad, Rawther, Beary, Kutchi, Punjabi, Afghani, Irani, Tikka biryani, Egg biryani, Veg biryani, Paneer biryani
+
+? chutney | Name a chutney or pickle eaten in India | भारत में खाई जाने वाली कोई चटनी या अचार बताओ
+1 Mint chutney=Pudina chutney, Coconut chutney, Tamarind chutney=Imli chutney, Mango pickle=Aam ka achar
+2 Coriander chutney=Dhaniya chutney, Tomato chutney, Garlic chutney, Peanut chutney=Shengdana chutney, Lemon pickle=Nimbu ka achar, Chilli pickle=Mirchi ka achar
+3 Green chutney, Red chutney, Onion chutney, Curry leaf chutney, Amla pickle, Mixed pickle, Garlic pickle, Gongura pickle, Avakaya, Thecha
+4 Methi pickle, Lasora pickle, Ker pickle, Mango thokku, Mango chutney, Pineapple chutney, Dates chutney, Amla murabba, Lemon chutney, Tamarind pickle
+5 Bamboo shoot pickle, Fish pickle, Prawn pickle, Chicken pickle, Mutton pickle, Tomato pickle, Kairi chutney, Karela achar, Jackfruit pickle, Citron pickle
+
+? ricevariety | Name a variety of rice grown in India | भारत में उगाई जाने वाली चावल की कोई किस्म बताओ
+1 Basmati, Sona Masoori=Sona masuri, Ponni, Kolam
+2 Gobindobhog, Joha, Ambemohar, Jeerakasala, Navara
+3 Matta, Red rice, Black rice, Chak-hao, Kalanamak, Badshah bhog, Tulaipanji
+4 Pusa basmati, Seeraga samba, Idli rice, Boiled rice, Brown rice, Swarna, Samba masuri
+5 Dubraj, Jaya, Padma, Ratna, Vijaya, Tellahamsa, Kichadi samba, Bangaru teegalu
+
+? fishdish | Name a fish or seafood dish from India | भारत का कोई मछली या समुद्री खाने का व्यंजन बताओ
+1 Fish curry, Fish fry, Machher jhol, Prawn curry
+2 Amritsari fish, Bombil fry, Surmai fry, Goan fish curry, Meen moilee, Meen pollichathu
+3 Shorshe ilish, Ilish bhapa, Doi maach, Chingri malai curry, Chettinad fish curry, Tandoori fish, Fish tikka, Rava fry, Prawn balchao, Prawn koliwada
+4 Paturi, Kappa meen, Crab masala, Manga curry, Malvani fish curry, Fish head curry, Prawn masala, Squid masala, Fish pakora, Bangda fry
+5 Karimeen pollichathu, Mandeli fry, Paplet fry, Rawas fry, Crab curry, Clam curry, Oyster masala, Lobster curry, Prawn pickle, Fish molee
+
+? raita | Name a raita served in India | भारत में परोसी जाने वाली कोई रायता बताओ
+1 Boondi raita, Cucumber raita=Kheera raita, Onion raita=Pyaz raita, Tomato raita
+2 Mint raita=Pudina raita, Potato raita=Aloo raita, Carrot raita, Beetroot raita, Spinach raita=Palak raita
+3 Pineapple raita, Lauki raita, Pumpkin raita=Kaddu raita, Mixed veg raita, Besan raita, Peanut raita, Sesame raita, Banana raita
+4 Apple raita, Pomegranate raita=Anar raita, Coriander raita, Radish raita=Mooli raita, Brinjal raita=Baingan raita, Bhindi raita, Cabbage raita, Sprouts raita
+5 Amla raita, Mango raita, Guava raita, Grape raita, Orange raita, Strawberry raita, Corn raita, Peas raita, Sweet potato raita, Papdi raita
+
+? salad | Name a salad served in India | भारत में परोसा जाने वाला कोई सलाद बताओ
+1 Kachumber, Green salad, Onion salad, Cucumber salad
+2 Tomato salad, Carrot salad, Beetroot salad, Sprouts salad, Fruit salad
+3 Kosambari, Khamang kakdi, Lachha pyaz, Sirka pyaz, Mooli salad, Russian salad, Macaroni salad
+4 Pachadi, Cabbage salad, Corn salad, Chana salad, Pasta salad, Coleslaw, Bean salad
+5 Pineapple salad, Watermelon salad, Papaya salad, Pomegranate salad, Grape salad, Chickpea salad, Sweet corn salad, Fruit chaat
+
+? eggdish | Name an egg dish eaten in India | भारत में खाया जाने वाला कोई अंडे का व्यंजन बताओ
+1 Omelette, Egg bhurji=Bhurji, Boiled egg, Egg curry
+2 Half fry, Egg masala, Anda paratha, Egg roll, Egg biryani
+3 Egg fried rice, Akuri, Egg korma, Nargisi kofta, Egg pakora, Egg dosa, Egg sandwich, Chilli egg
+4 Egg roast, Egg thoran, Egg molee, Egg chettinad, Egg 65, Egg drop curry, Scotch egg, Devilled egg, Egg cutlet
+5 Egg manchurian, Egg noodles, Egg bhurji pav, Egg appam, Egg puttu, Egg vindaloo, Egg tikka, Egg momo, Egg chop, Egg devil
+
+? winterfood | Name a food eaten in India in winter | भारत में सर्दियों में खाया जाने वाला कोई खाना बताओ
+1 Sarson ka saag=Sarson saag, Gajar halwa=Gajar ka halwa, Makki roti, Til laddoo
+2 Moong dal halwa, Gond laddoo, Panjiri, Pinni, Chikki
+3 Bajra roti, Undhiyu, Methi paratha, Mooli paratha, Bathua, Palak, Khichdi, Kadha
+4 Gajak, Rewri, Til chikki, Dink laddoo, Atta pinni, Gajar ka achar, Raab
+5 Thukpa, Momos, Amla murabba, Methi laddoo, Sonth, Makhana kheer, Bajra khichdi, Lapsi, Kheel, Sattu
+
+? indochinese | Name an Indian Chinese dish | भारतीय चाइनीज़ का कोई व्यंजन बताओ
+1 Chow mein, Hakka noodles, Manchurian, Chilli chicken
+2 Chilli paneer, Fried rice, Schezwan, Spring roll, Momos
+3 Chop suey, American chopsuey, Honey chilli potato, Chilli garlic noodles, Triple rice, Chicken lollipop, Dragon chicken, Crispy corn
+4 Schezwan fried rice, Mushroom manchurian, Gobi manchurian, Veg manchurian, Chicken manchurian, Egg drop soup, Hot and sour soup, Manchow soup
+5 Veg fried rice, Schezwan noodles, Chilli fish, Chilli mushroom, Pepper chicken, Garlic chicken, Ginger chicken, Lemon chicken, Chilli potato, Honey chilli chicken, Sweet and sour
+
 
 # jagah | Places | जगहें
 ? state | Name a state of India | भारत का कोई राज्य बताओ
