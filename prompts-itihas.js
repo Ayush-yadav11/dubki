@@ -50,12 +50,12 @@
 3 Bahadur Shah I, Muhammad Shah, Shah Alam II, Akbar Shah II, Farrukhsiyar, Jahandar Shah
 4 Ahmad Shah Bahadur, Alamgir II, Shah Jahan II, Rafi ud-Darajat, Shah Jahan III
 5 Muhammad Ibrahim, Rafi ud-Daulat, Nikusiyar
-? freedomfighter | Name a freedom fighter of India | भारत के कोई स्वतंत्रता सेनानी बताओ | p
-1 Mahatma Gandhi=Gandhi, Bhagat Singh, Subhas Chandra Bose=Netaji, Jawaharlal Nehru
-2 Sardar Patel=Vallabhbhai Patel, Bal Gangadhar Tilak=Tilak, Lala Lajpat Rai, Gopal Krishna Gokhale, Maulana Abul Kalam Azad=Abul Kalam Azad, Rajendra Prasad
-3 Chandra Shekhar Azad, Ram Prasad Bismil, Ashfaqulla Khan, Batukeshwar Dutt, Sarojini Naidu, Annie Besant, Dadabhai Naoroji, Madan Mohan Malaviya, Motilal Nehru, C Rajagopalachari=Rajaji, Jayaprakash Narayan, Ram Manohar Lohia, Chittaranjan Das=Deshbandhu
-4 Mangal Pandey, Rani Lakshmibai=Jhansi ki Rani, Nana Saheb, Tantia Tope, Kunwar Singh, Begum Hazrat Mahal, Birsa Munda, Khan Abdul Ghaffar Khan=Frontier Gandhi, Aruna Asaf Ali, Sucheta Kripalani, Kamala Nehru, Vijaya Lakshmi Pandit, Usha Mehta, Pritilata Waddedar, Kalpana Datta, Surya Sen=Masterda, Bagha Jatin, Khudiram Bose, Prafulla Chaki, Vasudev Balwant Phadke, Bipin Chandra Pal, Lala Hardayal, Shyamji Krishna Varma, Bhikaji Cama, V O Chidambaram Pillai, Alluri Sitarama Raju
-5 Jatindra Nath Das=Jatin Das, Shivaram Rajguru=Rajguru, Sukhdev Thapar=Sukhdev, Bhai Parmanand, Ajit Singh, Ras Behari Bose, Mohan Singh, Lakshmi Sahgal=Captain Lakshmi, Hemu Kalani, Matangini Hazra, Kanaklata Barua, Kushal Konwar, Gopinath Bordoloi, Tirot Sing, Rani Gaidinliu=Gaidinliu, Haipou Jadonang, Veer Surendra Sai, Bakshi Jagabandhu
+? reformer | Name a social reformer of India | भारत का कोई समाज सुधारक बताओ | p
+1 Raja Ram Mohan Roy=Ram Mohan Roy, Ishwar Chandra Vidyasagar=Vidyasagar, Jyotirao Phule=Jyotiba Phule, Swami Vivekananda=Vivekananda
+2 Savitribai Phule, Dayanand Saraswati, Ramakrishna Paramahamsa=Ramakrishna, Annie Besant, B. R. Ambedkar=Ambedkar=Bhimrao Ambedkar
+3 Keshab Chandra Sen, Debendranath Tagore, Mahadev Govind Ranade=Ranade, Gopal Hari Deshmukh=Lokhitwadi, Pandita Ramabai, Behramji Malabari
+4 Periyar, Narayana Guru=Sree Narayana Guru, Chattampi Swamikal, Ayyankali, Dhondo Keshav Karve=Maharshi Karve, Henry Vivian Derozio=Derozio
+5 Sahodaran Ayyappan, Kandukuri Viresalingam=Viresalingam, Gurajada Apparao, Vinoba Bhave, Tarabai Shinde, Ramabai Ranade, Pandurang Shastri Athavale
 ? movement | Name a movement in India's freedom struggle | स्वतंत्रता संग्राम का कोई आंदोलन बताओ
 1 Quit India Movement, Non-Cooperation Movement, Civil Disobedience Movement, Dandi March=Salt March
 2 Swadeshi Movement, Khilafat Movement, Home Rule Movement, Champaran Satyagraha, Kheda Satyagraha, Ahmedabad Mill Strike
