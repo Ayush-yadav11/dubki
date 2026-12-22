@@ -25,7 +25,7 @@ window.DUBKI_BANK_MORE = String.raw`
 2 John Wright, Greg Chappell, Duncan Fletcher, Gautam Gambhir
 3 Kapil Dev, Madan Lal, Chandu Borde, Lalchand Rajput, Ajit Wadekar
 4 Sandeep Patil, Venkatesh Prasad, Bharat Arun, Vikram Rathour, Paras Mhambrey
-5 Anshuman Gaekwad, R Sridhar, Sanjay Bangar, Robin Singh, T Dilip
+5 Anshuman Gaekwad, R Sridhar, Sanjay Bangar, Robin Singh, T Dilip, WV Raman, Ramesh Powar, Amol Muzumdar, Tushar Arothe, Purnima Rau
 ? allrounder | Name a famous Indian all-rounder | भारत का कोई मशहूर ऑलराउंडर बताओ | p
 1 Kapil Dev, Ravindra Jadeja=Jadeja, Hardik Pandya=Hardik, Yuvraj Singh=Yuvraj
 2 Ravi Shastri, Irfan Pathan, Axar Patel, Manoj Prabhakar
@@ -37,7 +37,7 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Kiran More, Nayan Mongia, Farokh Engineer, Dinesh Karthik, Parthiv Patel
 3 Ishan Kishan, Sanju Samson, Ajay Ratra, Deep Dasgupta, Sameer Dighe, Saba Karim
 4 Chandrakant Pandit, Sadanand Viswanath, Vijay Yadav, KS Bharat, Dhruv Jurel, Naman Ojha
-5 Naren Tamhane, Budhi Kunderan, Vijay Rajindernath, Bharat Reddy, Surinder Khanna, Sheldon Jackson
+5 Naren Tamhane, Budhi Kunderan, Vijay Rajindernath, Bharat Reddy, Surinder Khanna, Sheldon Jackson, Probir Sen, Dilawar Hussain, Ebrahim Maka, Kedar Devdhar, Yogesh Takawale
 ? iplcaptain | Name a captain of an IPL team | आईपीएल टीम का कोई कप्तान बताओ | p
 1 MS Dhoni=Dhoni, Rohit Sharma=Rohit, Virat Kohli=Kohli, Gautam Gambhir=Gambhir
 2 David Warner, Kane Williamson, KL Rahul, Hardik Pandya=Hardik, Rishabh Pant=Pant
@@ -110,13 +110,13 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Garima Arora, Atul Kochhar, Vineet Bhatia, Anjum Anand, Madhur Jaffrey
 3 Tarla Dalal, Nita Mehta, Sanjay Thumma, Harpal Singh Sokhi, Ajay Chopra, Shipra Khanna, Pankaj Bhadouria
 4 Ritu Dalmia, Manish Mehrotra, Prateek Sadhu, Hussain Shahzad, Thomas Zacharias, Sriram Aylur, Asma Khan
-5 Ripudaman Handa, Suresh Pillai, Abhijit Saha, Chet Sharma, Vicky Ratnani, Rakesh Sethi, Amrita Raichand, Maria Goretti, Rakhee Vaswani, Nilesh Limaye
+5 Ripudaman Handa, Suresh Pillai, Abhijit Saha, Chet Sharma, Vicky Ratnani, Rakesh Sethi, Amrita Raichand, Maria Goretti, Rakhee Vaswani, Nilesh Limaye, Kunal Vijayakar, Kishi Arora, Suvir Saran, Manu Chandra, Anahita Dhondy, Megha Kohli
 ? anchor | Name an Indian TV news anchor | भारत का कोई टीवी न्यूज़ एंकर बताओ | p
 1 Arnab Goswami=Arnab, Ravish Kumar=Ravish, Barkha Dutt=Barkha, Rajdeep Sardesai=Rajdeep
 2 Nidhi Razdan, Shereen Bhan, Anjana Om Kashyap=Anjana, Sudhir Chaudhary, Rubika Liyaquat, Navika Kumar
 3 Amish Devgan, Deepak Chaurasia, Punya Prasun Bajpai, Faye D'Souza, Sanket Upadhyay, Rajat Sharma
 4 Vikram Chandra, Karan Thapar, Prannoy Roy, Sagarika Ghose, Siddharth Varadarajan, Preeti Choudhry, Marya Shakil
-5 Abhigyan Prakash, Shweta Singh, Nabila Jamal, Supriya Shrinate, Alok Mehta, Shazi Zaman, Anup Ghosh, Rahul Kanwal, Gaurav Sawant, Shiv Aroor, Aditya Raj Kaul, Pallavi Ghosh, Akhilesh Sharma, Aman Chopra, Chitra Tripathi
+5 Abhigyan Prakash, Shweta Singh, Nabila Jamal, Supriya Shrinate, Alok Mehta, Shazi Zaman, Anup Ghosh, Rahul Kanwal, Gaurav Sawant, Shiv Aroor, Aditya Raj Kaul, Pallavi Ghosh, Akhilesh Sharma, Aman Chopra, Chitra Tripathi, Sumit Awasthi, Sushant Sinha, Pradeep Bhandari, Rohit Sardana
 ? model | Name an Indian model or beauty pageant winner | भारत की कोई मॉडल या ब्यूटी पेजेंट विजेता बताओ | p
 1 Aishwarya Rai=Aishwarya, Sushmita Sen=Sushmita, Priyanka Chopra=Priyanka, Lara Dutta=Lara
 2 Dia Mirza, Yukta Mookhey, Celina Jaitly, Neha Dhupia, Gul Panag, Tanushree Dutta
@@ -146,7 +146,7 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Laurie Baker, Achyut Kanvinde, Anant Raje, Kuldip Singh, Christopher Benninger
 3 Sheila Sri Prakash, Bijoy Jain, Sanjay Puri, Rahul Mehrotra, Prem Nath, Shiv Nath Prasad
 4 Aditya Prakash, Sameep Padora, Nisha Mathew, IM Kadri, Le Corbusier, Edwin Lutyens, Herbert Baker
-5 Frederick Stevens, Henry Irwin, Robert Chisholm, Otto Koenigsberger, Walter Sykes George, Claude Batley, Anupama Kundoo, Brinda Somaya, Rajeev Kathpalia
+5 Frederick Stevens, Henry Irwin, Robert Chisholm, Otto Koenigsberger, Walter Sykes George, Claude Batley, Anupama Kundoo, Brinda Somaya, Rajeev Kathpalia, Habib Rahman, Satish Gujral, Karan Grover, Yatin Pandya, Piloo Mody
 ? astronaut | Name an Indian astronaut or cosmonaut | भारत का कोई अंतरिक्ष यात्री बताओ | p
 1 Rakesh Sharma, Kalpana Chawla
 2 Sunita Williams, Shubhanshu Shukla
@@ -159,31 +159,31 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Bhimbetka, Amarnath, Vaishno Devi, Karla, Kanheri, Bhaja
 3 Udayagiri, Khandagiri, Belum, Borra, Undavalli, Pandavleni, Bedse, Pitalkhora
 4 Mawsmai, Mawmluh, Krem Liat Prah, Dharashiv, Aurangabad Caves, Nasik Caves, Junnar Caves, Guntupalli
-5 Sana Caves, Khambhalida, Talaja, Panhalekaji, Ambivali, Uparkot Caves, Kondivite, Mahakali Caves, Mandapeshwar
+5 Sana Caves, Khambhalida, Talaja, Panhalekaji, Ambivali, Uparkot Caves, Kondivite, Mahakali Caves, Mandapeshwar, Bagh Caves, Ranigumpha, Jogeshwari Caves, Magathane Caves, Naneghat, Trirashmi Caves
 ? valley | Name a valley in India | भारत की कोई घाटी बताओ
 1 Valley of Flowers, Nubra, Spiti, Kashmir Valley
 2 Lahaul, Kullu, Kangra, Parvati, Zanskar
 3 Sangla, Suru, Markha, Har Ki Doon, Yumthang, Lachen, Lachung
 4 Silent Valley, Araku, Dzongu, Tawang, Darma, Johar, Tons
-5 Sham Valley, Rupshu, Changthang, Harsil, Nelang, Jadh Ganga, Bhagirathi Valley, Alaknanda Valley, Mandakini Valley, Dhauliganga Valley, Pindar Valley, Bhilangana
+5 Sham Valley, Rupshu, Changthang, Harsil, Nelang, Jadh Ganga, Bhagirathi Valley, Alaknanda Valley, Mandakini Valley, Dhauliganga Valley, Pindar Valley, Bhilangana, Pin Valley, Tirthan Valley, Sainj Valley, Chamba Valley, Miyar Valley, Dras Valley, Gurez Valley, Lolab Valley, Bangus Valley, Aru Valley, Betaab Valley, Uhl Valley
 ? port | Name a major port in India | भारत का कोई बड़ा बंदरगाह बताओ
 1 Mumbai Port, JNPT=Nhava Sheva, Chennai Port, Kolkata Port
 2 Visakhapatnam, Kochi, Kandla, Paradip, Tuticorin, Haldia
 3 Mormugao, Mangalore, Ennore, Vadinar, Mundra, Pipavav
 4 Hazira, Dahej, Sikka, Porbandar, Okha, Karwar, Beypore
-5 Azhikkal, Kollam, Kakinada, Krishnapatnam, Gangavaram, Dhamra, Gopalpur, Navlakhi, Bhavnagar, Veraval
+5 Azhikkal, Kollam, Kakinada, Krishnapatnam, Gangavaram, Dhamra, Gopalpur, Navlakhi, Bhavnagar, Veraval, Bedi, Salaya, Mahuva, Magdalla, Muldwarka, Tadri, Belekeri, Redi, Malpe, Hangarkatta, Ratnagiri Port
 ? zoo | Name a zoo in India | भारत का कोई चिड़ियाघर बताओ
 1 Delhi Zoo, Byculla Zoo, Alipore Zoo, Mysore Zoo
 2 Bannerghatta, Nandankanan, Nehru Zoological Park, Vandalur Zoo, Thiruvananthapuram Zoo
 3 Lucknow Zoo, Kanpur Zoo, Indore Zoo, Bhopal Zoo, Jaipur Zoo, Junagadh Zoo
 4 Rajkot Zoo, Surat Zoo, Vadodara Zoo, Kankaria Zoo, Ranchi Zoo, Patna Zoo, Guwahati Zoo
-5 Imphal Zoo, Aizawl Zoo, Shillong Zoo, Itanagar Zoo, Gangtok Zoo, Nainital Zoo, Chhatbir Zoo, Mahendra Chaudhary Zoological Park, Kamla Nehru Zoo, Pilikula, Sakkarbaug Zoo
+5 Imphal Zoo, Aizawl Zoo, Shillong Zoo, Itanagar Zoo, Gangtok Zoo, Nainital Zoo, Chhatbir Zoo, Mahendra Chaudhary Zoological Park, Kamla Nehru Zoo, Pilikula, Sakkarbaug Zoo, Sri Venkateswara Zoological Park, Indira Gandhi Zoological Park, Maharajbagh Zoo, Van Vihar, Nashik Zoo, Kolhapur Zoo
 ? museum | Name a museum in India | भारत का कोई संग्रहालय बताओ
 1 National Museum Delhi, Salar Jung Museum, Indian Museum Kolkata, Prince of Wales Museum=CSMVS
 2 National Gallery of Modern Art, Victoria Memorial, Government Museum Chennai, Allahabad Museum, Patna Museum
 3 Bihar Museum, Assam State Museum, Odisha State Museum, Napier Museum, City Palace Museum Udaipur, Mehrangarh Museum
 4 Aina Mahal, Calico Museum, Dr Bhau Daji Lad Museum, Kiran Nadar Museum, Partition Museum, IGRMS Bhopal, Tribal Museum Bhopal
-5 Visvesvaraya Industrial and Technological Museum, Nehru Science Centre, Birla Industrial and Technological Museum, Gandhi Smriti, Sabarmati Ashram, Nehru Memorial Museum, Sardar Patel Museum, Watson Museum, Baroda Museum, Dinkar Kelkar Museum
+5 Visvesvaraya Industrial and Technological Museum, Nehru Science Centre, Birla Industrial and Technological Museum, Gandhi Smriti, Sabarmati Ashram, Nehru Memorial Museum, Sardar Patel Museum, Watson Museum, Baroda Museum, Dinkar Kelkar Museum, National Rail Museum, Crafts Museum, Gandhi Museum, Gandhi Memorial Museum, Albert Hall Museum, Sarnath Museum, Museum of Goa
 ? tigerreserve | Name a tiger reserve in India | भारत का कोई टाइगर रिज़र्व बताओ
 1 Jim Corbett, Ranthambore, Kanha, Bandhavgarh
 2 Pench, Tadoba, Satpura, Melghat, Sundarbans, Simlipal
@@ -201,11 +201,11 @@ window.DUBKI_BANK_MORE = String.raw`
 2 Triveni Ghat, Panchganga Ghat, Ahilya Ghat, Scindia Ghat
 3 Darbhanga Ghat, Munshi Ghat, Chet Singh Ghat, Tulsi Ghat, Kedar Ghat
 4 Ram Ghat, Naya Ghat, Chauki Ghat, Prayag Ghat, Janaki Ghat
-5 Bhonsle Ghat, Shivala Ghat, Ganesh Ghat, Bajirao Ghat, Sitala Ghat, Vijayanagaram Ghat, Man Mandir Ghat, Lalita Ghat, Rajendra Prasad Ghat, Pandey Ghat
+5 Bhonsle Ghat, Shivala Ghat, Ganesh Ghat, Bajirao Ghat, Sitala Ghat, Vijayanagaram Ghat, Man Mandir Ghat, Lalita Ghat, Rajendra Prasad Ghat, Pandey Ghat, Bachraj Ghat, Bhairav Ghat, Gai Ghat, Trilochan Ghat, Gola Ghat, Hanuman Ghat, Harishchandra Ghat, Jain Ghat, Mahanirvani Ghat, Mansarovar Ghat, Niranjani Ghat, Nirvani Ghat, Prabhu Ghat, Rana Mahal Ghat, Sankatha Ghat, Sarsvat Ghat, Tripura Bhairavi Ghat, Kedareshwar Ghat, Lali Ghat, Chousatti Ghat
 ? birdsanctuary | Name a bird sanctuary in India | भारत का कोई पक्षी अभयारण्य बताओ
 1 Keoladeo, Sultanpur, Nal Sarovar, Vedanthangal
 2 Point Calimere, Pulicat, Ranganathittu, Kokkare Bellur, Thattekad
 3 Kumarakom, Mangalavanam, Nawabganj, Samaspur, Sandi, Bakhira
 4 Okhla, Najafgarh, Deepor Beel, Kaundinya, Rollapadu, Nelapattu, Uppalapadu
-5 Gudavi, Attiveri, Karanji, Sailana, Khijadiya, Thol, Sardarpur, Karera
+5 Gudavi, Attiveri, Karanji, Sailana, Khijadiya, Thol, Sardarpur, Karera, Kulik, Raiganj, Mayani, Nandur Madhmeshwar, Jayakwadi, Ujani, Bhindawas, Basai, Pichavaram, Muthupet, Chilika, Kolleru, Bhitarkanika
 `;
