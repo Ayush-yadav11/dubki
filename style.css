@@ -1,0 +1,91 @@
+:root{color-scheme:light;--ink:#3b1226;--soft:#7a4a55;--paper:#fff5e0;--edge:#e6bd84;--rani:#c9135c;--rani2:#8f0b40;--gold:#f7b32b;--water:#0d6b83}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#0d6b83;color:var(--ink);font:17px/1.45 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow:hidden}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block}
+#app{position:relative;height:100%;overflow-y:auto;padding:12px 16px 20px;display:flex;flex-direction:column;align-items:center}
+#live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.big{font-family:"Baloo 2",Mukta,sans-serif;font-weight:800;line-height:1.05}
+button,.btn,input{font:inherit;color:inherit}
+button,.btn{min-height:48px;padding:8px 20px;border:0;border-radius:14px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;line-height:1.2}
+.main{background:var(--rani);color:#fff;box-shadow:0 4px 0 var(--rani2)}
+.main:active{transform:translateY(3px);box-shadow:0 1px 0 var(--rani2)}
+.alt{background:var(--paper);box-shadow:0 4px 0 var(--edge)}
+.alt:active{transform:translateY(3px);box-shadow:0 1px 0 var(--edge)}
+.text{background:none;padding:8px 10px;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid #1546c0;outline-offset:2px}
+
+.bar{width:100%;max-width:1100px;display:flex;justify-content:flex-end;gap:8px;flex:none}
+.bar button{min-height:44px;padding:4px 14px;background:rgb(255 245 224 / .85);font-weight:600}
+.bar .home{margin-right:auto}
+
+.title{text-align:center;margin-top:clamp(0px,3vh,36px);flex:none}
+.title h1{font-size:clamp(68px,17vw,124px);line-height:.85;letter-spacing:-.02em}
+.title p{font-size:clamp(17px,2.4vw,21px);font-weight:600;max-width:23em;margin:10px auto 0;text-wrap:balance}
+.go{margin-top:auto;width:100%;max-width:440px;display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:none}
+.go .main{grid-column:1/-1;font-size:21px;min-height:60px}
+.go p{grid-column:1/-1;text-align:center;color:#fff;font-weight:600}
+
+.slab{width:100%;max-width:540px;background:var(--paper);border-radius:20px;padding:14px 18px 16px;box-shadow:0 6px 0 var(--edge),0 18px 40px rgb(20 10 40 / .25);flex:none;margin-top:8px}
+.hud{display:flex;align-items:center;gap:10px;font-weight:700}
+.pips{display:flex;gap:5px;flex:1}
+.pips i{width:16px;height:16px;border-radius:50%;background:#ecd2a5}
+.pips i.now{box-shadow:inset 0 0 0 4px var(--rani);background:#fff}
+i.t0{background:#b9a08f!important}i.t1{background:#c98b4b!important}i.t2{background:#f7b32b!important}i.t3{background:#24a08f!important}i.t4{background:#135f94!important}i.t5{background:radial-gradient(circle at 35% 30%,#fff 20%,#f3c6dc 60%,#c58fd0)!important;box-shadow:0 0 0 2px #a05fb0}
+.clock{height:8px;border-radius:4px;background:#ecd2a5;margin:12px 0;overflow:hidden}
+.clock b{display:block;height:100%;background:var(--water);border-radius:4px;transform-origin:left}
+.clock.low b{background:var(--rani)}
+.ask{font-size:clamp(22px,5.4vw,28px);line-height:1.15;text-wrap:balance}
+form.say{display:flex;gap:8px;margin-top:12px}
+input[type=text]{width:100%;min-height:52px;border:2px solid #c99a5d;border-radius:14px;background:#fff;padding:6px 14px;font-size:19px}
+.say input{flex:1}
+input[type=text]:focus{outline:0;border-color:var(--rani);box-shadow:0 0 0 2px var(--rani)}
+.secs{color:var(--water)}
+.under{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;margin-top:6px}
+.under p{font-weight:600;color:var(--rani2)}
+.shake{animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.got{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:10px;flex-wrap:wrap}
+.got .big{font-size:36px;color:var(--rani)}
+.got strong{font-size:21px}
+.more{margin-top:8px;color:var(--soft);font-size:16px}
+.more b{color:var(--ink)}
+.slab>.main{width:100%;margin-top:14px}
+
+.sum{text-align:center;padding:6px 0 2px}
+.sum .big{font-size:clamp(56px,15vw,76px);color:var(--rani)}
+.sum h2{font-size:26px}
+.rows{list-style:none;margin:12px 0;padding:0}
+.rows li{display:grid;grid-template-columns:18px 1fr auto;gap:10px;align-items:center;padding:7px 0;border-top:1px solid #efd6ab;line-height:1.25}
+.rows i{width:16px;height:16px;border-radius:50%}
+.rows small{display:block;color:var(--soft);font-size:14px}
+.rows span:last-child{font-weight:700;font-variant-numeric:tabular-nums}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wa{background:#128a4a;color:#fff;box-shadow:0 4px 0 #0a5e31}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin-top:16px;line-height:1.2}
+.stats b{display:block;font-size:26px}
+.note{text-align:center;margin-top:12px;color:var(--soft);font-size:16px}
+
+.packs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.packs button{background:#fbe3b5;box-shadow:0 4px 0 var(--edge);min-height:60px}
+.packs .main{grid-column:1/-1;background:var(--rani);box-shadow:0 4px 0 var(--rani2)}
+.packs button:last-child{grid-column:1/-1}
+.check{display:flex;gap:10px;align-items:center;min-height:44px;margin-top:14px;font-weight:600}
+.check input{width:22px;height:22px;accent-color:var(--rani)}
+.slab h2{font-size:30px}
+.slab h2+p{margin-top:6px}
+.names{display:grid;gap:8px;margin-top:14px}
+.names label{font-weight:600;font-size:15px}
+.lives{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.lives span{padding:3px 11px;border-radius:12px;background:#fbe3b5;font-weight:600;font-size:15px}
+.lives .on{background:var(--water);color:#fff}
+.lives .out{text-decoration:line-through;opacity:.6}
+
+dialog{border:0;border-radius:20px;background:var(--paper);color:var(--ink);padding:22px;width:min(480px,calc(100vw - 32px));max-height:calc(100% - 32px)}
+dialog::backdrop{background:rgb(10 26 63 / .6)}
+dialog h2{font-size:28px;margin-bottom:8px}
+dialog p{margin-bottom:10px}
+dialog .main{width:100%;margin-top:6px}
+@media(max-height:640px){.title h1{font-size:64px}.title p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.shake{animation:none}}
