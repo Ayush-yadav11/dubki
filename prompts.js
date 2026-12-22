@@ -15,11 +15,11 @@ window.DUBKI_BANK = String.raw`
 4 Deccan Chargers=Deccan, Rising Pune Supergiant=RPS=Rising Pune Supergiants
 5 Kochi Tuskers Kerala=Kochi Tuskers=Kochi=Kerala, Pune Warriors India=Pune Warriors=PWI, Gujarat Lions=GL
 ? odi200 | Name a man who has hit a double century in a one-day international | वनडे इंटरनेशनल में दोहरा शतक लगाने वाला कोई पुरुष बल्लेबाज़ बताओ | p
-1 Rohit Sharma=Hitman, Sachin Tendulkar
-2 Virender Sehwag=Viru
-3 Shubman Gill, Ishan Kishan, Chris Gayle
-4 Glenn Maxwell, Martin Guptill
-5 Fakhar Zaman, Pathum Nissanka
+1 Rohit Sharma=Hitman=Rohit Gurunath Sharma, Sachin Tendulkar=Sachin=Sachin Ramesh Tendulkar
+2 Virender Sehwag=Viru=Sehwag
+3 Shubman Gill=Gill, Ishan Kishan=Kishan, Chris Gayle=Gayle
+4 Glenn Maxwell=Maxwell, Martin Guptill=Guptill
+5 Fakhar Zaman=Zaman, Pathum Nissanka=Nissanka
 ? testcap | Name a man who has captained India in Test cricket | टेस्ट क्रिकेट में भारत का कोई पुरुष कप्तान बताओ | p
 1 MS Dhoni=Mahendra Singh Dhoni=Mahi, Virat Kohli, Rohit Sharma, Sourav Ganguly=Dada=Saurav Ganguly
 2 Kapil Dev, Rahul Dravid, Sachin Tendulkar, Sunil Gavaskar, Mohammad Azharuddin=Azhar, Shubman Gill
@@ -39,11 +39,11 @@ window.DUBKI_BANK = String.raw`
 4 Leg slip, Sweeper=Sweeper cover, Silly mid on, Silly mid off, Deep fine leg, Short third man=Short third, Deep cover, Cover point, Deep backward square leg=Deep backward square, Long leg, Short midwicket=Short mid wicket, Short cover, Deep extra cover, Backward square leg
 5 Fly slip, Cow corner, Long stop, Leg gully, Straight hit, Bat pad, Backward short leg
 ? dismissal | Name a way a batter can get out | बल्लेबाज़ के आउट होने का कोई तरीका बताओ
-1 Bowled=Clean bowled, Caught=Catch=Catch out=Caught behind=Caught and bowled, Run out=Mankad=Runout
-2 LBW=Leg before wicket, Stumped=Stumping
-3 Hit wicket
-4 Timed out=Time out
-5 Obstructing the field=Obstruction, Hit the ball twice=Double hit, Handled the ball=Handling the ball, Retired out=Retired
+1 Bowled=Clean bowled=Bowled out, Caught=Catch=Catch out=Caught behind=Caught and bowled=C, Run out=Mankad=Runout=Run-out=Mankaded
+2 LBW=Leg before wicket=Leg Before Wicket=L.B.W., Stumped=Stumping=Stump out
+3 Hit wicket=Hit the wicket
+4 Timed out=Time out=Timeout
+5 Obstructing the field=Obstruction=Obstructing, Hit the ball twice=Double hit=Double-hit, Handled the ball=Handling the ball=Handled ball, Retired out=Retired=Retiring out
 ? stadium | Name an Indian stadium that has hosted international cricket | भारत का कोई स्टेडियम बताओ जहाँ इंटरनेशनल क्रिकेट हुआ है
 1 Eden Gardens=Kolkata=Eden Garden, Wankhede Stadium=Wankhede=Mumbai, Narendra Modi Stadium=Motera=Ahmedabad=Sardar Patel Stadium
 2 M Chinnaswamy Stadium=Chinnaswamy=Bengaluru=Bangalore, MA Chidambaram Stadium=Chepauk=Chennai=Chidambaram, Arun Jaitley Stadium=Feroz Shah Kotla=Kotla=Delhi
@@ -161,11 +161,11 @@ window.DUBKI_BANK = String.raw`
 4 Kaala Patthar, Trishul, Laawaris, Namak Haraam, Satte Pe Satta, Shakti, Naseeb, Mard, Mili, Bemisaal, Bhoothnath, Cheeni Kum, Khuda Gawah, Kaalia, Suhaag, Do Aur Do Paanch, Bade Miyan Chote Miyan, Lakshya, Waqt, Khakee, Gulabo Sitabo, Te3n=Teen, Wazir, Aankhen, Sharaabi, The Great Gambler=Great Gambler
 5 Saat Hindustani, Reshma Aur Shera, Parwana, Bombay to Goa, Saudagar, Majboor, Manzil, Alaap, Barsaat Ki Ek Raat, Jurmana, Main Azaad Hoon, Ajooba, Indrajeet, Aks, The Last Lear=Last Lear, Shamitabh, The Great Gatsby=Great Gatsby, Mrityudata, Lal Baadshah, Nastik, Pukar, Andha Kanoon, Mahaan, Desh Premee, Ganga Ki Saugandh, Kasauti, Faraar, Benaam, Do Anjaane, Pyar Ki Kahani, Ek Nazar, Bansi Birju
 ? rajamouli | Name a film directed by SS Rajamouli | एस एस राजामौली की निर्देशित कोई फ़िल्म बताओ
-1 RRR, Baahubali The Beginning=Baahubali=Baahubali 1=Bahubali
-2 Baahubali The Conclusion=Baahubali 2=Bahubali 2
-3 Eega=Makkhi, Magadheera
-4 Vikramarkudu, Chatrapathi, Maryada Ramanna, Yamadonga, Simhadri
-5 Student No 1=Student Number One, Sye
+1 RRR=Rise Roar Revolt, Baahubali The Beginning=Baahubali=Baahubali 1=Baahubali Part 1=Baahubali the Beginning
+2 Baahubali The Conclusion=Baahubali 2=Baahubali Part 2=Baahubali 2 The Conclusion
+3 Eega=Makkhi=Eecha, Magadheera=Magadheerudu
+4 Vikramarkudu=Vikramarkudu, Chatrapathi=Chatrapati, Maryada Ramanna=Maryada Ramanna, Yamadonga, Simhadri
+5 Student No 1=Student Number One=Student No.1, Sye=Sye Telugu
 ? deepika | Name a film Deepika Padukone has acted in | दीपिका पादुकोण की कोई फ़िल्म बताओ
 1 Om Shanti Om, Chennai Express, Padmaavat=Padmavati, Pathaan, Yeh Jawaani Hai Deewani=YJHD
 2 Bajirao Mastani, Ram-Leela=Goliyon Ki Raasleela Ram Leela, Piku, Jawan, Kalki 2898 AD=Kalki, Fighter, Cocktail, Chhapaak, Happy New Year
@@ -259,7 +259,7 @@ window.DUBKI_BANK = String.raw`
 
 # khana | Food | खाना
 ? mithai | Name an Indian sweet | कोई भारतीय मिठाई बताओ
-1 Gulab jamun, Jalebi, Rasgulla=Rosogolla=Rasagola, Laddu=Ladoo=Motichoor laddu=Besan laddu=Boondi laddu, Barfi=Burfi=Barfee
+1 Gulab jamun=Gulab jamoon=Gulabjamun, Jalebi=Jilebi=Jilebee, , Rasgulla=Rosogolla=Rasagola=Rasgulla, Laddu=Ladoo=Motichoor laddu=Besan laddu=Boondi laddu=Laddu, Barfi=Burfi=Barfee
 2 Kaju katli=Kaju barfi, Rasmalai, Kheer=Payasam, Gajar ka halwa=Gajar halwa, Halwa=Halva=Suji halwa=Sooji halwa=Moong dal halwa, Peda=Pedha, Soan papdi=Son papdi, Mysore pak
 3 Kalakand, Sandesh=Sondesh, Imarti=Jangiri, Rabri=Rabdi, Ghevar, Modak, Malpua, Milk cake, Petha=Agra ka petha, Kulfi, Gujiya=Karanji, Puran poli, Balushahi=Badusha, Cham cham=Chum chum, Mishti doi, Shrikhand, Phirni=Firni
 4 Rajbhog, Kala jamun, Shahi tukda, Basundi, Double ka meetha, Qubani ka meetha=Khubani ka meetha, Chhena poda=Chena poda, Pantua, Bebinca=Bebinka, Patishapta, Gajak, Chikki, Pinni, Seviyan=Sewai=Vermicelli kheer, Kaju roll=Kaju pista roll, Thekua, Anarsa, Langcha, Lavang latika, Adhirasam=Arisa=Ariselu, Mohanthal, Ghughra, Sohan halwa, Khaja, Boondi=Meethi boondi, Rewri=Revdi, Kheer kadam
@@ -375,11 +375,11 @@ window.DUBKI_BANK = String.raw`
 
 # jagah | Places | जगहें
 ? state | Name a state of India | भारत का कोई राज्य बताओ
-1 Maharashtra, Uttar Pradesh=UP, Rajasthan, Gujarat, Punjab
-2 Bihar, Tamil Nadu=TN, Karnataka, Kerala, West Bengal=Bengal=Paschim Bangal, Madhya Pradesh=MP, Goa, Haryana
-3 Himachal Pradesh=Himachal=HP, Andhra Pradesh=Andhra=AP, Telangana, Assam, Uttarakhand, Odisha=Orissa, Jharkhand, Chhattisgarh
-4 Sikkim, Arunachal Pradesh=Arunachal, Nagaland, Meghalaya, Manipur
-5 Tripura, Mizoram
+1 Maharashtra=MH=Maharasthra, Uttar Pradesh=UP=Uttar Pardesh=Utter Pradesh, Rajasthan=Rajsthan=Rajastan, Gujarat=Gujrat, Punjab=Panjab
+2 Bihar=Behar, Tamil Nadu=TN=Tamilnadu=Tamilnad, Karnataka=Karnatak=Karnataka State, Kerala=Kerela, West Bengal=Bengal=Paschim Bangal=WB=West Bangal, Madhya Pradesh=MP, Goa, Haryana=Hariyana
+3 Himachal Pradesh=Himachal=HP=Himachal Pardesh, Andhra Pradesh=Andhra=AP, Telangana=Telengana=Telangana State=TG, Assam=Asom=Axom, Uttarakhand=Uttaranchal=UK, Odisha=Orissa=Orissa State, Jharkhand=Jharkand, Chhattisgarh=Chattisgarh=CG=Chhatisgarh
+4 Sikkim=Sikim, Arunachal Pradesh=Arunachal=AR, Nagaland=Naga Land, Meghalaya=Megalaya, Manipur=Manipur State
+5 Tripura=Tripura State, Mizoram=Mizoram State
 ? nadi | Name a river that flows in India | भारत में बहने वाली कोई नदी बताओ
 1 Ganga=Ganges, Yamuna=Jamuna, Narmada, Godavari
 2 Brahmaputra, Krishna, Kaveri=Cauvery, Saraswati, Sutlej=Satluj, Beas=Vyas, Ravi, Indus=Sindhu, Chenab, Jhelum, Tapi=Tapti, Mahanadi
@@ -411,10 +411,10 @@ window.DUBKI_BANK = String.raw`
 4 Chapora=Chapora Fort, Vijaydurg, Bekal=Bekal Fort, Purandar, Vellore Fort=Vellore, Warangal Fort=Warangal, Allahabad Fort=Prayagraj Fort, Bidar Fort=Bidar, Gingee=Gingee Fort=Senji, Kangra Fort=Kangra, Chunar=Chunar Fort, Bhangarh, Srirangapatna=Srirangapatnam, Kalinjar, Rohtasgarh=Rohtas, Neemrana, Taragarh, Uparkot, Bellary Fort=Bellary=Ballari, Chitradurga, Reis Magos, Harishchandragad, Visapur, Salimgarh, Siri=Siri Fort, Diu Fort=Diu, Mandu, Orchha Fort=Orchha, Suvarnadurg, Vasai Fort=Bassein Fort=Vasai, Asirgarh, Bhuikot
 5 Gagron, Ahmednagar Fort=Ahmednagar, Raisen Fort=Raisen, Palakkad Fort=Palakkad, Bahu Fort=Bahu, Hari Parbat, Zorawar=Zorawar Fort, Qila Mubarak=Bathinda Fort, Gobindgarh, Achalgarh, Khimsar, Naldurg, Salher, Mulher, Kolaba=Kulaba, Khanderi=Underi, Dhodap, Tikona, Korigad, Rajmachi, Raichur Fort=Raichur, Gulbarga Fort=Kalaburagi Fort=Gulbarga, Basavakalyan, Belgaum Fort=Belagavi Fort, Kondapalli, Chandragiri, Gandikota, Udayagiri, Bhongir=Bhuvanagiri, Dindigul Fort=Dindigul, Namakkal Fort=Namakkal, Tranquebar=Dansborg=Fort Dansborg, Barabati Fort=Barabati, Talatal Ghar, Garh Kundar, Madan Mahal, Feroz Shah Kotla=Firoz Shah Kotla, Cabo de Rama, Tiracol=Terekhol, Gawilghur=Gavilgad, Narnala, Lakhpat, Bhujia, Munger Fort=Munger
 ? rajdhani | Name the capital of an Indian state | भारत के किसी राज्य की राजधानी बताओ
-1 Mumbai=Bombay, Kolkata=Calcutta, Bengaluru=Bangalore, Chennai=Madras, Jaipur, Lucknow
+1 Mumbai=Bombay=Bomby, Kolkata=Calcutta=Cal, Bengaluru=Bangalore=Banglore, Chennai=Madras, Jaipur, Lucknow
 2 Hyderabad, Chandigarh, Bhopal, Patna, Gandhinagar, Shimla=Simla
-3 Bhubaneswar=Bhubaneshwar, Ranchi, Raipur, Dehradun, Thiruvananthapuram=Trivandrum, Panaji=Panjim, Nagpur, Guwahati Dispur=Dispur
-4 Gangtok, Shillong, Amaravati=Amravati, Imphal, Dharamshala=Dharamsala
+3 Bhubaneswar=Bhubaneshwar, Ranchi, Raipur, Dehradun, Thiruvananthapuram=Trivandrum, Panaji=Panjim, Nagpur, Dispur=Guwahati
+4 Gangtok, Shillong, Amaravati=Amravati, Imphal, Dharamshala=Dharamsala, Srinagar, Jammu
 5 Kohima, Agartala, Aizawl, Itanagar, Gairsain=Bhararisain
 ? city | Name a famous city in India | भारत का कोई मशहूर शहर बताओ
 1 Mumbai=Bombay, Delhi, Bengaluru=Bangalore, Kolkata=Calcutta
@@ -467,17 +467,17 @@ window.DUBKI_BANK = String.raw`
 4 Ahalya=Ahilya, Nal=Nala, Neel=Nila, Sampati, Kevat=Guha=Nishadraj, Tara, Trijata, Akshaya Kumar=Aksha=Akshayakumara, Tadaka=Tataka=Taraka, Khar=Khara, Dushan=Dushana, Parashuram=Parashurama, Subahu, Shravan Kumar=Shravana, Anjani=Anjana, Kesari, Lankini, Ahiravan=Mahiravana, Sulochana, Shanta
 5 Malyavan=Malyavantha, Atikaya, Mandavi, Shrutakirti, Sumantra=Sumant, Kabandha, Viradha=Viradh, Rishyasringa=Rishyashringa, Dhanyamalini, Prahasta, Narantaka, Devantaka, Trishira, Simhika=Sinhika, Surasa, Makardhwaja=Makardhwaj, Ruma, Kushadhvaja=Kushadhwaj, Vishrava, Kaikesi=Kaikasi, Shatananda, Sushena=Sushen, Gautama=Gautam, Agastya, Bharadwaj=Bharadvaja, Sharabhanga, Sutikshna, Nikumbha, Kumbha, Dvivida, Mainda, Sarama, Shambuka, Kubera=Kuber, Dadhimukha, Sharan=Sarana, Gavaksha
 ? pm | Name someone who has been Prime Minister of India | भारत के कोई प्रधानमंत्री बताओ, आज के या पुराने | p
-1 Narendra Modi, Jawaharlal Nehru=Pandit Nehru, Indira Gandhi, Manmohan Singh
-2 Rajiv Gandhi, Atal Bihari Vajpayee, Lal Bahadur Shastri
-3 PV Narasimha Rao=Narasimha Rao, Morarji Desai, Deve Gowda=HD Deve Gowda
-4 VP Singh=Vishwanath Pratap Singh, Chaudhary Charan Singh=Charan Singh, IK Gujral=Inder Kumar Gujral, Chandra Shekhar=Chandrashekhar
-5 Gulzarilal Nanda
+1 Narendra Modi=Narendra Damodardas Modi=Modi=NaMo, Jawaharlal Nehru=Pandit Nehru=Nehru=Panditji, Indira Gandhi=Indira Priyadarshini Gandhi=Indira, Manmohan Singh=Manmohan
+2 Rajiv Gandhi=Rajiv, Atal Bihari Vajpayee=Vajpayee=Atal Ji, Lal Bahadur Shastri=Shastri
+3 PV Narasimha Rao=Narasimha Rao=Narsimha Rao=Pamulaparthi Venkata Narasimha Rao, Morarji Desai=Morarji=Morarji Bhai, Deve Gowda=HD Deve Gowda=Devegowda=HD Devegowda
+4 VP Singh=Vishwanath Pratap Singh=Vishwanath Pratap, Chaudhary Charan Singh=Charan Singh=Chaudhary Charan, IK Gujral=Inder Kumar Gujral=Gujral, Chandra Shekhar=Chandrashekhar=Chandra Shekhar Singh
+5 Gulzarilal Nanda=Gulzari Lal Nanda=Nanda
 ? president | Name someone who has been President of India, including acting | भारत के कोई राष्ट्रपति बताओ, कार्यवाहक भी चलेंगे | p
-1 APJ Abdul Kalam=Abdul Kalam, Droupadi Murmu, Rajendra Prasad
-2 Pratibha Patil, Pranab Mukherjee, Ram Nath Kovind, Sarvepalli Radhakrishnan=S Radhakrishnan
-3 Zakir Husain=Zakir Hussain, Giani Zail Singh=Zail Singh, KR Narayanan
-4 VV Giri, Shankar Dayal Sharma, R Venkataraman=Ramaswamy Venkataraman, Neelam Sanjiva Reddy=Sanjeeva Reddy, Fakhruddin Ali Ahmed
-5 Mohammad Hidayatullah, BD Jatti=Basappa Danappa Jatti
+1 APJ Abdul Kalam=Abdul Kalam=Kalam=APJ, Droupadi Murmu=Draupadi Murmu=Murmu, Rajendra Prasad=Dr Rajendra Prasad
+2 Pratibha Patil=Pratibha Devisingh Patil, Pranab Mukherjee=Pranab Kumar Mukherjee, Ram Nath Kovind=Ramnath Kovind=Kovind, Sarvepalli Radhakrishnan=S Radhakrishnan=Radhakrishnan
+3 Zakir Husain=Zakir Hussain=Zakir, Giani Zail Singh=Zail Singh, KR Narayanan=K R Narayanan=Narayanan
+4 VV Giri=Varahagiri Venkata Giri=Giri, Shankar Dayal Sharma=Sharma, R Venkataraman=Ramaswamy Venkataraman=Venkataraman, Neelam Sanjiva Reddy=Sanjiva Reddy=Sanjeeva Reddy=Reddy, Fakhruddin Ali Ahmed=Fakhruddin Ahmed
+5 Mohammad Hidayatullah=Hidayatullah, BD Jatti=Basappa Danappa Jatti=B D Jatti
 ? azadi | Name someone who fought for India's freedom | भारत का कोई स्वतंत्रता सेनानी बताओ | p
 1 Mahatma Gandhi=Gandhiji=MK Gandhi, Bhagat Singh, Subhas Chandra Bose=Netaji=Subhash Chandra Bose, Chandra Shekhar Azad=Chandrashekhar Azad, Jawaharlal Nehru
 2 Rani Lakshmibai=Rani Laxmibai=Jhansi ki Rani=Lakshmi Bai, Sardar Vallabhbhai Patel=Sardar Patel, Mangal Pandey, Lala Lajpat Rai, Bal Gangadhar Tilak=Lokmanya Tilak, Rajguru=Shivaram Rajguru, Sukhdev Thapar=Sukhdev, Sarojini Naidu, Lal Bahadur Shastri
@@ -639,9 +639,9 @@ window.DUBKI_BANK = String.raw`
 4 Bankelal, Parmanu, Bhokal, Tiranga, Inspector Steel, Raman, Shrimatiji, Detective Moochhwala=Moochhwala, Fauladi Singh, Bahadur, Lambu Motu=Lambu-Motu, Rajan Iqbal=Rajan-Iqbal, Ghatotkach=Ghatotkacha, ViR The Robot Boy=Vir the Robot Boy=Vir, Kumbh Karan=Kumbhkaran, Super Bheem, Raka, Ramu and Shamu, Nonte Phonte=Nonte, Handa Bhonda, Batul the Great=Bantul the Great=Bantul, Feluda, Mayavi, Boban and Molly=Bobanum Moliyum, Defective Detectives, Nasruddin Hodja=Mulla Nasruddin, Kirmada, Mausi=Tuntun Mausi, Indumati, John the Don, Kaakdi Pehalwan
 5 Kobi=Bhediya, Shakti, Anthony, Chandika, Bhujang, Gamraj, Fighter Toads, Yoddha, Dabbuji=Dabbu ji, Cheeku=Chiku, Mooshik, Chimpu, Dimdima, Kapish, Crookbond, Angaara, Tausi, Jambu, Mahabali Shaka, Manglu Madari, Gardhab Das, Meow, Appu=Appu and Pappu, Pappu, Chachaji, Luttapi, Kuttoosan, Dakini, Ek Chidiya=Ek Anek, Butterfingers, Chaman Charlie, Tamraj Kilvish=Kilvish
 ? olympic | Name an Indian who won an individual Olympic medal, mixed pairs count too | ओलंपिक में व्यक्तिगत या मिक्स्ड जोड़ी का मेडल जीतने वाला कोई भारतीय बताओ | p
-1 Neeraj Chopra, PV Sindhu, Mary Kom, Abhinav Bindra
-2 Saina Nehwal, Manu Bhaker, Sushil Kumar, Mirabai Chanu, Bajrang Punia
-3 Sakshi Malik, Vijender Singh, Yogeshwar Dutt, Leander Paes, Ravi Kumar Dahiya=Ravi Dahiya, Gagan Narang
+1 Neeraj Chopra=Chopra, PV Sindhu=Sindhu=Pusarla Venkata Sindhu, Mary Kom=MC Mary Kom=Mangte Chungneijang Mary Kom, Abhinav Bindra=Bindra
+2 Saina Nehwal=Nehwal, Manu Bhaker=Bhaker, Sushil Kumar=Sushil, Mirabai Chanu=Chanu=Saikhom Mirabai Chanu, Bajrang Punia=Punia
+3 Sakshi Malik=Malik, Vijender Singh=Vijender, Yogeshwar Dutt=Dutt, Leander Paes=Paes, Ravi Kumar Dahiya=Ravi Dahiya=Dahiya, Gagan Narang=Narang
 4 Karnam Malleswari, Lovlina Borgohain, Rajyavardhan Singh Rathore, Aman Sehrawat, Swapnil Kusale, Sarabjot Singh
 5 KD Jadhav=Khashaba Jadhav, Vijay Kumar, Norman Pritchard
 ? lekhak | Name an Indian writer or poet, in any language | कोई भारतीय लेखक या कवि बताओ, किसी भी भाषा का | p
