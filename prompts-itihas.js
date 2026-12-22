@@ -106,14 +106,14 @@
 2 Samaveda, Yajurveda, Atharvaveda, Upanishads, Puranas, Arthashastra
 3 Manusmriti, Natyashastra, Kamasutra, Panchatantra, Charaka Samhita, Sushruta Samhita, Ashtadhyayi, Vedas
 4 Brahmanas, Aranyakas, Nyaya Sutras, Yoga Sutras, Abhijnanashakuntalam, Meghaduta, Raghuvamsha, Kumarasambhava, Mudrarakshasa, Rajatarangini
-5 Ain-i-Akbari, Baburnama, Akbarnama, Tuzuk-i-Jahangiri, Gita Govinda, Ramcharitmanas, Thirukkural, Silappatikaram, Manimekalai, Tolkappiyam, Dharmashastra, Smriti
+5 Ain-i-Akbari, Baburnama, Akbarnama, Tuzuk-i-Jahangiri, Gita Govinda, Ramcharitmanas, Thirukkural, Silappatikaram, Manimekalai, Tolkappiyam, Dharmashastra, Smriti, Bhagavata Purana, Vishnu Purana, Shiva Purana, Devi Mahatmya, Yogavasishtha, Brahma Sutras, Mimamsa Sutras, Vaisheshika Sutras, Samkhya Karika, Brihadaranyaka Upanishad, Chandogya Upanishad, Katha Upanishad, Isha Upanishad, Mundaka Upanishad, Mandukya Upanishad, Shatapatha Brahmana, Aitareya Brahmana
 
 ? princelystate | Name a princely state of British India | ब्रिटिश भारत की कोई रियासत बताओ
 1 Hyderabad, Mysore, Kashmir, Jaipur
 2 Jodhpur, Udaipur, Gwalior, Baroda, Travancore, Cochin, Bhopal, Indore
 3 Patiala, Kapurthala, Junagadh, Kolhapur, Kutch, Sikkim, Manipur, Tripura, Benares, Rampur
 4 Tehri Garhwal, Bahawalpur, Khairpur, Swat, Chitral, Kalat, Las Bela, Makran, Dewas, Dhar, Aundh, Bikaner
-5 Alwar, Kota, Bundi, Kishangarh, Jaisalmer, Sirohi, Dungarpur, Banswara, Partabgarh, Shahpura, Tonk, Karauli, Idar, Rajpipla, Wankaner, Morvi, Nawanagar, Porbandar, Palitana, Limbdi, Radhanpur, Cambay, Sachin, Janjira, Mudhol, Sangli, Savantvadi, Ramdurg, Kurundwad, Jamkhandi, Sandur, Pudukkottai, Banganapalle, Arcot
+5 Alwar, Kota, Bundi, Kishangarh, Jaisalmer, Sirohi, Dungarpur, Banswara, Partabgarh, Shahpura, Tonk, Karauli, Idar, Rajpipla, Wankaner, Morvi, Nawanagar, Porbandar, Palitana, Limbdi, Radhanpur, Cambay, Sachin, Janjira, Mudhol, Sangli, Savantvadi, Ramdurg, Kurundwad, Jamkhandi, Sandur, Pudukkottai, Banganapalle, Arcot, Bharatpur, Dholpur, Jhalawar, Pratapgarh, Palanpur, Bhor, Akkalkot, Miraj, Savanur, Jath, Charkhari, Chhatarpur, Panna, Orchha, Samthar, Ajaigarh, Bijawar, Nagod, Maihar, Rewa, Datia, Sirmur, Bilaspur, Mandi, Suket, Nahan, Bushahr, Jubbal
 
 ? viceroy | Name a British Governor-General or Viceroy of India | भारत का कोई ब्रिटिश गवर्नर-जनरल या वायसराय बताओ | p
 1 Lord Mountbatten=Mountbatten, Lord Curzon=Curzon, Lord Canning=Canning, Warren Hastings
@@ -141,7 +141,7 @@
 2 Chand Bibi, Kittur Chennamma=Chennamma, Rani Abbakka=Abbakka, Rudrama Devi, Noor Jahan=Nur Jahan
 3 Tarabai, Begum Hazrat Mahal=Hazrat Mahal, Rani Mangammal=Mangammal, Velu Nachiyar, Didda
 4 Sugandha, Rani Padmini=Padmini, Zeenat Mahal, Jahanara, Rani Gaidinliu, Uda Devi
-5 Prabhavatigupta, Akkadevi, Obavva, Belawadi Mallamma, Chennabhairadevi
+5 Prabhavatigupta, Akkadevi, Obavva, Belawadi Mallamma, Chennabhairadevi, Keladi Chennamma, Rani Avantibai, Rani Shiromani, Rani Bhabani
 
 ? invader | Name a foreign invader who attacked India | भारत पर हमला करने वाला कोई विदेशी आक्रांता बताओ | p
 1 Alexander=Alexander the Great=Sikandar, Mahmud of Ghazni=Mahmud Ghazni, Muhammad Ghori=Ghori, Babur
@@ -155,21 +155,21 @@
 2 Poona Pact, Lucknow Pact, Shimla Agreement=Simla Agreement, Treaty of Bassein, Treaty of Seringapatam
 3 Treaty of Salbai, Treaty of Purandar, Treaty of Surat, Treaty of Amritsar, Treaty of Gandamak, Indo-Soviet Treaty
 4 Assam Accord, Mizo Accord, Punjab Accord, Bodo Accord, Nehru-Liaquat Pact, Lahore Declaration, Panchsheel Agreement, Karachi Agreement
-5 Treaty of Rajghat, Treaty of Mangalore, Treaty of Deogaon, Treaty of Chunar, Treaty of Faizabad, Treaty of Bharuch, Treaty of Mandsaur
+5 Treaty of Rajghat, Treaty of Mangalore, Treaty of Deogaon, Treaty of Chunar, Treaty of Faizabad, Treaty of Bharuch, Treaty of Mandsaur, Treaty of Sugauli, Treaty of Yandabo, Treaty of Chushul, Treaty of Rawalpindi, Treaty of Bhairowal
 
 ? southkingdom | Name a kingdom of South India | दक्षिण भारत का कोई राज्य या साम्राज्य बताओ
 1 Chola, Chera, Pandya, Pallava
 2 Chalukya, Rashtrakuta, Hoysala, Kakatiya, Vijayanagara
 3 Bahmani, Kadamba, Ganga, Satavahana, Yadavas of Devagiri=Yadava, Nayakas=Nayaka
 4 Travancore, Mysore, Ikshvaku, Vishnukundina, Eastern Chalukya, Reddy, Velama, Zamorin
-5 Kolathiri, Venad, Kochi, Pudukkottai, Thanjavur Nayak, Madurai Nayak, Keladi, Chitradurga, Wodeyar, Alupa, Tuluva, Ays
+5 Kolathiri, Venad, Kochi, Pudukkottai, Thanjavur Nayak, Madurai Nayak, Keladi, Chitradurga, Wodeyar, Alupa, Tuluva, Ays, Vakataka, Ay, Mushika, Ezhimala, Valluvanad, Thekkumkur, Vadakkumkur, Poonjar, Chirakkal, Nileshwar, Western Chalukya
 
 ? mughalmonument | Name a monument built by the Mughals | मुग़लों द्वारा बनवाया गया कोई स्मारक बताओ
 1 Taj Mahal, Red Fort, Jama Masjid, Humayun's Tomb
 2 Fatehpur Sikri, Agra Fort, Lahore Fort, Shalimar Gardens, Badshahi Mosque, Bibi Ka Maqbara
 3 Moti Masjid, Panch Mahal, Buland Darwaza, Itmad-ud-Daulah, Akbar's Tomb, Chini Ka Rauza, Wazir Khan Mosque
 4 Shalimar Bagh, Nishat Bagh, Chashme Shahi, Pari Mahal, Tomb of Jahangir, Sunehri Masjid, Zeenat-ul-Masjid
-5 Lahore Gate, Delhi Gate, Alamgir Gate, Naulakha Pavilion, Khas Mahal, Sheesh Mahal, Diwan-i-Aam, Diwan-i-Khas, Musamman Burj, Mina Masjid, Nagina Masjid
+5 Lahore Gate, Delhi Gate, Alamgir Gate, Naulakha Pavilion, Khas Mahal, Sheesh Mahal, Diwan-i-Aam, Diwan-i-Khas, Musamman Burj, Mina Masjid, Nagina Masjid, Jodha Bai Palace, Anup Talao, Hiran Minar, Salim Chishti Tomb, Mariam's Tomb, Aram Bagh, Zafar Mahal, Hayat Bakhsh Bagh, Rang Mahal
 
 ? ancientuniversity | Name an ancient centre of learning in India | भारत का कोई प्राचीन शिक्षा केंद्र बताओ
 1 Nalanda, Takshashila=Taxila, Vikramashila, Vallabhi
@@ -183,19 +183,19 @@
 2 Goa, Cochin=Kochi, Surat, Hugli=Hooghly, Chinsurah
 3 Serampore=Srirampur, Tranquebar=Tharangambadi, Nagapattinam, Pulicat, Masulipatnam=Machilipatnam
 4 Tellicherry=Thalassery, Calicut=Kozhikode, Cannanore=Kannur, Mangalore, Daman, Diu
-5 Bassein=Vasai, Thana=Thane, Karaikal=Karikal, Mahe, Yanam, Balasore, Kasimbazar, Bandel, Chandernagore=Chandannagar, Sutanuti, Kalikata
+5 Bassein=Vasai, Thana=Thane, Karaikal=Karikal, Mahe, Yanam, Balasore, Kasimbazar, Bandel, Chandernagore=Chandannagar, Sutanuti, Kalikata, Patna, Dhaka, Murshidabad, Anjengo, Quilon
 
 ? independentevent | Name an event from independent India's history | आज़ाद भारत के इतिहास की कोई घटना बताओ
 1 Partition, 1971 war=Indo-Pakistani War of 1971, Emergency, Kargil war
 2 Operation Blue Star, Babri demolition, 1962 war, 1965 war, Pokhran tests, Green Revolution, White Revolution
 3 Goa liberation, integration of Hyderabad, 26/11 attacks=26/11, Mandal Commission, liberalisation, Bhopal gas tragedy, Operation Meghdoot
 4 Naxalbari uprising, Assam agitation, anti-Sikh riots, Indira Gandhi assassination, Rajiv Gandhi assassination, IPKF, Siachen conflict, Khalistan movement
-5 JP movement, Navnirman movement, Operation Parakram, Pokhran-II, Godhra riots, Telangana movement, Uttarakhand movement, Gorkhaland agitation, Bodo movement, Punjabi Suba movement, Bank nationalisation
+5 JP movement, Navnirman movement, Operation Parakram, Pokhran-II, Godhra riots, Telangana movement, Uttarakhand movement, Gorkhaland agitation, Bodo movement, Punjabi Suba movement, Bank nationalisation, Demonetisation, GST rollout, Article 370 abrogation, Farmers protest, COVID lockdown, Pulwama attack, Balakot airstrike, Galwan clash, Chandrayaan-3 landing, Mangalyaan, Shah Bano case, Cauvery dispute, Anti-Hindi agitations
 
 ? maratharuler | Name a Maratha ruler or Peshwa | कोई मराठा शासक या पेशवा बताओ | p
 1 Shivaji=Chhatrapati Shivaji, Baji Rao I, Sambhaji, Shahu
 2 Balaji Vishwanath, Balaji Baji Rao, Madhavrao I, Rajaram, Tarabai
 3 Narayanrao, Madhavrao II, Baji Rao II, Raghunathrao, Nana Phadnavis
 4 Mahadaji Shinde, Kanhoji Angre, Tanaji Malusare, Pratap Singh, Sambhaji II
-5 Rajaram II, Shahu II, Chimaji Appa, Sadashivrao Bhau, Vishwasrao, Malhar Rao Holkar, Ranoji Shinde, Damaji Gaikwad, Pilaji Gaikwad, Moropant Pingle, Baji Prabhu Deshpande, Netaji Palkar, Hambirrao Mohite, Santaji Ghorpade, Dhanaji Jadhav, Bahirji Naik
+5 Rajaram II, Shahu II, Chimaji Appa, Sadashivrao Bhau, Vishwasrao, Malhar Rao Holkar, Ranoji Shinde, Damaji Gaikwad, Pilaji Gaikwad, Moropant Pingle, Baji Prabhu Deshpande, Netaji Palkar, Hambirrao Mohite, Santaji Ghorpade, Dhanaji Jadhav, Bahirji Naik, Kavi Kalash, Hiroji Indulkar, Yesaji Kank, Ramchandra Pant Amatya, Soyarabai, Yesubai, Shivaji II, Tukoji Holkar, Pilaji Jadhav
 `);
