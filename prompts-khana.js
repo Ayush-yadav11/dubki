@@ -86,12 +86,12 @@
 3 Litti chokha, Misal pav, Chettinad chicken, Fish curry, Poha, Dhansak, Undhiyu, Khandvi, Thepla, Momos, Thukpa, Galouti kebab, Nihari, Haleem, Paya, Korma
 4 Malabar parotta, Appam stew, Avial, Thoran, Meen moilee, Kori gassi, Bisi bele bath, Ragi mudde, Akki roti, Pandhra rassa, Kolhapuri mutton, Vindaloo, Xacuti, Sorpotel, Ambot tik, Patra ni macchi
 5 Saoji mutton, Bhopali gosht korma, Jungli maas, Laal maas, Safed maas, Gatte ki sabzi, Ker sangri, Dal baati churma, Papad ki sabzi, Mirchi vada, Pyaaz kachori, Mawa kachori, Bhutte ki kees, Tabak maas
-? mango | Name a variety of mango grown in India | भारत में उगाई जाने वाली आम की कोई किस्म बताओ
-1 Alphonso=Hapus, Dasheri, Langra, Kesar
-2 Totapuri, Banganapalli, Chausa, Safeda, Mallika, Neelam
-3 Raspuri, Badami, Pairi, Himsagar, Fazli, Gulabkhas, Amrapali, Ratna
-4 Bombay Green, Kishen Bhog, Mankurad, Mulgoba, Vanraj, Zardalu, Baramasi, Sindhu
-5 Alampur Baneshan, Cherukurasam, Jehangir, Sunderja, Rataul, Husnara
+? kulfi | Name a kulfi or ice cream flavour popular in India | भारत में मशहूर कोई कुल्फ़ी या आइसक्रीम का स्वाद बताओ
+1 Kulfi, Mango, Vanilla, Chocolate
+2 Pista, Malai, Kesar, Badam, Butterscotch
+3 Rose, Sitaphal, Tender coconut, Rajbhog, Kaju draksh, Anjeer
+4 Black currant, Guava, Litchi, Strawberry, Falooda, Paan, Gulkand, Rabri
+5 Chikoo, Fig, Dates, Kiwi, Blueberry, Cranberry, Cheesecake, Red velvet, Tiramisu, Bubblegum, Coffee, Caramel, Hazelnut
 ? veg | Name a vegetable used in Indian cooking | भारतीय खाने में इस्तेमाल होने वाली कोई सब्ज़ी बताओ
 1 Potato=Aloo, Onion=Pyaz, Tomato=Tamatar, Cauliflower=Gobhi
 2 Brinjal=Baingan, Okra=Bhindi, Spinach=Palak, Cabbage=Patta gobhi, Carrot=Gajar, Peas=Matar
