@@ -1,5 +1,11 @@
 {
-const { parse, match } = DubkiMatch, bank = parse(DUBKI_BANK), scene = DubkiScene;
+const { parse, match } = DubkiMatch, scene = DubkiScene;
+const bank = (() => {
+  const a = parse(DUBKI_BANK), b = window.DUBKI_BANK_MORE ? parse(DUBKI_BANK_MORE) : { packs: [], prompts: [] };
+  for (const p of b.packs) if (!a.packs.some(x => x.id === p.id)) a.packs.push(p);
+  a.prompts.push(...b.prompts);
+  return a;
+})();
 const byId = Object.fromEntries(bank.prompts.map(q => [q.id, q]));
 
 // ---- Settings you may want to change ----
