@@ -153,4 +153,59 @@ window.DUBKI_BANK_MORE = String.raw`
 3 Ravish Malhotra, Prasanth Balakrishnan Nair
 4 Angad Pratap
 5 Ajit Krishnan
+# jagah | Places | जगहें
+? cave | Name a cave or cave temple in India | भारत की कोई गुफा या गुफा मंदिर बताओ
+1 Ajanta, Ellora, Elephanta, Badami
+2 Bhimbetka, Amarnath, Vaishno Devi, Karla, Kanheri, Bhaja
+3 Udayagiri, Khandagiri, Belum, Borra, Undavalli, Pandavleni, Bedse, Pitalkhora
+4 Mawsmai, Mawmluh, Krem Liat Prah, Dharashiv, Aurangabad Caves, Nasik Caves, Junnar Caves, Guntupalli
+5 Sana Caves, Khambhalida, Talaja, Panhalekaji, Ambivali, Uparkot Caves, Kondivite, Mahakali Caves, Mandapeshwar
+? valley | Name a valley in India | भारत की कोई घाटी बताओ
+1 Valley of Flowers, Nubra, Spiti, Kashmir Valley
+2 Lahaul, Kullu, Kangra, Parvati, Zanskar
+3 Sangla, Suru, Markha, Har Ki Doon, Yumthang, Lachen, Lachung
+4 Silent Valley, Araku, Dzongu, Tawang, Darma, Johar, Tons
+5 Sham Valley, Rupshu, Changthang, Harsil, Nelang, Jadh Ganga, Bhagirathi Valley, Alaknanda Valley, Mandakini Valley, Dhauliganga Valley, Pindar Valley, Bhilangana
+? port | Name a major port in India | भारत का कोई बड़ा बंदरगाह बताओ
+1 Mumbai Port, JNPT=Nhava Sheva, Chennai Port, Kolkata Port
+2 Visakhapatnam, Kochi, Kandla, Paradip, Tuticorin, Haldia
+3 Mormugao, Mangalore, Ennore, Vadinar, Mundra, Pipavav
+4 Hazira, Dahej, Sikka, Porbandar, Okha, Karwar, Beypore
+5 Azhikkal, Kollam, Kakinada, Krishnapatnam, Gangavaram, Dhamra, Gopalpur, Navlakhi, Bhavnagar, Veraval
+? zoo | Name a zoo in India | भारत का कोई चिड़ियाघर बताओ
+1 Delhi Zoo, Byculla Zoo, Alipore Zoo, Mysore Zoo
+2 Bannerghatta, Nandankanan, Nehru Zoological Park, Vandalur Zoo, Thiruvananthapuram Zoo
+3 Lucknow Zoo, Kanpur Zoo, Indore Zoo, Bhopal Zoo, Jaipur Zoo, Junagadh Zoo
+4 Rajkot Zoo, Surat Zoo, Vadodara Zoo, Kankaria Zoo, Ranchi Zoo, Patna Zoo, Guwahati Zoo
+5 Imphal Zoo, Aizawl Zoo, Shillong Zoo, Itanagar Zoo, Gangtok Zoo, Nainital Zoo, Chhatbir Zoo, Mahendra Chaudhary Zoological Park, Kamla Nehru Zoo, Pilikula, Sakkarbaug Zoo
+? museum | Name a museum in India | भारत का कोई संग्रहालय बताओ
+1 National Museum Delhi, Salar Jung Museum, Indian Museum Kolkata, Prince of Wales Museum=CSMVS
+2 National Gallery of Modern Art, Victoria Memorial, Government Museum Chennai, Allahabad Museum, Patna Museum
+3 Bihar Museum, Assam State Museum, Odisha State Museum, Napier Museum, City Palace Museum Udaipur, Mehrangarh Museum
+4 Aina Mahal, Calico Museum, Dr Bhau Daji Lad Museum, Kiran Nadar Museum, Partition Museum, IGRMS Bhopal, Tribal Museum Bhopal
+5 Visvesvaraya Industrial and Technological Museum, Nehru Science Centre, Birla Industrial and Technological Museum, Gandhi Smriti, Sabarmati Ashram, Nehru Memorial Museum, Sardar Patel Museum, Watson Museum, Baroda Museum, Dinkar Kelkar Museum
+? tigerreserve | Name a tiger reserve in India | भारत का कोई टाइगर रिज़र्व बताओ
+1 Jim Corbett, Ranthambore, Kanha, Bandhavgarh
+2 Pench, Tadoba, Satpura, Melghat, Sundarbans, Simlipal
+3 Sariska, Mukundara Hills, Pilibhit, Dudhwa, Valmiki, Namdapha, Manas
+4 Nagarjunsagar-Srisailam, Kawal, Amrabad, Bandipur, Nagarhole, Bhadra, Kali, Anshi-Dandeli, Periyar, Parambikulam, Mudumalai, Sathyamangalam
+5 Biligiri Rangan, Achanakmar, Guru Ghasidas, Indravati, Udanti-Sitanadi, Sanjay Dubri, Panna, Ratapani, Ramgarh Vishdhari, Bor, Nagzira, Amangarh, Pakke, Nameri, Katerniaghat, Suhelwa, Ranipur, Sohagi Barwa
+? stepwell | Name a stepwell in India | भारत की कोई बावड़ी या सीढ़ीदार कुआँ बताओ
+1 Rani ki Vav, Chand Baori, Adalaj Stepwell, Agrasen ki Baoli
+2 Panna Meena ka Kund, Toorji ka Jhalra, Dada Harir Stepwell, Rajon ki Baoli
+3 Gandhak ki Baoli, Hazrat Nizamuddin Baoli, Surya Kund, Adi Kadi Vav
+4 Mata Bhavani's Stepwell, Shahi Baoli, Champa Baoli, Helical Stepwell, Jethabhai's Stepwell
+5 Amritavarshini Vav, Manjushri Stepwell, Kalyani Stepwell
+? ghat | Name a ghat on an Indian river | भारत की किसी नदी का कोई घाट बताओ
+1 Dashashwamedh Ghat, Assi Ghat, Manikarnika Ghat, Har Ki Pauri
+2 Triveni Ghat, Panchganga Ghat, Ahilya Ghat, Scindia Ghat
+3 Darbhanga Ghat, Munshi Ghat, Chet Singh Ghat, Tulsi Ghat, Kedar Ghat
+4 Ram Ghat, Naya Ghat, Chauki Ghat, Prayag Ghat, Janaki Ghat
+5 Bhonsle Ghat, Shivala Ghat, Ganesh Ghat, Bajirao Ghat, Sitala Ghat, Vijayanagaram Ghat, Man Mandir Ghat, Lalita Ghat, Rajendra Prasad Ghat, Pandey Ghat
+? birdsanctuary | Name a bird sanctuary in India | भारत का कोई पक्षी अभयारण्य बताओ
+1 Keoladeo, Sultanpur, Nal Sarovar, Vedanthangal
+2 Point Calimere, Pulicat, Ranganathittu, Kokkare Bellur, Thattekad
+3 Kumarakom, Mangalavanam, Nawabganj, Samaspur, Sandi, Bakhira
+4 Okhla, Najafgarh, Deepor Beel, Kaundinya, Rollapadu, Nelapattu, Uppalapadu
+5 Gudavi, Attiveri, Karanji, Sailana, Khijadiya, Thol, Sardarpur, Karera
 `;
