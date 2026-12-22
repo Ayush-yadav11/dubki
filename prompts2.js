@@ -15,10 +15,10 @@ window.DUBKI_BANK_MORE = String.raw`
 4 Sri Lanka
 5 New Zealand
 ? delivery | Name a type of delivery in cricket | क्रिकेट में गेंद डालने का कोई तरीका बताओ
-1 Yorker, Bouncer, Googly, Slower ball
-2 Doosra, Full toss, Inswinger, Outswinger, Reverse swing, Leg cutter
-3 Off cutter, Beamer, Flipper, Top spinner, Arm ball, Off break, Leg break
-4 Knuckleball, Half volley, Short ball, Seam up, Bumper, Teesra
+1 Yorker, Bouncer, Googly, Slower ball=Slow ball
+2 Doosra, Full toss, Inswinger=In swing=In-swinger, Outswinger=Out swing=Out-swinger, Reverse swing, Leg cutter
+3 Off cutter, Beamer, Flipper, Top spinner, Arm ball, Off break=Offbreak=Off spin, Leg break=Legbreak=Leg spin
+4 Knuckleball, Half volley, Short ball=Short-pitched ball, Seam up, Bumper, Teesra
 5 Carrom ball, Drifter, Dipper, Toe crusher, Slow bouncer, Slider, Zooter, Wrong one, Stock ball, Length ball
 ? coach | Name a head coach of the Indian cricket team | भारतीय क्रिकेट टीम का कोई मुख्य कोच बताओ | p
 1 Ravi Shastri, Rahul Dravid, Gary Kirsten, Anil Kumble
@@ -155,57 +155,57 @@ window.DUBKI_BANK_MORE = String.raw`
 5 Ajit Krishnan
 # jagah | Places | जगहें
 ? cave | Name a cave or cave temple in India | भारत की कोई गुफा या गुफा मंदिर बताओ
-1 Ajanta, Ellora, Elephanta, Badami
-2 Bhimbetka, Amarnath, Vaishno Devi, Karla, Kanheri, Bhaja
-3 Udayagiri, Khandagiri, Belum, Borra, Undavalli, Pandavleni, Bedse, Pitalkhora
-4 Mawsmai, Mawmluh, Krem Liat Prah, Dharashiv, Aurangabad Caves, Nasik Caves, Junnar Caves, Guntupalli
+1 Ajanta=Ajanta Caves, Ellora=Ellora Caves, Elephanta=Elephanta Caves, Badami=Badami Caves
+2 Bhimbetka=Bhimbetka Rock Shelters, Amarnath=Amarnath Cave, Vaishno Devi, Karla=Karla Caves, Kanheri=Kanheri Caves, Bhaja
+3 Udayagiri=Udayagiri Caves, Khandagiri=Khandagiri Caves, Belum=Belum Caves, Borra=Borra Caves, Undavalli, Pandavleni, Bedse, Pitalkhora
+4 Mawsmai=Mawsmai Cave, Mawmluh, Krem Liat Prah, Dharashiv, Aurangabad Caves, Nasik Caves, Junnar Caves, Guntupalli
 5 Sana Caves, Khambhalida, Talaja, Panhalekaji, Ambivali, Uparkot Caves, Kondivite, Mahakali Caves, Mandapeshwar, Bagh Caves, Ranigumpha, Jogeshwari Caves, Magathane Caves, Naneghat, Trirashmi Caves
 ? valley | Name a valley in India | भारत की कोई घाटी बताओ
-1 Valley of Flowers, Nubra, Spiti, Kashmir Valley
-2 Lahaul, Kullu, Kangra, Parvati, Zanskar
-3 Sangla, Suru, Markha, Har Ki Doon, Yumthang, Lachen, Lachung
-4 Silent Valley, Araku, Dzongu, Tawang, Darma, Johar, Tons
+1 Valley of Flowers=VoF, Nubra=Nubra Valley, Spiti=Spiti Valley, Kashmir Valley
+2 Lahaul, Kullu, Kangra, Parvati=Parvati Valley, Zanskar=Zanskar Valley
+3 Sangla=Sangla Valley, Suru, Markha, Har Ki Doon, Yumthang=Yumthang Valley, Lachen, Lachung
+4 Silent Valley=Silent Valley National Park, Araku, Dzongu, Tawang, Darma, Johar, Tons
 5 Sham Valley, Rupshu, Changthang, Harsil, Nelang, Jadh Ganga, Bhagirathi Valley, Alaknanda Valley, Mandakini Valley, Dhauliganga Valley, Pindar Valley, Bhilangana, Pin Valley, Tirthan Valley, Sainj Valley, Chamba Valley, Miyar Valley, Dras Valley, Gurez Valley, Lolab Valley, Bangus Valley, Aru Valley, Betaab Valley, Uhl Valley
 ? port | Name a major port in India | भारत का कोई बड़ा बंदरगाह बताओ
-1 Mumbai Port, JNPT=Nhava Sheva, Chennai Port, Kolkata Port
-2 Visakhapatnam, Kochi, Kandla, Paradip, Tuticorin, Haldia
-3 Mormugao, Mangalore, Ennore, Vadinar, Mundra, Pipavav
+1 Mumbai Port, JNPT=Nhava Sheva=Jawaharlal Nehru Port Trust, Chennai Port, Kolkata Port=Syama Prasad Mookerjee Port
+2 Visakhapatnam=Vizag Port, Kochi=Cochin Port, Kandla=Deendayal Port, Paradip, Tuticorin=V O Chidambaranar Port, Haldia
+3 Mormugao=Mormugao Port, Mangalore, Ennore=Kamarajar Port, Vadinar, Mundra, Pipavav
 4 Hazira, Dahej, Sikka, Porbandar, Okha, Karwar, Beypore
 5 Azhikkal, Kollam, Kakinada, Krishnapatnam, Gangavaram, Dhamra, Gopalpur, Navlakhi, Bhavnagar, Veraval, Bedi, Salaya, Mahuva, Magdalla, Muldwarka, Tadri, Belekeri, Redi, Malpe, Hangarkatta, Ratnagiri Port
 ? zoo | Name a zoo in India | भारत का कोई चिड़ियाघर बताओ
-1 Delhi Zoo, Byculla Zoo, Alipore Zoo, Mysore Zoo
-2 Bannerghatta, Nandankanan, Nehru Zoological Park, Vandalur Zoo, Thiruvananthapuram Zoo
+1 Delhi Zoo=National Zoological Park, Byculla Zoo=Veermata Jijabai Bhosale Zoo, Alipore Zoo=Alipore Zoological Gardens, Mysore Zoo=Sri Chamarajendra Zoological Gardens
+2 Bannerghatta=Bannerghatta Biological Park, Nandankanan=Nandankanan Zoological Park, Nehru Zoological Park=Hyderabad Zoo, Vandalur Zoo=Arignar Anna Zoological Park, Thiruvananthapuram Zoo
 3 Lucknow Zoo, Kanpur Zoo, Indore Zoo, Bhopal Zoo, Jaipur Zoo, Junagadh Zoo
 4 Rajkot Zoo, Surat Zoo, Vadodara Zoo, Kankaria Zoo, Ranchi Zoo, Patna Zoo, Guwahati Zoo
 5 Imphal Zoo, Aizawl Zoo, Shillong Zoo, Itanagar Zoo, Gangtok Zoo, Nainital Zoo, Chhatbir Zoo, Mahendra Chaudhary Zoological Park, Kamla Nehru Zoo, Pilikula, Sakkarbaug Zoo, Sri Venkateswara Zoological Park, Indira Gandhi Zoological Park, Maharajbagh Zoo, Van Vihar, Nashik Zoo, Kolhapur Zoo
 ? museum | Name a museum in India | भारत का कोई संग्रहालय बताओ
-1 National Museum Delhi, Salar Jung Museum, Indian Museum Kolkata, Prince of Wales Museum=CSMVS
-2 National Gallery of Modern Art, Victoria Memorial, Government Museum Chennai, Allahabad Museum, Patna Museum
+1 National Museum Delhi=National Museum, Salar Jung Museum, Indian Museum Kolkata, Prince of Wales Museum=CSMVS
+2 National Gallery of Modern Art=NGMA, Victoria Memorial=Victoria Memorial Hall, Government Museum Chennai=Egmore Museum, Allahabad Museum, Patna Museum
 3 Bihar Museum, Assam State Museum, Odisha State Museum, Napier Museum, City Palace Museum Udaipur, Mehrangarh Museum
 4 Aina Mahal, Calico Museum, Dr Bhau Daji Lad Museum, Kiran Nadar Museum, Partition Museum, IGRMS Bhopal, Tribal Museum Bhopal
 5 Visvesvaraya Industrial and Technological Museum, Nehru Science Centre, Birla Industrial and Technological Museum, Gandhi Smriti, Sabarmati Ashram, Nehru Memorial Museum, Sardar Patel Museum, Watson Museum, Baroda Museum, Dinkar Kelkar Museum, National Rail Museum, Crafts Museum, Gandhi Museum, Gandhi Memorial Museum, Albert Hall Museum, Sarnath Museum, Museum of Goa
 ? tigerreserve | Name a tiger reserve in India | भारत का कोई टाइगर रिज़र्व बताओ
-1 Jim Corbett, Ranthambore, Kanha, Bandhavgarh
-2 Pench, Tadoba, Satpura, Melghat, Sundarbans, Simlipal
+1 Jim Corbett=Corbett, Ranthambore=Ranthambhore, Kanha, Bandhavgarh
+2 Pench, Tadoba, Satpura, Melghat, Sundarbans=Sundarban, Simlipal=Similipal
 3 Sariska, Mukundara Hills, Pilibhit, Dudhwa, Valmiki, Namdapha, Manas
-4 Nagarjunsagar-Srisailam, Kawal, Amrabad, Bandipur, Nagarhole, Bhadra, Kali, Anshi-Dandeli, Periyar, Parambikulam, Mudumalai, Sathyamangalam
+4 Nagarjunsagar-Srisailam=Srisailam Tiger Reserve, Kawal, Amrabad, Bandipur, Nagarhole, Bhadra, Kali, Anshi-Dandeli=Dandeli-Anshi, Periyar, Parambikulam, Mudumalai, Sathyamangalam
 5 Biligiri Rangan, Achanakmar, Guru Ghasidas, Indravati, Udanti-Sitanadi, Sanjay Dubri, Panna, Ratapani, Ramgarh Vishdhari, Bor, Nagzira, Amangarh, Pakke, Nameri, Katerniaghat, Suhelwa, Ranipur, Sohagi Barwa
 ? stepwell | Name a stepwell in India | भारत की कोई बावड़ी या सीढ़ीदार कुआँ बताओ
-1 Rani ki Vav, Chand Baori, Adalaj Stepwell, Agrasen ki Baoli
-2 Panna Meena ka Kund, Toorji ka Jhalra, Dada Harir Stepwell, Rajon ki Baoli
+1 Rani ki Vav=Rani Ka Vav, Chand Baori=Chandbaori, Adalaj Stepwell=Adalaj, Agrasen ki Baoli=Agrasen Baoli
+2 Panna Meena ka Kund=Panna Meena, Toorji ka Jhalra=Toorji, Dada Harir Stepwell, Rajon ki Baoli
 3 Gandhak ki Baoli, Hazrat Nizamuddin Baoli, Surya Kund, Adi Kadi Vav
 4 Mata Bhavani's Stepwell, Shahi Baoli, Champa Baoli, Helical Stepwell, Jethabhai's Stepwell
 5 Amritavarshini Vav, Manjushri Stepwell, Kalyani Stepwell
 ? ghat | Name a ghat on an Indian river | भारत की किसी नदी का कोई घाट बताओ
-1 Dashashwamedh Ghat, Assi Ghat, Manikarnika Ghat, Har Ki Pauri
-2 Triveni Ghat, Panchganga Ghat, Ahilya Ghat, Scindia Ghat
+1 Dashashwamedh Ghat=Dashashwamedh, Assi Ghat=Assi, Manikarnika Ghat=Manikarnika, Har Ki Pauri=Haridwar
+2 Triveni Ghat=Triveni, Panchganga Ghat=Panchganga, Ahilya Ghat, Scindia Ghat
 3 Darbhanga Ghat, Munshi Ghat, Chet Singh Ghat, Tulsi Ghat, Kedar Ghat
 4 Ram Ghat, Naya Ghat, Chauki Ghat, Prayag Ghat, Janaki Ghat
 5 Bhonsle Ghat, Shivala Ghat, Ganesh Ghat, Bajirao Ghat, Sitala Ghat, Vijayanagaram Ghat, Man Mandir Ghat, Lalita Ghat, Rajendra Prasad Ghat, Pandey Ghat, Bachraj Ghat, Bhairav Ghat, Gai Ghat, Trilochan Ghat, Gola Ghat, Hanuman Ghat, Harishchandra Ghat, Jain Ghat, Mahanirvani Ghat, Mansarovar Ghat, Niranjani Ghat, Nirvani Ghat, Prabhu Ghat, Rana Mahal Ghat, Sankatha Ghat, Sarsvat Ghat, Tripura Bhairavi Ghat, Kedareshwar Ghat, Lali Ghat, Chousatti Ghat
 ? birdsanctuary | Name a bird sanctuary in India | भारत का कोई पक्षी अभयारण्य बताओ
-1 Keoladeo, Sultanpur, Nal Sarovar, Vedanthangal
-2 Point Calimere, Pulicat, Ranganathittu, Kokkare Bellur, Thattekad
-3 Kumarakom, Mangalavanam, Nawabganj, Samaspur, Sandi, Bakhira
+1 Keoladeo=Keoladeo Ghana=Bharatpur Bird Sanctuary, Sultanpur=Sultanpur Bird Sanctuary, Nal Sarovar=Nalsarovar, Vedanthangal=Vedanthangal Bird Sanctuary
+2 Point Calimere=Point Calimere Sanctuary, Pulicat=Pulicat Lake Sanctuary, Ranganathittu=Ranganathittu Bird Sanctuary, Kokkare Bellur, Thattekad=Thattekad Bird Sanctuary
+3 Kumarakom=Kumarakom Bird Sanctuary, Mangalavanam, Nawabganj, Samaspur, Sandi, Bakhira
 4 Okhla, Najafgarh, Deepor Beel, Kaundinya, Rollapadu, Nelapattu, Uppalapadu
 5 Gudavi, Attiveri, Karanji, Sailana, Khijadiya, Thol, Sardarpur, Karera, Kulik, Raiganj, Mayani, Nandur Madhmeshwar, Jayakwadi, Ujani, Bhindawas, Basai, Pichavaram, Muthupet, Chilika, Kolleru, Bhitarkanika
 `;
