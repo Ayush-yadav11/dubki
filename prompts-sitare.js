@@ -73,7 +73,7 @@
 2 Nawang Gombu, Harish Kapadia, HPS Ahluwalia, Anshu Jamsenpa, Premlata Agrawal, Balwant Sandhu
 3 Dicky Dolma, Love Raj Singh Dharmshaktu, Bhim Chand, Arjun Vajpai, Poorna Malavath, Tashi Malik, Nungshi Malik
 4 Colonel Ajit Dutt, Brigadier Gyan Singh, Sonam Palzor, Anjali Kulkarni
-5 Debasish Biswas, Satyarup Siddhanta, Akke Rahman, Suman Dubey, Chhewang Nima
+5 Debasish Biswas, Satyarup Siddhanta, Akke Rahman, Suman Dubey, Chhewang Nima, Avtar Singh Cheema, Sonam Gyatso, Sonam Wangyal, Harshwanti Bisht, Chandraprabha Aitwal, Sangeeta Sindhi Bahl, Narender Singh Yadav, Mohan Singh Kohli, Malavath Purna, Premlata Agarwal, Baljeet Kaur, Priyanka Mohite
 ? youtuber | Name an Indian YouTuber | भारत का कोई यूट्यूबर बताओ | p
 1 Bhuvan Bam, CarryMinati, Amit Bhadana, Ashish Chanchlani
 2 Dhruv Rathee, Sandeep Maheshwari, Technical Guruji, Triggered Insaan, Harsh Beniwal, MostlySane=Prajakta Koli, Tanmay Bhat
