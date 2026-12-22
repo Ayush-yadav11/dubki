@@ -79,7 +79,7 @@
 2 Eastern Ghats, Satpura=Satpura Range, Nilgiri=Nilgiri Hills, Shivalik=Shiwalik, Karakoram
 3 Pir Panjal, Ladakh Range, Zanskar, Dhauladhar, Kumaon=Kumaon Himalaya, Garhwal=Garhwal Himalaya, Purvanchal
 4 Pir Panjal Range, Great Himalaya=Greater Himalaya, Lesser Himalaya, Trans-Himalaya, Anaimalai=Anamalai, Palani Hills, Cardamom Hills
-5 Mikir Hills, Khasi Hills, Garo Hills, Jaintia Hills, Naga Hills, Mizo Hills, Patkai, Barail, Mahadeo Hills, Maikal Hills, Rajmahal Hills, Chota Nagpur Plateau, Deccan Plateau, Malwa Plateau, Meghalaya Plateau
+5 Mikir Hills, Khasi Hills, Garo Hills, Jaintia Hills, Naga Hills, Mizo Hills, Patkai, Barail, Mahadeo Hills, Maikal Hills, Rajmahal Hills, Chota Nagpur Plateau, Deccan Plateau, Malwa Plateau, Meghalaya Plateau, Balaghat Range, Harishchandra Range, Gawilgarh Hills, Satmala Hills, Ajanta Hills, Nallamala Hills, Javadi Hills, Shevaroy Hills, Kolli Hills, Palkonda Hills, Velikonda Hills, Seshachalam Hills, Chitteri Hills, Kalrayan Hills, Pachaimalai Hills, Sirumalai, Velliangiri Hills, Tirumala Hills, Baba Budangiri, Wayanad Hills, Meghamalai, Barail Range, Patkai Range, Girnar Hills, Shatrunjaya Hills
 ? rivercity | Name an Indian city on a river | भारत का कोई शहर बताओ जो नदी के किनारे बसा है
 1 Varanasi=Banaras=Kashi, Delhi, Agra, Kolkata=Calcutta, Patna
 2 Ahmedabad, Surat, Nashik, Kanpur, Prayagraj=Allahabad, Haridwar, Hyderabad
@@ -99,7 +99,7 @@
 2 Chennai, Hyderabad, Jaipur, Kochi=Cochin
 3 Lucknow, Pune, Nagpur, Ahmedabad, Noida
 4 Gurugram=Gurgaon, Kanpur, Agra, Indore, Bhopal
-5 Patna, Surat, Navi Mumbai, Meerut
+5 Patna, Surat, Navi Mumbai, Meerut, Greater Noida, Ghaziabad
 
 ? goa | Name a town or city in Goa | गोवा का कोई शहर या कस्बा बताओ
 1 Panaji=Panjim, Margao=Madgaon, Vasco=Vasco da Gama, Calangute
