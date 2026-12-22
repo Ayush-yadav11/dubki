@@ -19,7 +19,7 @@
 2 Urad dal=Urad=Black gram=Kali dal, Rajma=Kidney bean=Kidney beans, Chole=Kabuli chana=Chickpea=Chickpeas=Chhole, Kala chana=Black chickpea
 3 Lobia=Black eyed pea=Rongi=Chawli=Black eyed beans=Lobhiya, Soybean=Soya bean=Soya, Matar=Dried peas=Peas=Vatana=Matra=Mattar, Soya chunks=Soya nuggets=Meal maker, Rajma chitra
 4 Moth dal=Moth=Matki=Moth bean=Mothi, Kulthi=Horse gram=Kulith=Kollu=Ulavalu=Gahat=Hurali
-5 Val=Vaal=Field bean=Sem beans=Lablab=Avarekalu=Surti papdi, Khesari dal=Khesari=Lakh dal=Lakhori dal, Bhatt=Bhat ki dal=Black soybean=Bhatt ki dal, Navrangi dal=Rice bean, Pavta=Lilva, Broad bean=Bakla=Fava bean=Fava beans=Sem ki phali
+5 Val=Vaal=Field bean=Sem beans=Lablab=Avarekalu=Surti papdi, Khesari dal=Khesari=Lakh dal=Lakhori dal, Bhatt=Bhat ki dal=Black soybean=Bhatt ki dal, Navrangi dal=Rice bean, Pavta=Lilva, Broad bean=Bakla=Fava bean=Fava beans=Sem ki phali, Cowpea, Field pea, Pigeon pea, Split pea, Yellow pea, Dhuli moong, Dhuli masoor, Safed matar, Hara matar, Kala vatana, Safed vatana, Chori
 ? masala | Name a spice from an Indian kitchen | भारतीय रसोई का कोई मसाला बताओ
 1 Haldi=Turmeric=Halad, Jeera=Cumin=Zeera=Jeeru, Mirch=Lal mirch=Red chilli=Chilli=Chili=Red chilli powder, Dhania=Coriander=Dhaniya=Kothmir, Garam masala=Garam masala powder, Curry leaves=Kadi patta=Curry leaf=Meetha neem
 2 Elaichi=Cardamom=Green cardamom=Elaichi dana, Laung=Clove=Cloves=Lavang=Laving, Cinnamon, Kali mirch=Black pepper=Pepper, Rai=Mustard seed=Mustard=Sarson=Sarso, Hing=Asafoetida=Heeng, Saunf=Fennel=Sauf, Gingelly
@@ -149,7 +149,7 @@
 2 Gobindobhog, Joha, Ambemohar, Jeerakasala, Navara
 3 Matta, Red rice, Black rice, Chak-hao, Kalanamak, Badshah bhog, Tulaipanji
 4 Pusa basmati, Seeraga samba, Idli rice, Boiled rice, Brown rice, Swarna, Samba masuri
-5 Dubraj, Jaya, Padma, Ratna, Vijaya, Tellahamsa, Kichadi samba, Bangaru teegalu
+5 Dubraj, Jaya, Padma, Ratna, Vijaya, Tellahamsa, Kichadi samba, Bangaru teegalu, Jeera samba, Bamboo rice, Red matta, Rosematta, Palakkadan matta, Gobinda bhog, Badsahbhog, Dudheswar, Patni, Surti kolam, 1121 basmati, Pusa basmati 1121, Taraori, Basmati 370, Mushk budji
 
 ? fishdish | Name a fish or seafood dish from India | भारत का कोई मछली या समुद्री खाने का व्यंजन बताओ
 1 Fish curry, Fish fry, Machher jhol, Prawn curry
@@ -170,7 +170,7 @@
 2 Tomato salad, Carrot salad, Beetroot salad, Sprouts salad, Fruit salad
 3 Kosambari, Khamang kakdi, Lachha pyaz, Sirka pyaz, Mooli salad, Russian salad, Macaroni salad
 4 Pachadi, Cabbage salad, Corn salad, Chana salad, Pasta salad, Coleslaw, Bean salad
-5 Pineapple salad, Watermelon salad, Papaya salad, Pomegranate salad, Grape salad, Chickpea salad, Sweet corn salad, Fruit chaat
+5 Pineapple salad, Watermelon salad, Papaya salad, Pomegranate salad, Grape salad, Chickpea salad, Sweet corn salad, Fruit chaat, Sundal, Chana chaat
 
 ? eggdish | Name an egg dish eaten in India | भारत में खाया जाने वाला कोई अंडे का व्यंजन बताओ
 1 Omelette, Egg bhurji=Bhurji, Boiled egg, Egg curry
