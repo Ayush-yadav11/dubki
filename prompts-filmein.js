@@ -186,10 +186,10 @@
 4 Kabir Singh, Andhadhun, Gully Boy, Queen, Barfi, Vicky Donor, Zindagi Na Milegi Dobara, Yeh Jawaani Hai Deewani, Aashiqui 2, Badhaai Ho, Dream Girl, Tanu Weds Manu, Chhichhore, Super 30, Mission Mangal, Kesari, Good Newwz
 5 83, Drishyam 2, The Kerala Story, 12th Fail, Laapataa Ladies, Bhool Bhulaiyaa 3, Singham Again, Chhaava, Saiyaara, Shershaah, Brahmastra, Article 15, Raazi, Tumbbad, Newton, Masaan
 
-? hollywoodfilm | Name a Hollywood film popular in India | भारत में मशहूर कोई हॉलीवुड फ़िल्म बताओ
-1 Titanic, Avatar, Avengers, Spider-Man
-2 Iron Man, The Dark Knight, Inception, Interstellar, Fast and Furious, Jurassic Park
-3 Terminator, The Matrix, Mission Impossible, Harry Potter, Lord of the Rings, Deadpool, Black Panther, Endgame, Infinity War, Transformers
-4 Star Wars, Pirates of the Caribbean, Rocky, Rambo, Die Hard, Gladiator, The Godfather, Forrest Gump, Toy Story, Finding Nemo, Lion King, Frozen, Kung Fu Panda, Madagascar, Ice Age, Shrek
-5 Top Gun, Top Gun Maverick, Joker, Oppenheimer, Barbie, Dune, Spider-Man No Way Home, Doctor Strange, Thor, Captain America Civil War, Iron Man 3, Age of Ultron, Captain Marvel, Ant-Man, Guardians of the Galaxy, Venom, Batman Begins, Superman, Wonder Woman, Aquaman, Justice League, The Shawshank Redemption, Pulp Fiction, Fight Club, The Wolf of Wall Street
+? hollywoodfranchise | Name a Hollywood film series or franchise | हॉलीवुड की कोई फ़िल्म सीरीज़ या फ्रैंचाइज़ी बताओ
+1 Marvel=Marvel Cinematic Universe=MCU, Avengers, Spider-Man, Batman
+2 Harry Potter, Fast and Furious, Mission Impossible, James Bond=Bond, Star Wars
+3 DC, Superman, X-Men, Jurassic Park, Transformers, Pirates of the Caribbean, Lord of the Rings, Hunger Games
+4 Twilight, Terminator, Alien, Predator, Die Hard, Rocky, Rambo, Indiana Jones, Back to the Future
+5 Toy Story, Shrek, Ice Age, Madagascar, Kung Fu Panda, Cars, Despicable Me, Minions, Frozen, The Matrix, Planet of the Apes, Men in Black, Ghostbusters, Jaws, Godzilla, King Kong, The Mummy, Ocean's, John Wick, The Conjuring
 `);
