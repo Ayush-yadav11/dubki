@@ -15,16 +15,16 @@ const byId = Object.fromEntries(bank.prompts.map(q => [q.id, q]));
 // ---- Settings you may want to change ----
 const SITE = '';                      // your web address, added to shared results, e.g. 'https://example.in'
 const SECONDS = 25;                   // time for each question
-const STEPS = [0, 50, 150, 300, 425, 500]; // steps for a miss, then for each rarity tier; 7 x 500 = 3,500
+const STEPS = [0, 45, 130, 265, 375, 437]; // steps for a miss, then for each rarity tier; 8 x 437 = 3,496, the well
 const DAY_ONE = Date.UTC(2026, 11, 22);    // dive number 1 (22 December 2026, Indian time)
 // ------------------------------------------
 
 const TEXT = {
   en: {
-    tag: 'Seven questions about India. The rarer your answer, the deeper you dive.',
+    tag: 'Eight questions about India. The rarer your answer, the deeper you dive.',
     start: 'Start today’s dive', resume: 'Continue today’s dive', seen: 'See today’s dive', practice: 'Practice', party: 'Play together',
     how: 'How to play', home: 'Home', other: 'हिंदी', sound: v => v ? 'Sound on' : 'Sound off', dive: 'Dive',
-    helpT: 'How to play', help: ['You get seven questions a day and 25 seconds for each. Everyone gets the same seven, and new ones arrive at midnight, Indian time.',
+    helpT: 'How to play', help: ['You get eight questions a day and 25 seconds for each. Everyone gets the same eight, and new ones arrive at midnight, Indian time.',
       'Say you’re asked for a state of India. <b>Maharashtra</b> is on everyone’s mind, so it takes you 50 steps down. <b>Mizoram</b> takes you 500.',
       'Type in English, Hinglish or Hindi. A wrong answer costs nothing, so keep trying until the time runs out.',
       'The well is 3,500 steps deep, about as many as Chand Baori in Rajasthan. There is a pearl at the bottom.'], ok: 'Got it',
@@ -35,15 +35,15 @@ const TEXT = {
     rank: ['Dry feet', 'Ankle deep', 'Waist deep', 'Good swimmer', 'Strong diver', 'Master of the well', 'You found the pearl'],
     wa: 'Share on WhatsApp', copy: 'Copy result', copied: 'Copied', copyNo: 'Couldn’t copy',
     streak: 'day streak', best: 'deepest dive', dives: 'dives', nextIn: t => `Next dive in ${t}`,
-    packT: 'Practice', packP: 'Up to seven questions at a time. This doesn’t affect your daily streak.', mix: 'Mix of everything', clock: 'Use the 25-second timer', again: 'Practice again',
+    packT: 'Practice', packP: 'Up to eight questions at a time. This doesn’t affect your daily streak.', mix: 'Mix of everything', clock: 'Use the 25-second timer', again: 'Practice again',
     partyT: 'Play together', partyP: 'Pass the phone around. Take turns to name one answer, with no repeats. Miss twice and you’re out.', name: i => `Player ${i}`, add: 'Add a player', begin: 'Start',
     turn: n => `${n}, your turn`, used: 'Already said. Try another.', give: 'I give up', said: 'Said so far', loses: n => `${n} loses a life`, out: n => `${n} is out`, wins: n => `${n} wins!`, more: 'Play another round', nextTurn: 'Next player', missedP: 'Nobody said', need: 'Add at least two names.'
   },
   hi: {
-    tag: 'भारत पर सात सवाल। जवाब जितना अनोखा, डुबकी उतनी गहरी।',
+    tag: 'भारत पर आठ सवाल। जवाब जितना अनोखा, डुबकी उतनी गहरी।',
     start: 'आज की डुबकी लगाओ', resume: 'आज की डुबकी जारी रखो', seen: 'आज की डुबकी देखो', practice: 'अभ्यास', party: 'साथ में खेलो',
     how: 'कैसे खेलें', home: 'होम', other: 'English', sound: v => v ? 'आवाज़ चालू' : 'आवाज़ बंद', dive: 'डुबकी',
-    helpT: 'कैसे खेलें', help: ['हर दिन सात सवाल, हर सवाल के लिए 25 सेकंड। सबको वही सात सवाल मिलते हैं। नए सवाल रात 12 बजे आते हैं।',
+    helpT: 'कैसे खेलें', help: ['हर दिन आठ सवाल, हर सवाल के लिए 25 सेकंड। सबको वही आठ सवाल मिलते हैं। नए सवाल रात 12 बजे आते हैं।',
       'मान लो सवाल है, भारत का कोई राज्य बताओ। <b>महाराष्ट्र</b> सबको याद आता है, तो 50 सीढ़ियाँ। <b>मिज़ोरम</b> पर 500 सीढ़ियाँ।',
       'हिंदी, हिंग्लिश या अंग्रेज़ी में लिखो। गलत जवाब पर कुछ नहीं कटता, समय रहते फिर कोशिश करो।',
       'बावड़ी 3,500 सीढ़ियाँ गहरी है, लगभग राजस्थान की चाँद बावड़ी जितनी। सबसे नीचे एक मोती है।'], ok: 'समझ गए',
@@ -54,7 +54,7 @@ const TEXT = {
     rank: ['पैर भी नहीं भीगे', 'टखने तक', 'कमर तक', 'अच्छे तैराक', 'पक्के गोताखोर', 'बावड़ी के उस्ताद', 'मोती मिल गया'],
     wa: 'WhatsApp पर भेजो', copy: 'नतीजा कॉपी करो', copied: 'कॉपी हो गया', copyNo: 'कॉपी नहीं हुआ',
     streak: 'दिन लगातार', best: 'सबसे गहरी', dives: 'डुबकियाँ', nextIn: t => `अगली डुबकी ${t} में`,
-    packT: 'अभ्यास', packP: 'एक बार में ज़्यादा से ज़्यादा सात सवाल। इससे रोज़ की गिनती पर असर नहीं पड़ता।', mix: 'सब मिलाकर', clock: '25 सेकंड का टाइमर रखो', again: 'फिर अभ्यास करो',
+    packT: 'अभ्यास', packP: 'एक बार में ज़्यादा से ज़्यादा आठ सवाल। इससे रोज़ की गिनती पर असर नहीं पड़ता।', mix: 'सब मिलाकर', clock: '25 सेकंड का टाइमर रखो', again: 'फिर अभ्यास करो',
     partyT: 'साथ में खेलो', partyP: 'फ़ोन घुमाते रहो। बारी-बारी एक जवाब दो, दोहराना मना है। दो बार चूके तो बाहर।', name: i => `खिलाड़ी ${i}`, add: 'एक और खिलाड़ी', begin: 'शुरू करो',
     turn: n => `${n}, तुम्हारी बारी`, used: 'ये हो चुका है। दूसरा सोचो।', give: 'हार मान ली', said: 'अब तक के जवाब', loses: n => `${n} की एक जान गई`, out: n => `${n} बाहर`, wins: n => `${n} की जीत!`, more: 'एक और राउंड', nextTurn: 'अगला खिलाड़ी', missedP: 'ये किसी ने नहीं कहा', need: 'कम से कम दो नाम लिखो।'
   }
@@ -150,13 +150,8 @@ function play() {
   const t = T(), r = S.run, q = byId[r.ids[r.i]], done = r.res[r.i], n = r.ids.length;
   let body;
   if (done) {
-    const deeper = q.answers.filter(a => a.tier > done.tier), top = Math.max(0, ...deeper.map(a => a.tier));
-    // Show the rarest ones, plus one from the tier just above, so the list teaches something each time.
-    const rnd = seeded(r.i * 31 + q.answers.length + (r.day || 0)), picks = shuffled(deeper.filter(a => a.tier === top), rnd).slice(0, 3);
-    const mid = shuffled(deeper.filter(a => a.tier < top), rnd)[0]; if (mid) picks.unshift(mid);
     body = `<div class="got"><span class="big">${done.tier ? '+' + t.steps(STEPS[done.tier]) : t.miss}</span><strong>${done.tier ? esc(done.name) : ''}</strong></div>
       <p><b>${t.tier[done.tier]}.</b> ${done.fixed ? `${t.readAs} ${esc(done.name)}.` : ''}</p>
-      <p class="more">${picks.length ? `${done.tier ? t.deeper : t.missed}: ${listed(picks)}` : t.top}</p>
       <button class="main" data-do="next">${r.i + 1 < n ? t.next : t.finish}</button>`;
   } else body = `${sayForm(t)}<div class="under"><p id="msg">${esc(msg)}</p><button class="text" data-do="skip">${t.skip}</button></div>`;
   app.innerHTML = `${bar(true)}<section class="slab"><div class="hud">${pips(r.res, n, r.i)}${!done && r.end ? '<span class="secs" aria-hidden="true"></span>' : ''}<span>${t.steps(total(r.res))}</span></div>
@@ -191,7 +186,7 @@ function begin(mode, ids, day) {
 function shareText() {
   const r = S.run, t = T(), n = total(r.res), url = SITE || (/^https?:$/.test(location.protocol) ? location.origin + location.pathname : '');
   const dots = r.res.map(x => ['⬜', '🟫', '🟨', '🟩', '🟦', '🦪'][x.tier]).join('');
-  return `${S.lang === 'hi' ? 'डुबकी' : 'Dubki'} ${r.mode === 'daily' ? '#' + r.day : t.practice}\n${n.toLocaleString('en-IN')} ${t.of(r.ids.length * 500)}\n${dots}\n${t.rank[rank(n, r.ids.length * 500)]}${url ? '\n' + url : ''}`;
+  return `${S.lang === 'hi' ? 'डुबकी' : 'Dubki'} ${r.mode === 'daily' ? '#' + r.day : t.practice}\n${n.toLocaleString('en-IN')} ${t.of(r.ids.length * STEPS[5])}\n${dots}\n${t.rank[rank(n, r.ids.length * STEPS[5])]}${url ? '\n' + url : ''}`;
 }
 
 function stats() {
@@ -203,7 +198,7 @@ function stats() {
 }
 
 function result() {
-  const t = T(), r = S.run, n = total(r.res), max = r.ids.length * 500, daily = r.mode === 'daily', s = stats();
+  const t = T(), r = S.run, n = total(r.res), max = r.ids.length * STEPS[5], daily = r.mode === 'daily', s = stats();
   app.innerHTML = `${bar(true)}<section class="slab"><div class="sum"><div class="big">${n.toLocaleString('en-IN')}</div><p>${t.of(max)}</p><h2>${t.rank[rank(n, max)]}</h2></div>
     <ul class="rows">${r.res.map((x, k) => `<li><i class="t${x.tier}"></i><span>${x.tier ? esc(x.name) : t.miss}<small>${byId[r.ids[k]][S.lang]}</small></span><span>${STEPS[x.tier]}</span></li>`).join('')}</ul>
     <div class="pair"><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(shareText())}">${t.wa}</a><button class="alt" style="background:#fbe3b5" data-do="copy">${t.copy}</button></div>
@@ -233,7 +228,7 @@ function party() {
   let body;
   if (p.phase === 'ask') body = `<p style="margin-top:8px"><b>${esc(t.turn(me.name))}</b></p>${sayForm(t)}<div class="under"><p id="msg">${esc(msg)}</p><button class="text" data-do="give">${t.give}</button></div>`;
   else if (p.phase === 'miss') body = `<div class="got"><span class="big" style="font-size:28px">${esc(me.lives ? t.loses(me.name) : t.out(me.name))}</span></div><button class="main" data-do="turn">${t.nextTurn}</button>`;
-  else body = `<div class="got"><span class="big">${esc(t.wins(p.who.find(w => w.lives).name))}</span></div><p class="more">${t.missedP}: ${listed(shuffled(q.answers.filter(a => !p.used.includes(a.name) && a.tier > 2), seeded(p.used.length)).slice(0, 5))}</p><button class="main" data-do="round">${t.more}</button>`;
+  else body = `<div class="got"><span class="big">${esc(t.wins(p.who.find(w => w.lives).name))}</span></div><button class="main" data-do="round">${t.more}</button>`;
   app.innerHTML = `${bar(true)}<section class="slab">${chips}${clockHtml(p.phase === 'ask' ? p.end : 0)}<h2 class="ask">${q[S.lang]}</h2>${body}
     ${p.used.length ? `<p class="more">${t.said}: ${esc(p.used.slice(-8).reverse().join(', '))}${p.used.length > 8 ? '…' : ''}</p>` : ''}</section>`;
   if (p.phase === 'ask') runClock(p.end, TURN, lose);
@@ -292,7 +287,7 @@ app.addEventListener('click', e => {
   const b = e.target.closest('[data-do],[data-pack]'); if (!b) return;
   if (b.dataset.do) return ACT[b.dataset.do]();
   const hide = spoilers(), pool = bank.prompts.filter(q => (!b.dataset.pack || q.pack === b.dataset.pack) && !hide.includes(q.id));
-  begin('practice', shuffled(pool).slice(0, 7).map(q => q.id));
+  begin('practice', shuffled(pool).slice(0, 8).map(q => q.id));
 });
 app.addEventListener('input', e => { if (e.target.dataset.n) { S.names[e.target.dataset.n] = e.target.value; save(); } });
 app.addEventListener('change', e => { if (e.target.id === 'timer') { S.timer = e.target.checked; save(); } });
