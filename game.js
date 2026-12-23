@@ -225,7 +225,7 @@ function party() {
     app.innerHTML = `${bar(true)}<section class="slab"><h2>${t.partyT}</h2><p>${t.partyP}</p><form id="names"><div class="names">${S.names.map((n, i) => `<input type="text" id="p${i}" data-n="${i}" aria-label="${t.name(i + 1)}" placeholder="${t.name(i + 1)}" value="${esc(n)}" maxlength="16" autocomplete="off">`).join('')}</div>
       <div class="under"><p id="msg"></p>${S.names.length < 6 ? `<button type="button" class="text" data-do="add">${t.add}</button>` : ''}</div>
       ${pickRow(t.qsLabel, [3, 5, 7, 10], S.partyQs, 'qs')}${pickRow(t.secLabel, [15, 20, 30, 45], S.partySec, 'sec')}
-      <button class="main" style="width:100%">${t.begin}</button></form></section>`;
+      <button class="main" style="width:100%;margin-top:16px">${t.begin}</button></form></section>`;
     return;
   }
   const q = byId[p.id], me = p.who[p.at];
