@@ -36,8 +36,9 @@ const TEXT = {
     wa: 'Share on WhatsApp', copy: 'Copy result', copied: 'Copied', copyNo: 'Couldn’t copy',
     streak: 'day streak', best: 'deepest dive', dives: 'dives', nextIn: t => `Next dive in ${t}`,
     packT: 'Practice', packP: 'Up to eight questions at a time. This doesn’t affect your daily streak.', mix: 'Mix of everything', clock: 'Use the 25-second timer', again: 'Practice again',
-    partyT: 'Play together', partyP: 'Pass the phone around. Take turns to name one answer, with no repeats. Miss twice and you’re out.', name: i => `Player ${i}`, add: 'Add a player', begin: 'Start',
-    turn: n => `${n}, your turn`, used: 'Already said. Try another.', give: 'I give up', said: 'Said so far', loses: n => `${n} loses a life`, out: n => `${n} is out`, wins: n => `${n} wins!`, more: 'Play another round', nextTurn: 'Next player', missedP: 'Nobody said', need: 'Add at least two names.'
+    partyT: 'Play together', partyP: 'Pass the phone around. Take turns to name one answer, with no repeats. Miss twice and you’re out of that question. Every question starts with a fresh life.', name: i => `Player ${i}`, add: 'Add a player', begin: 'Start',
+    turn: n => `${n}, your turn`, used: 'Already said. Try another.', give: 'I give up', said: 'Said so far', loses: n => `${n} loses a life`, out: n => `${n} is out`, wins: n => `${n} wins!`, more: 'Play another round', nextTurn: 'Next player', missedP: 'Nobody said', need: 'Add at least two names.',
+    qsLabel: 'Questions', secLabel: 'Seconds each', qOf: (n, total) => `Question ${n} of ${total}`, wonThis: n => `${n} won this one`, tie: 'All square', nextQ: 'Next question'
   },
   hi: {
     tag: 'भारत पर आठ सवाल। जवाब जितना अनोखा, डुबकी उतनी गहरी।',
@@ -55,13 +56,14 @@ const TEXT = {
     wa: 'WhatsApp पर भेजो', copy: 'नतीजा कॉपी करो', copied: 'कॉपी हो गया', copyNo: 'कॉपी नहीं हुआ',
     streak: 'दिन लगातार', best: 'सबसे गहरी', dives: 'डुबकियाँ', nextIn: t => `अगली डुबकी ${t} में`,
     packT: 'अभ्यास', packP: 'एक बार में ज़्यादा से ज़्यादा आठ सवाल। इससे रोज़ की गिनती पर असर नहीं पड़ता।', mix: 'सब मिलाकर', clock: '25 सेकंड का टाइमर रखो', again: 'फिर अभ्यास करो',
-    partyT: 'साथ में खेलो', partyP: 'फ़ोन घुमाते रहो। बारी-बारी एक जवाब दो, दोहराना मना है। दो बार चूके तो बाहर।', name: i => `खिलाड़ी ${i}`, add: 'एक और खिलाड़ी', begin: 'शुरू करो',
-    turn: n => `${n}, तुम्हारी बारी`, used: 'ये हो चुका है। दूसरा सोचो।', give: 'हार मान ली', said: 'अब तक के जवाब', loses: n => `${n} की एक जान गई`, out: n => `${n} बाहर`, wins: n => `${n} की जीत!`, more: 'एक और राउंड', nextTurn: 'अगला खिलाड़ी', missedP: 'ये किसी ने नहीं कहा', need: 'कम से कम दो नाम लिखो।'
+    partyT: 'साथ में खेलो', partyP: 'फ़ोन घुमाते रहो। बारी-बारी एक जवाब दो, दोहराना मना है। एक सवाल में दो बार चूके तो बाहर। हर सवाल नई जान से शुरू होता है।', name: i => `खिलाड़ी ${i}`, add: 'एक और खिलाड़ी', begin: 'शुरू करो',
+    turn: n => `${n}, तुम्हारी बारी`, used: 'ये हो चुका है। दूसरा सोचो।', give: 'हार मान ली', said: 'अब तक के जवाब', loses: n => `${n} की एक जान गई`, out: n => `${n} बाहर`, wins: n => `${n} की जीत!`, more: 'एक और राउंड', nextTurn: 'अगला खिलाड़ी', missedP: 'ये किसी ने नहीं कहा', need: 'कम से कम दो नाम लिखो।',
+    qsLabel: 'कितने सवाल', secLabel: 'हर सवाल के सेकंड', qOf: (n, total) => `सवाल ${n} / ${total}`, wonThis: n => `${n} ने ये सवाल जीता`, tie: 'बराबरी', nextQ: 'अगला सवाल'
   }
 };
 
 const KEY = 'dubki1', app = document.getElementById('app'), help = document.getElementById('help'), live = document.getElementById('live');
-let S = { lang: /^hi/i.test(navigator.language) ? 'hi' : 'en', sound: true, timer: true, days: {}, view: 'home', run: null, party: null, names: ['', '', ''], helped: false };
+let S = { lang: /^hi/i.test(navigator.language) ? 'hi' : 'en', sound: true, timer: true, days: {}, view: 'home', run: null, party: null, names: ['', '', ''], helped: false, partyQs: 5, partySec: 20 };
 let msg = '', ticker = 0;
 const T = () => TEXT[S.lang];
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
@@ -216,11 +218,14 @@ function packs() {
 
 // ---- Play together ----
 const TURN = 20;
+const pickRow = (label, vals, cur, key) => `<div style="display:flex;gap:8px;align-items:center;margin:14px 0 0"><span style="flex:1;font-weight:600">${label}</span>${vals.map(v => `<button type="button" data-${key}="${v}" aria-pressed="${v === cur}" style="min-height:40px;padding:4px 14px;border-radius:999px;background:${v === cur ? '#c9135c' : '#fff5e0'};color:${v === cur ? '#fff' : '#3b1226'};box-shadow:0 3px 0 ${v === cur ? '#8f0b40' : '#e6bd84'}">${v}</button>`).join('')}</div>`;
 function party() {
   const t = T(), p = S.party;
   if (!p) {
     app.innerHTML = `${bar(true)}<section class="slab"><h2>${t.partyT}</h2><p>${t.partyP}</p><form id="names"><div class="names">${S.names.map((n, i) => `<input type="text" id="p${i}" data-n="${i}" aria-label="${t.name(i + 1)}" placeholder="${t.name(i + 1)}" value="${esc(n)}" maxlength="16" autocomplete="off">`).join('')}</div>
-      <div class="under"><p id="msg"></p>${S.names.length < 6 ? `<button type="button" class="text" data-do="add">${t.add}</button>` : ''}</div><button class="main" style="width:100%">${t.begin}</button></form></section>`;
+      <div class="under"><p id="msg"></p>${S.names.length < 6 ? `<button type="button" class="text" data-do="add">${t.add}</button>` : ''}</div>
+      ${pickRow(t.qsLabel, [3, 5, 7, 10], S.partyQs, 'qs')}${pickRow(t.secLabel, [15, 20, 30, 45], S.partySec, 'sec')}
+      <button class="main" style="width:100%">${t.begin}</button></form></section>`;
     return;
   }
   const q = byId[p.id], me = p.who[p.at];
@@ -228,26 +233,38 @@ function party() {
   let body;
   if (p.phase === 'ask') body = `<p style="margin-top:8px"><b>${esc(t.turn(me.name))}</b></p>${sayForm(t)}<div class="under"><p id="msg">${esc(msg)}</p><button class="text" data-do="give">${t.give}</button></div>`;
   else if (p.phase === 'miss') body = `<div class="got"><span class="big" style="font-size:28px">${esc(me.lives ? t.loses(me.name) : t.out(me.name))}</span></div><button class="main" data-do="turn">${t.nextTurn}</button>`;
-  else body = `<div class="got"><span class="big">${esc(t.wins(p.who.find(w => w.lives).name))}</span></div><button class="main" data-do="round">${t.more}</button>`;
+  else if (p.phase === 'won') body = `<div class="got"><span class="big" style="font-size:26px">${esc(t.wonThis(p.winner))}</span></div><p class="more">${t.qOf(p.n, p.total)}</p><button class="main" data-do="round">${t.nextQ}</button>`;
+  else {
+    const best = Math.max(0, ...p.who.map(w => p.pts[w.name] || 0)), tops = p.who.filter(w => (p.pts[w.name] || 0) === best).map(w => w.name);
+    body = `<div class="got"><span class="big" style="font-size:26px">${esc(best ? t.wins(tops.join(' / ')) : t.tie)}</span></div><p class="more">${p.who.map(w => `${esc(w.name)} ${p.pts[w.name] || 0}`).join(' · ')}</p><button class="main" data-do="round">${t.more}</button>`;
+  }
   app.innerHTML = `${bar(true)}<section class="slab">${chips}${clockHtml(p.phase === 'ask' ? p.end : 0)}<h2 class="ask">${q[S.lang]}</h2>${body}
     ${p.used.length ? `<p class="more">${t.said}: ${esc(p.used.slice(-8).reverse().join(', '))}${p.used.length > 8 ? '…' : ''}</p>` : ''}</section>`;
-  if (p.phase === 'ask') runClock(p.end, TURN, lose);
+  if (p.phase === 'ask') runClock(p.end, p.sec, lose);
 }
-function round() {
-  const skip = [...spoilers(), S.party?.id], q = shuffled(bank.prompts.filter(x => x.answers.length >= 25 && !skip.includes(x.id)))[0];
+function round(n, fresh) {
+  const prev = S.party;
+  const skip = [...spoilers(), prev?.id], q = shuffled(bank.prompts.filter(x => x.answers.length >= 25 && !skip.includes(x.id)))[0];
   msg = '';
-  S.party = { id: q.id, who: S.names.map(n => n.trim()).filter(Boolean).map(name => ({ name, lives: 2 })), at: 0, used: [], phase: 'ask', end: Date.now() + TURN * 1000 + 900 };
+  const names = prev?.who?.length ? prev.who.map(w => w.name) : S.names.map(x => x.trim()).filter(Boolean);
+  S.party = { id: q.id, who: names.map(name => ({ name, lives: 2 })), at: 0, used: [], phase: 'ask',
+    end: Date.now() + S.partySec * 1000 + 900, n: n || 1, total: S.partyQs, sec: S.partySec, pts: fresh || !prev ? {} : prev.pts };
   render(true);
 }
 function pass() {
   const p = S.party;
   do p.at = (p.at + 1) % p.who.length; while (!p.who[p.at].lives);
-  p.phase = 'ask'; p.end = Date.now() + TURN * 1000; msg = ''; render(true);
+  p.phase = 'ask'; p.end = Date.now() + p.sec * 1000; msg = ''; render(true);
 }
 function lose() {
   const p = S.party; if (p.phase !== 'ask') return;
   p.who[p.at].lives--; plop(0);
-  p.phase = p.who.filter(w => w.lives).length === 1 ? 'won' : 'miss';
+  const alive = p.who.filter(w => w.lives);
+  if (alive.length <= 1) {
+    p.winner = alive[0]?.name || '';
+    if (p.winner) p.pts[p.winner] = (p.pts[p.winner] || 0) + 1;
+    p.phase = p.n < p.total ? 'won' : 'done';
+  } else p.phase = 'miss';
   render('.slab .main');
 }
 
@@ -281,10 +298,12 @@ const ACT = {
     b.textContent = ok ? T().copied : T().copyNo; setTimeout(() => { if (b.isConnected) b.textContent = T().copy; }, 1800);
   },
   add() { S.names.push(''); render('#p' + (S.names.length - 1)); },
-  give() { lose(); }, turn() { pass(); }, round() { round(); }
+  give() { lose(); }, turn() { pass(); }, round() { const p = S.party; if (!p) return; return p.phase === 'done' ? round(1, true) : round(p.n + 1); }
 };
 app.addEventListener('click', e => {
-  const b = e.target.closest('[data-do],[data-pack]'); if (!b) return;
+  const b = e.target.closest('[data-do],[data-pack],[data-qs],[data-sec]'); if (!b) return;
+  if (b.dataset.qs) { S.partyQs = +b.dataset.qs; save(); return render(); }
+  if (b.dataset.sec) { S.partySec = +b.dataset.sec; save(); return render(); }
   if (b.dataset.do) return ACT[b.dataset.do]();
   const hide = spoilers(), pool = bank.prompts.filter(q => (!b.dataset.pack || q.pack === b.dataset.pack) && !hide.includes(q.id));
   begin('practice', shuffled(pool).slice(0, 8).map(q => q.id));
@@ -295,7 +314,7 @@ app.addEventListener('submit', e => {
   e.preventDefault();
   if (e.target.id === 'names') {
     if (S.names.filter(n => n.trim()).length < 2) { $('#msg').textContent = T().need; return; }
-    return round();
+    return round(1, true);
   }
   const typed = $('#answer').value.trim(); if (!typed) return;
   const p = S.view === 'party' && S.party, m = match(byId[p ? p.id : S.run.ids[S.run.i]], typed);
